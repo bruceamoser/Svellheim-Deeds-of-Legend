@@ -3,12 +3,12 @@
   "_id": "f2c4e2323b0262db",
   "name": "Pale Maw Veteran",
   "type": "creature",
-  "img": "icons/magic/unholy/silhouette-robe-evil-power.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-veteran.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/unholy/silhouette-robe-evil-power.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-veteran.webp"
     },
     "name": "Pale Maw Veteran",
     "actorLink": false

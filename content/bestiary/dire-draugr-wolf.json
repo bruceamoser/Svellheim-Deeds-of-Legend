@@ -3,12 +3,12 @@
   "_id": "8af79ecb42bb47b7",
   "name": "Dire Draugr Wolf",
   "type": "creature",
-  "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/dire-draugr-wolf.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/death/undead-skeleton-deformed-red.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/dire-draugr-wolf.webp"
     },
     "name": "Dire Draugr Wolf",
     "actorLink": false

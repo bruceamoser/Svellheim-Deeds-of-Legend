@@ -3,12 +3,12 @@
   "_id": "9cf035cac36d358f",
   "name": "Keeper Guardian Construct",
   "type": "creature",
-  "img": "icons/creatures/magical/construct-golem-stone-blue.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/keeper-guardian-construct.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/creatures/magical/construct-golem-stone-blue.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/keeper-guardian-construct.webp"
     },
     "name": "Keeper Guardian Construct",
     "actorLink": false

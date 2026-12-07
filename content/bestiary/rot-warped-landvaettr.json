@@ -3,12 +3,12 @@
   "_id": "9d13befea80f212f",
   "name": "Rot-Warped Landvaettr",
   "type": "creature",
-  "img": "icons/magic/nature/tree-spirit-glow-black-yellow.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-warped-landvaettr.webp",
   "prototypeToken": {
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "icons/magic/nature/tree-spirit-glow-black-yellow.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-warped-landvaettr.webp"
     },
     "name": "Rot-Warped Landvaettr",
     "actorLink": false

@@ -3,12 +3,12 @@
   "_id": "0732560598dd6e14",
   "name": "Wyrd-Draugr",
   "type": "creature",
-  "img": "icons/magic/death/hand-undead-skeleton-fire-pink.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/wyrd-draugr.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/death/hand-undead-skeleton-fire-pink.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wyrd-draugr.webp"
     },
     "name": "Wyrd-Draugr",
     "actorLink": false

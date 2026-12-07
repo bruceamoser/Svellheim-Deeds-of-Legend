@@ -3,12 +3,12 @@
   "_id": "9337875a27b0283c",
   "name": "Rot-Forged Sentinel (Harrier)",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/a41d63d045d85d13eb44dc00f1acfcb895f62e8942a7385dbe2db240a6846237.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-forged-sentinel-harrier.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/a41d63d045d85d13eb44dc00f1acfcb895f62e8942a7385dbe2db240a6846237.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-forged-sentinel-harrier.webp"
     },
     "name": "Rot-Forged Sentinel (Harrier)",
     "actorLink": false

@@ -3,12 +3,12 @@
   "_id": "98aac09666d04b21",
   "name": "Tunnel Blight Swarm",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/bc079998621b182b69b8120d805df0eb90d669d1cf9c4f77b03c2b934e6c88fd.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/tunnel-blight-swarm.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/bc079998621b182b69b8120d805df0eb90d669d1cf9c4f77b03c2b934e6c88fd.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/tunnel-blight-swarm.webp"
     },
     "name": "Tunnel Blight Swarm",
     "actorLink": false

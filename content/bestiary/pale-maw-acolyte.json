@@ -3,12 +3,12 @@
   "_id": "018d1b922ccf4092",
   "name": "Pale Maw Acolyte",
   "type": "creature",
-  "img": "icons/magic/unholy/silhouette-robe-evil-power.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-acolyte.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/unholy/silhouette-robe-evil-power.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-acolyte.webp"
     },
     "name": "Pale Maw Acolyte",
     "actorLink": false

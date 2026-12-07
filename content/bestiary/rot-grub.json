@@ -3,12 +3,12 @@
   "_id": "caf86595654fd52c",
   "name": "Rot Grub",
   "type": "creature",
-  "img": "icons/creatures/invertebrates/ant-strength-green.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-grub.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "icons/creatures/invertebrates/ant-strength-green.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-grub.webp"
     },
     "name": "Rot Grub",
     "actorLink": false

@@ -3,12 +3,12 @@
   "_id": "2b693cea7083ba68",
   "name": "Bone-Singer",
   "type": "creature",
-  "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/bone-singer.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/death/undead-skeleton-deformed-red.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/bone-singer.webp"
     },
     "name": "Bone-Singer",
     "actorLink": false

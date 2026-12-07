@@ -3,12 +3,12 @@
   "_id": "e079ccd2007d3867",
   "name": "Wight-Commander",
   "type": "creature",
-  "img": "icons/magic/death/undead-skeleton-worn-blue.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-commander.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/death/undead-skeleton-worn-blue.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-commander.webp"
     },
     "name": "Wight-Commander",
     "actorLink": false

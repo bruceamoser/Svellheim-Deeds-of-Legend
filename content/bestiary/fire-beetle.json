@@ -3,12 +3,12 @@
   "_id": "f57f49ffe0674bfa",
   "name": "Fire Beetle",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/1fc8c755acac0aa4702db9c283c8795897e0d03e2a8593b80feab94793ea84be.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/fire-beetle.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/1fc8c755acac0aa4702db9c283c8795897e0d03e2a8593b80feab94793ea84be.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/fire-beetle.webp"
     },
     "name": "Fire Beetle",
     "actorLink": false

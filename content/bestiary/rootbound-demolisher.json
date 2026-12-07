@@ -3,12 +3,12 @@
   "_id": "5615dac49db31f56",
   "name": "Rootbound Demolisher",
   "type": "creature",
-  "img": "icons/magic/nature/tree-twisted-glow-yellow.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rootbound-demolisher.webp",
   "prototypeToken": {
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "icons/magic/nature/tree-twisted-glow-yellow.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rootbound-demolisher.webp"
     },
     "name": "Rootbound Demolisher",
     "actorLink": false

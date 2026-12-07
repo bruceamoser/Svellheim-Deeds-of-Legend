@@ -3,12 +3,12 @@
   "_id": "d673dfe195f460ae",
   "name": "Rot-Forged Sentinel (Brute)",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/91c830289b636a4a682cdf84da986778e0d217b8f48a44211c1f9dfdba314fe5.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-forged-sentinel-brute.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/91c830289b636a4a682cdf84da986778e0d217b8f48a44211c1f9dfdba314fe5.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-forged-sentinel-brute.webp"
     },
     "name": "Rot-Forged Sentinel (Brute)",
     "actorLink": false

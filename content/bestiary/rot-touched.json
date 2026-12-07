@@ -3,12 +3,12 @@
   "_id": "f335a701b50ba419",
   "name": "Rot-Touched",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/2ab5effb71b32ddfc29b9552defbe089aacd6cabd9e062d32f36d3fdc038a8c8.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-touched.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/2ab5effb71b32ddfc29b9552defbe089aacd6cabd9e062d32f36d3fdc038a8c8.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-touched.webp"
     },
     "name": "Rot-Touched",
     "actorLink": false

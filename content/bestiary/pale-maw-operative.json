@@ -3,12 +3,12 @@
   "_id": "2a640e5adb5d85d8",
   "name": "Pale Maw Operative",
   "type": "creature",
-  "img": "icons/magic/unholy/silhouette-robe-evil-power.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/magic/unholy/silhouette-robe-evil-power.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp"
     },
     "name": "Pale Maw Operative",
     "actorLink": false

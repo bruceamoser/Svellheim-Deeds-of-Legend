@@ -3,12 +3,12 @@
   "_id": "918609716cd4f8e8",
   "name": "Rot-Guardian",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/7da763fdeeafbaac3e6ecb862d1071c3b0fbd5ab6637c2961744ff9e0c2b043d.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-guardian.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/7da763fdeeafbaac3e6ecb862d1071c3b0fbd5ab6637c2961744ff9e0c2b043d.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rot-guardian.webp"
     },
     "name": "Rot-Guardian",
     "actorLink": false

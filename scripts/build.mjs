@@ -88,6 +88,15 @@ const atlas = {
   folders: [sceneFolder, journalFolder], journal: [...journals.values()], scenes
 };
 
+// Every bestiary entry ships with its own portrait and uses it on the canvas.
+for (const file of await readdir("content/bestiary")) {
+  const actor = await json(path.join("content/bestiary", file));
+  const portrait = `assets/bestiary/${path.basename(file, ".json")}.webp`;
+  assert.equal(actor.img, assetPrefix + portrait, `Missing local portrait for ${actor.name}`);
+  assert.equal(actor.prototypeToken.texture.src, actor.img, `Token art mismatch for ${actor.name}`);
+  await access(portrait);
+}
+
 const temp = await mkdtemp(path.join(tmpdir(), "svellheim-build-"));
 try {
   await rm(output, { recursive: true, force: true });

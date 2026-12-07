@@ -3,12 +3,12 @@
   "_id": "6024541b751c87b1",
   "name": "Jarðvættr",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/b3fb01f0cf8129e8efe06c6f32317de8c19ba6ea84a7e6fcdf70df83e6fcc68b.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/jardvaettr.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/b3fb01f0cf8129e8efe06c6f32317de8c19ba6ea84a7e6fcdf70df83e6fcc68b.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/jardvaettr.webp"
     },
     "name": "Jarðvættr",
     "actorLink": false
