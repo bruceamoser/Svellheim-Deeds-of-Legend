@@ -41,7 +41,7 @@
       "baseMax": 12,
       "sourceText": "12"
     },
-    "cv": 9,
+    "cv": 10,
     "speed": 6,
     "speedSource": "6",
     "alternateSpeeds": [],
@@ -114,29 +114,12 @@
           "harmfulOnly": false,
           "hasOutcomes": true,
           "outcomes": {
-            "weak": "6",
+            "weak": "6 + Pull 1",
             "standard": "4",
             "strong": "3"
           },
-          "effect": "6/4/3",
-          "referenceMarkdown": "### Watch billhook\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical."
-        },
-        {
-          "id": "maneuver-0",
-          "category": "maneuver",
-          "name": "Stalking Step",
-          "abilityId": "monster-stalking-step",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "Move 2 to cover or concealment; no opportunity from one chosen enemy.",
-          "referenceMarkdown": "### Stalking Step\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain."
+          "effect": "6 + Pull 1 / 4 / 3",
+          "referenceMarkdown": "### Watch billhook\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Pull 1 toward the levy. Apply Stability."
         },
         {
           "id": "maneuver-1",
@@ -171,18 +154,35 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "close-ranks",
+          "category": "maneuver",
+          "name": "Close ranks",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Move 1 square to stand adjacent to a willing watch member. Pay normal terrain costs and resolve opportunity attacks as usual.",
+          "referenceMarkdown": "### Close ranks\n\nMove 1 square to stand adjacent to a willing watch member. Pay normal terrain costs and resolve opportunity attacks as usual."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Watch billhook | Agility | 6/4/3 |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Stalking Step | Move 2 to cover or concealment; no opportunity from one chosen enemy. |\n| Defend | +1 Bane |",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Watch billhook | Agility | 6 + Pull 1 / 4 / 3 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Close ranks | Move 1 square to stand adjacent to a willing watch member. Pay normal terrain costs and resolve opportunity attacks as usual. |",
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
     },
     "details": {
       "flavorMarkdown": "A levy’s billhook may still carry a boatyard’s mark. The militia muster for the wall watch and the ration queues, then hand the watch over to people who slept through the night.",
-      "specialtyMarkdown": "### Watch billhook\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n### Stalking Step\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain.",
+      "specialtyMarkdown": "### Watch billhook\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Pull 1 toward the levy. Apply Stability.\n\n### Close ranks\n\nMove 1 square to stand adjacent to a willing watch member. Pay normal terrain costs and resolve opportunity attacks as usual.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Road Bandit profile in Deeds of Legend 3.7.4. CV 9 is an encounter estimate."
+      "designNotesMarkdown": "Adapted from the Road Bandit profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 3/4/6\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.15\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=3.162. Estimated CV 10.\n\nA billhook can drag a foe off the ration line. Closing ranks with another watch member fits a levy that fights in pairs. The regular guards have the stronger sustained defense."
     },
     "biography": "A levy’s billhook may still carry a boatyard’s mark. The militia muster for the wall watch and the ration queues, then hand the watch over to people who slept through the night."
   },

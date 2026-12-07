@@ -128,7 +128,8 @@
             "strong": "2"
           },
           "effect": "5 + Dazed 2 / 3 + Dazed 1 / 2",
-          "referenceMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy."
+          "referenceMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Cost:** 2 SP. The creature uses its singing voice in place of a free hand.",
+          "spCost": 2
         },
         {
           "id": "maneuver-0",
@@ -206,11 +207,15 @@
     },
     "details": {
       "flavorMarkdown": "A skald’s last song comes back in a voice the family recognizes. Some grave-singers can be drawn into answering a verse. Others sing for the draugr already gathering outside the hall.",
-      "specialtyMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy.\n\n### Answering Lament\n\nAfter an attack resolves and deals HP damage to this creature, one visible attacker within 3 squares that can hear it gains Frightened 2 of this creature. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible.",
-      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Anchor Bound:** A burial verse binds the singer to its grave. A creature holding a token from the grave can spend its Main Action reciting the verse aloud to remove the singer’s physical damage resistance until the reader’s next turn.\n\n**Healing:** Spirit: ordinary magical HP healing applies; potions cannot be swallowed.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Ghost — Sorrow-bound profile in Deeds of Legend 3.7.4. CV 25 is an encounter estimate."
+      "specialtyMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Cost:** 2 SP. The creature uses its singing voice in place of a free hand.\n\n### Answering Lament\n\nAfter an attack resolves and deals HP damage to this creature, one visible attacker within 3 squares that can hear it gains Frightened 2 of this creature. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Anchor Bound:** A burial verse binds the singer to its grave. A creature holding a token from the grave can spend its Main Action reciting the verse aloud to remove the singer’s physical damage resistance until the reader’s next turn.\n\n**Healing:** Spirit: ordinary magical HP healing applies; potions cannot be swallowed.\n\n**Senses:** Ordinary sight and hearing.\n\n**Spell reserve:** 8 SP. A safe overnight rest restores the reserve. Resolve opportunity attacks and recheck the caster, target and remaining SP before paying once and resolving a spell.",
+      "designNotesMarkdown": "Adapted from the Ghost — Sorrow-bound profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 2/3/5\n\n**Reference type:** mental\n\n**Expected targets:** 1\n\n**Utility factor:** 1.65\n\n**Regeneration per turn:** 0\n\nReference I=2.404, O=3.653. Estimated CV 25.\n\nBurial elegy dazes one listener across the chamber. Spectral Passage and Answering Lament make engagement costly. Using the grave token strips physical resistance. Four elegies empty its reserve."
     },
-    "biography": "A skald’s last song comes back in a voice the family recognizes. Some grave-singers can be drawn into answering a verse. Others sing for the draugr already gathering outside the hall."
+    "biography": "A skald’s last song comes back in a voice the family recognizes. Some grave-singers can be drawn into answering a verse. Others sing for the draugr already gathering outside the hall.",
+    "sp": {
+      "value": 8,
+      "max": 8
+    }
   },
   "ownership": {
     "default": 0

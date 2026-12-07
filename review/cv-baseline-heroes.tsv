@@ -1,0 +1,37 @@
+Hero	Class	Level	HP	SP	Grit grants to date	Physical resistance	Attributes B/F/A/G/K/R	Held-build Main	Attribute	Damage type	Raw W/S/S attack	Expected neutral damage
+Borin	Protector	1	20	4	1	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Borin	Protector	2	26	6	1	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Borin	Protector	3	32	8	2	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Borin	Protector	5	44	12	2	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Borin	Protector	7	56	16	3	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Borin	Protector	10	74	22	3	1	1/2/0/0/-1/1	Measured Cut II	brawn	physical	3/4/6	4.162
+Lira	Blade	1	15	5	1	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Lira	Blade	2	19	7	1	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Lira	Blade	3	23	9	2	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Lira	Blade	5	31	13	2	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Lira	Blade	7	39	17	3	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Lira	Blade	10	51	23	3	0	0/1/2/0/1/-1	Measured Shot II	agility	physical	3/4/6	4.426
+Mara	Shepherd	1	15	7	1	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Mara	Shepherd	2	19	9	1	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Mara	Shepherd	3	23	11	2	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Mara	Shepherd	5	31	15	2	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Mara	Shepherd	7	39	19	3	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Mara	Shepherd	10	51	25	3	0	0/1/0/0/0/2	Basic Unarmed (untrained)	brawn	physical	1/1/2	1.093
+Oren	Intellect	1	13	7	1	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Oren	Intellect	2	16	9	1	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Oren	Intellect	3	19	11	2	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Oren	Intellect	5	25	15	2	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Oren	Intellect	7	31	19	3	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Oren	Intellect	10	40	25	3	0	0/0/0/1/2/0	True Strike	reason	physical	2/3/5	2.926
+Pip	Shadow	1	13	7	1	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Pip	Shadow	2	16	9	1	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Pip	Shadow	3	19	11	2	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Pip	Shadow	5	25	15	2	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Pip	Shadow	7	31	19	3	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Pip	Shadow	10	40	25	3	0	0/0/2/2/0/-1	Measured Cut II	brawn	physical	3/4/6	3.926
+Vaelis	Arcanist	1	13	13	1	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426
+Vaelis	Arcanist	2	16	15	1	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426
+Vaelis	Arcanist	3	19	17	2	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426
+Vaelis	Arcanist	5	25	21	2	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426
+Vaelis	Arcanist	7	31	25	3	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426
+Vaelis	Arcanist	10	40	31	3	0	-1/0/1/0/2/1	Fire Bolt	knowledge	fire	2/3/5	3.426

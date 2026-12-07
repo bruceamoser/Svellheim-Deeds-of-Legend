@@ -1,0 +1,45 @@
+Group	Actor	Action	Target text	Area stress count	Open turn reference HP	Basic Melee off-turn HP (one target)	Alternating HP per turn	Worksheet HP per turn
+Core	Banshee	Last lament	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	7.248	2.653	4.951	14.497
+Core	Banshee	Last lament	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	14.497	2.653	8.575	14.497
+Core	Banshee	Last lament	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	28.994	2.653	15.823	14.497
+Core	Black Dragon	Caustic breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	10.024	3.032	6.528	20.048
+Core	Black Dragon	Caustic breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	20.048	3.032	11.540	20.048
+Core	Black Dragon	Caustic breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	40.097	3.032	21.564	20.048
+Core	Blue Dragon	Forked lightning	All creatures in a straight line 6 squares long and 1 square wide; no exclusions. Each player rolls defense separately.	1	12.024	3.032	7.528	24.048
+Core	Blue Dragon	Forked lightning	All creatures in a straight line 6 squares long and 1 square wide; no exclusions. Each player rolls defense separately.	2	24.048	3.032	13.540	24.048
+Core	Blue Dragon	Forked lightning	All creatures in a straight line 6 squares long and 1 square wide; no exclusions. Each player rolls defense separately.	4	48.097	3.032	25.564	24.048
+Core	Bronze Dragon	Thunderous breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	9.191	2.653	5.922	18.383
+Core	Bronze Dragon	Thunderous breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	18.383	2.653	10.518	18.383
+Core	Bronze Dragon	Thunderous breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	36.765	2.653	19.709	18.383
+Core	Chorus Maw	Many-mouthed chorus	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	6.894	2.653	4.773	13.787
+Core	Chorus Maw	Many-mouthed chorus	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	13.787	2.653	8.220	13.787
+Core	Chorus Maw	Many-mouthed chorus	Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	27.574	2.653	15.113	13.787
+Core	Cockatrice	Calcifying peck	One adjacent creature.	1	2.162	2.162	2.162	2.162
+Core	Crypt Ghoul	Grave touch	One adjacent creature.	1	3.298	2.653	2.975	3.653
+Core	Ghast	Graveyard claws	One adjacent creature.	1	4.596	2.653	3.624	4.596
+Core	Gold Dragon	Dawnfire breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	12.550	3.032	7.791	25.100
+Core	Gold Dragon	Dawnfire breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	25.100	3.032	14.066	25.100
+Core	Gold Dragon	Dawnfire breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	50.199	3.032	26.615	25.100
+Core	Green Dragon	Bitter mist	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	9.191	2.653	5.922	18.383
+Core	Green Dragon	Bitter mist	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	18.383	2.653	10.518	18.383
+Core	Green Dragon	Bitter mist	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	36.765	2.653	19.709	18.383
+Core	Medusa	Stoneward gaze	Only a creature that can see this creature. One visible creature within 4 squares.	1	4.596	2.653	3.624	4.596
+Core	Red Dragon	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	1	12.024	3.032	7.528	24.048
+Core	Red Dragon	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	2	24.048	3.032	13.540	24.048
+Core	Red Dragon	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	4	48.097	3.032	25.564	24.048
+Core	Rime Dragon	Winter breath	All creatures in a line 6.	1	8.012	3.032	5.522	8.518
+Core	Rime Dragon	Winter breath	All creatures in a line 6.	2	16.024	3.032	9.528	8.518
+Core	Rime Dragon	Winter breath	All creatures in a line 6.	4	32.048	3.032	17.540	8.518
+Core	Walking Furnace	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	1	6.596	2.653	4.624	4.596
+Core	Walking Furnace	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	2	13.191	2.653	7.922	4.596
+Core	Walking Furnace	Furnace breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	4	26.383	2.653	14.518	4.596
+Core	Winter Wolf	Rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	7.248	2.653	4.951	14.497
+Core	Winter Wolf	Rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	14.497	2.653	8.575	14.497
+Core	Winter Wolf	Rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	28.994	2.653	15.823	14.497
+Core	Young Ember Drake	Ember breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	1	5.596	2.653	4.124	4.596
+Core	Young Ember Drake	Ember breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	2	11.191	2.653	6.922	4.596
+Core	Young Ember Drake	Ember breath	All creatures in a cone of 3 rows, 1/3/5 squares wide.	4	22.383	2.653	12.518	4.596
+Svellheim	Dire Draugr Wolf	Pack-leader’s rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	1	7.248	2.653	4.951	14.497
+Svellheim	Dire Draugr Wolf	Pack-leader’s rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	2	14.497	2.653	8.575	14.497
+Svellheim	Dire Draugr Wolf	Pack-leader’s rime breath	All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately.	4	28.994	2.653	15.823	14.497
+Svellheim	Frost-Ghoul	Grave touch	One adjacent creature.	1	3.298	2.653	2.975	3.653

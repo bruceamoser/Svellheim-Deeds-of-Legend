@@ -6,7 +6,7 @@ Svellheim has entered its third year without a thaw. Follow the Ormá from the h
 
 ## Install and open the atlas
 
-1. Install Deeds of Legend 3.7.4 or later and create or open a world using that system. The system’s Foundry package ID is `heroes-of-legend`. The module targets Foundry V14, build 370 or later in the V14 series. [Deeds of Legend system](https://github.com/bruceamoser/deeds-of-legend-foundry)
+1. Install Deeds of Legend 3.8.0 or later and create or open a world using that system. The system’s Foundry package ID is `heroes-of-legend`. The module targets Foundry V14, build 370 or later in the V14 series. [Deeds of Legend system](https://github.com/bruceamoser/deeds-of-legend-foundry)
 2. From Foundry Setup, open **Add-on Modules → Install Module**, paste the manifest URL below and select **Install**.
 
    ```text
@@ -31,7 +31,7 @@ The eleven journals contain 147 pages. They cover the Age of Embers, the two gre
 
 ## Sources and development
 
-The current illustrated gazetteer supplies the setting text, maps, placement register and Hrafnborg directory. The older Entities module supplies the creature identities. The combat adaptations use Deeds of Legend 3.7.4 as their mechanical reference. Each Actor identifies its reference profile in the design notes. [Gazetteer source](https://github.com/bruceamoser/svellheim-gazetteer/tree/f57db8275e65ea98f10fd7b7030e280edab352bc) · [Legacy bestiary](https://github.com/bruceamoser/Svellheim-Entities/tree/173f5c57b0713ce4a134ad3f4e0649740f6be050) · [Deeds system release](https://github.com/bruceamoser/deeds-of-legend-foundry/releases/tag/v3.7.4)
+The current illustrated gazetteer supplies the setting text, maps, placement register and Hrafnborg directory. The older Entities module supplies the creature identities. The combat adaptations use Deeds of Legend 3.7.4 as their mechanical reference. Each Actor identifies its reference profile and revised CV worksheet in the design notes. The seven spellcasting creatures track their own SP on the creature sheet. [Gazetteer source](https://github.com/bruceamoser/svellheim-gazetteer/tree/f57db8275e65ea98f10fd7b7030e280edab352bc) · [Legacy bestiary](https://github.com/bruceamoser/Svellheim-Entities/tree/173f5c57b0713ce4a134ad3f4e0649740f6be050) · [Deeds system release](https://github.com/bruceamoser/deeds-of-legend-foundry/releases/tag/v3.7.4)
 
 Use Node.js 22 or newer and the `zip` command. Build from the repository root.
 
@@ -41,3 +41,7 @@ npm run build
 ```
 
 The installable archive is `dist/svellheim-deeds-of-legend.zip`. Edit journal Markdown in `content/gazetteer`, map coordinates and note targets in `content/maps`, and native Actor documents in `content/bestiary`. The build checks that every map note resolves to a journal page and that journal artwork is present.
+
+## Bestiary review
+
+The action review describes all 48 Svellheim creatures, including changes to their Main actions, maneuvers, reactions and CVs. The companion review covers all 192 core creatures. [Svellheim review](review/svellheim-action-review.md) · [Core action review](review/deeds-action-review.md) · [HP, SP and CV benchmarks](review/cv-audit.md)

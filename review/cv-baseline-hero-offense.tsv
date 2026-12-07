@@ -1,0 +1,11 @@
+Group	Actor	Extra defense Banes to hero attack	Borin	Lira	Mara	Vaelis	Party HP damage per four Mains	Party with Mara healing instead	Party with Vaelis cold instead of fire	Actor HP / party HP DPR	Actor HP / party HP DPR with Mara healing
+Core	Goblin Scrapper	0	3.759	3.978	1.028	2.978	11.744	10.716	11.744	0.681	0.747
+Core	Road Bandit	0	4.162	4.426	1.093	3.426	13.106	12.014	13.106	0.916	0.999
+Core	Wolf	0	3.759	3.978	1.028	2.978	11.744	10.716	11.744	0.852	0.933
+Core	Shield Soldier	0	2.162	2.426	1.000	3.426	9.014	8.014	9.014	1.553	1.747
+Core	Shield Soldier	1	1.759	1.978	1.000	2.978	7.716	6.716	7.716	1.814	2.085
+Core	Shield Soldier	2	1.514	1.706	1.000	2.706	6.925	5.925	6.925	2.022	2.363
+Core	Bridge Troll	0	3.162	3.426	1.000	3.426	11.014	10.014	11.014	2.361	2.596
+Core	Red Dragon	0	1.324	1.519	1.000	1.259	5.102	4.102	7.269	10.976	13.652
+Svellheim	Rootgnaw Grub	0	2.162	2.426	1.000	3.426	9.014	8.014	9.014	2.773	3.120
+Svellheim	Rootgnaw Queen	0	2.162	2.426	1.000	3.426	9.014	8.014	9.014	2.219	2.496
