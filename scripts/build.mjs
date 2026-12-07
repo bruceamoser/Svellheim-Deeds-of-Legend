@@ -60,7 +60,7 @@ for (const journal of journals.values()) {
 }
 
 // Foundry uses document versions to decide whether legacy backgrounds need migrating.
-const stats = { coreVersion: manifest.compatibility.verified, systemId: "heroes-of-legend", systemVersion: "3.7.4" };
+const stats = { coreVersion: manifest.compatibility.verified, systemId: "heroes-of-legend", systemVersion: manifest.relationships.systems[0].compatibility.minimum };
 const scenes = [];
 for (const slug of ["world", "city", "precinct"]) {
   const map = await json(`content/maps/${slug}.json`);

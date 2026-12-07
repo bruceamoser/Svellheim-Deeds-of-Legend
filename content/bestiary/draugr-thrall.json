@@ -82,9 +82,9 @@
       "Asleep"
     ],
     "basicMelee": {
-      "weak": 5,
-      "standard": 3,
-      "strong": 2,
+      "weak": 3,
+      "standard": 2,
+      "strong": 1,
       "defenseAttribute": "agility",
       "orientation": "player-defense"
     },
@@ -101,11 +101,11 @@
           "harmfulOnly": false,
           "hasOutcomes": true,
           "outcomes": {
-            "weak": "5",
-            "standard": "3",
-            "strong": "2"
+            "weak": "3",
+            "standard": "2",
+            "strong": "1"
           },
-          "effect": "5/3/2",
+          "effect": "3/2/1",
           "referenceMarkdown": ""
         },
         {
@@ -195,15 +195,15 @@
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Peat-cold grasp | Agility | 3 + Grappled 2 / 2 + Grappled 1 / 1 |",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Peat-cold grasp | Agility | 3 + Grappled 2 / 2 + Grappled 1 / 1 |",
       "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Shambling Advance | Move 2 toward living prey; difficult ground costs 1; next attack against it +1 Bane. |\n| Defend | +1 Bane |",
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Clinging Recoil | After adjacent attack deals HP damage: attacker gains Slowed 2. |\n| Opportunity Attack | Basic Melee |"
     },
     "details": {
       "flavorMarkdown": "A hand comes through the peat with the digging spade still in its palm. The thralls shuffle toward the nearest voices. Each wears some small thing that once belonged to a neighbor of the diggers.",
-      "specialtyMarkdown": "### Peat-cold grasp\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Grappled 2. **Standard defense:** Grappled 1.\n\n**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.\n\n### Clinging Recoil\n\nAfter an adjacent attacker’s attack resolves and deals HP damage to this creature, apply Slowed 2 to that attacker. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. This grants no grapple, extra damage or equipment destruction.\n\n### Shambling Advance\n\nMove up to 2 squares toward a visible living creature within 6 squares; its next attack against that creature before turn end imposes 1 additional Bane on the player defense. For a player-controlled creature, gain 1 attack Boon instead. It must end closer to that creature than it began. For this movement only, treat difficult ground as normal; pay other costs and provoke normally. One attack only; repeated uses do not stack. This grants no attack and cannot be used while movement is prevented.",
+      "specialtyMarkdown": "### Peat-cold grasp\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Grappled 2. **Standard defense:** Grappled 1.\n\n**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.\n\n### Shambling Advance\n\nMove up to 2 squares toward a visible living creature within 6 squares; its next attack against that creature before turn end imposes 1 additional Bane on the player defense. For a player-controlled creature, gain 1 attack Boon instead. It must end closer to that creature than it began. For this movement only, treat difficult ground as normal; pay other costs and provoke normally. One attack only; repeated uses do not stack. This grants no attack and cannot be used while movement is prevented.\n\n### Clinging Recoil\n\nAfter an adjacent attacker’s attack resolves and deals HP damage to this creature, apply Slowed 2 to that attacker. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. This grants no grapple, extra damage or equipment destruction.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Healing:** Healing-harmed: ordinary healing resolves as Life damage instead; no beneficial riders.\n\n**Against offensive healing:** controller defends with Fortitude if this is player-controlled; a player attacking it still rolls only their attack.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Zombie Shambler profile in Deeds of Legend 3.7.4. CV 9 is an encounter estimate."
+      "designNotesMarkdown": "Adapted from the Zombie Shambler profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.55\n\n**Regeneration per turn:** 0\n\nReference I=5.596, O=1.162. Estimated CV 9.\n\nThe thrall can hold someone in the peat. Its basic and opportunity blows now deal the same 3/2/1 damage as its grasp, without the grapple. Shambling Advance and Clinging Recoil keep it near the quarry while its slow Speed leaves a way out."
     },
     "biography": "A hand comes through the peat with the digging spade still in its palm. The thralls shuffle toward the nearest voices. Each wears some small thing that once belonged to a neighbor of the diggers."
   },

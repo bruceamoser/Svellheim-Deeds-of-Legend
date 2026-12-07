@@ -41,7 +41,7 @@
       "baseMax": 40,
       "sourceText": "40"
     },
-    "cv": 65,
+    "cv": 67,
     "speed": 6,
     "speedSource": "6",
     "alternateSpeeds": [],
@@ -197,18 +197,35 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "call-levy",
+          "category": "maneuver",
+          "name": "Call the levy",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Choose up to two allied undead within 5 squares that can hear the lord. Each may move 1 square toward the same visible position. Each movement resolves separately, uses normal terrain and provokes normally. This order grants no attack.",
+          "referenceMarkdown": "### Call the levy\n\nChoose up to two allied undead within 5 squares that can hear the lord. Each may move 1 square toward the same visible position. Each movement resolves separately, uses normal terrain and provokes normally. This order grants no attack."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates a complete outcome. All attacks use printed Threat unless stated otherwise.",
       "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Lord’s black iron | Fortitude | 13 + Frightened 2 of this creature / 9 + Frightened 1 of this creature / 5 |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Call the levy | Choose up to two allied undead within 5 squares that can hear the lord. Each may move 1 square toward the same visible position. Each movement resolves separately, uses normal terrain and provokes normally. This order grants no attack. |",
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Turn the Blade | Before an adjacent melee attack: +1 Bane to that attack; held weapon required. |\n| Shield Hunker | +1 Bane to blockable attacks; see details. |\n| Opportunity Attack | Basic Melee |"
     },
     "details": {
       "flavorMarkdown": "A black iron glove hangs from the dead rider’s belt. When a hall once swore to furnish troops, a glove like this passed between the two households. The wight has come to collect the levy.",
-      "specialtyMarkdown": "### Lord’s black iron\n\n**Target:** One visible creature within 2 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Weak defense:** Frightened 2 of this creature. **Standard defense:** Frightened 1 of this creature.\n\n### Shield Hunker\n\nBefore a shield-blockable attack resolves, spend its Reaction to impose 1 Bane on player attacks it can block until the start of its next turn. The DA judges blockability. Stacks with Defend through normal Boon/Bane rules, not with another activation of itself.\n\n### Turn the Blade\n\nBefore one adjacent enemy makes a melee attack against this creature, impose 1 Bane on that attack roll. Requires a held melee weapon. Against an NPC attack, grant 1 Boon to the single defense roll instead. Applies to this attack only; it does not grant a counterattack.",
+      "specialtyMarkdown": "### Lord’s black iron\n\n**Target:** One visible creature within 2 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Weak defense:** Frightened 2 of this creature. **Standard defense:** Frightened 1 of this creature.\n\n### Turn the Blade\n\nBefore one adjacent enemy makes a melee attack against this creature, impose 1 Bane on that attack roll. Requires a held melee weapon. Against an NPC attack, grant 1 Boon to the single defense roll instead. Applies to this attack only; it does not grant a counterattack.\n\n### Shield Hunker\n\nBefore a shield-blockable attack resolves, spend its Reaction to impose 1 Bane on player attacks it can block until the start of its next turn. The DA judges blockability. Stacks with Defend through normal Boon/Bane rules, not with another activation of itself.\n\n### Call the levy\n\nChoose up to two allied undead within 5 squares that can hear the lord. Each may move 1 square toward the same visible position. Each movement resolves separately, uses normal terrain and provokes normally. This order grants no attack.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Lifeless Body — Passive:** Does not breathe or eat; only its listed immunities apply.\n\n**Heavy Frame — Passive:** Stability 1; an explicit trait, not a bonus calculated from Size.\n\n**Healing:** Healing-harmed: ordinary healing resolves as Life damage instead; no beneficial riders.\n\n**Against offensive healing:** Its controller uses Fortitude defense when player-controlled; a player attacking it rolls only their attack.\n\n**Senses:** Dark sight 6 squares; ordinary hearing.",
-      "designNotesMarkdown": "Adapted from the Death Knight profile in Deeds of Legend 3.7.4. CV 65 is an encounter estimate."
+      "designNotesMarkdown": "Adapted from the Death Knight profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 5/9/13\n\n**Reference type:** life\n\n**Expected targets:** 1\n\n**Utility factor:** 1.55\n\n**Regeneration per turn:** 0\n\nReference I=2.162, O=11.024. Estimated CV 67.\n\nThe iron blow frightens a challenger. Calling the levy moves two existing undead into position and costs the lord its maneuver. Its armored retinue cannot attack during this order."
     },
     "biography": "A black iron glove hangs from the dead rider’s belt. When a hall once swore to furnish troops, a glove like this passed between the two households. The wight has come to collect the levy."
   },

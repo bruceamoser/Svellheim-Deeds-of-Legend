@@ -144,7 +144,8 @@
             "strong": "0 + Difficult terrain until next turn"
           },
           "effect": "0 + Difficult terrain until next turn; Slowed 2 / 0 + Difficult terrain until next turn; Slowed 1 / 0 + Difficult terrain until next turn",
-          "referenceMarkdown": "### Root snare\n\n**Target:** 5 connected visible ground squares within 6. **Player defense:** Agility. **Damage type:** None.\n\n**Weak defense:** Difficult terrain until next turn; Slowed 2. **Standard defense:** Difficult terrain until next turn; Slowed 1. **Strong defense:** Difficult terrain until next turn.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Limit:** Grounded creatures only. Terrain lasts until the start of this creature’s next turn; conditions decay normally. No entry damage or repeated attack."
+          "referenceMarkdown": "### Root snare\n\n**Target:** 5 connected visible ground squares within 6. **Player defense:** Agility. **Damage type:** None.\n\n**Weak defense:** Difficult terrain until next turn; Slowed 2. **Standard defense:** Difficult terrain until next turn; Slowed 1. **Strong defense:** Difficult terrain until next turn.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Limit:** Grounded creatures only. Terrain lasts until the start of this creature’s next turn; conditions decay normally. No entry damage or repeated attack.\n\n**Cost:** 2 SP. The creature uses a living root in place of a free hand.",
+          "spCost": 2
         },
         {
           "id": "maneuver-0",
@@ -196,20 +197,41 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "sunder-beam",
+          "category": "maneuver",
+          "name": "Tear out a timber",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Pull one unattended, visibly rotten beam or door loose within reach, opening one adjacent square of obstructed ground. The DA identifies what is loose before the choice. This cannot damage creatures or collapse a structure.",
+          "referenceMarkdown": "### Tear out a timber\n\nPull one unattended, visibly rotten beam or door loose within reach, opening one adjacent square of obstructed ground. The DA identifies what is loose before the choice. This cannot damage creatures or collapse a structure."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
       "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Deadfall sweep | Agility | 11 + Push each 4 / 7 + Push each 2 / 4 |\n| Root snare | Agility | 0 + Difficult terrain until next turn; Slowed 2 / 0 + Difficult terrain until next turn; Slowed 1 / 0 + Difficult terrain until next turn |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Weave the Roots | 3 connected difficult ground squares within 3 count as normal until its next turn. |\n| Defend | +1 Bane |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Weave the Roots | 3 connected difficult ground squares within 3 count as normal until its next turn. |\n| Defend | +1 Bane |\n| Tear out a timber | Pull one unattended, visibly rotten beam or door loose within reach, opening one adjacent square of obstructed ground. The DA identifies what is loose before the choice. This cannot damage creatures or collapse a structure. |",
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
     },
     "details": {
       "flavorMarkdown": "In the Ashen Woods a fallen trunk sometimes gets to its feet with the whole root plate at its back. Charcoal burners abandon a cutting when torn stumps begin to face the same direction overnight.",
-      "specialtyMarkdown": "### Deadfall sweep\n\n**Target:** Up to two creatures within 3 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Push each 4. **Standard defense:** Push each 2.\n\n### Root snare\n\n**Target:** 5 connected visible ground squares within 6. **Player defense:** Agility. **Damage type:** None.\n\n**Weak defense:** Difficult terrain until next turn; Slowed 2. **Standard defense:** Difficult terrain until next turn; Slowed 1. **Strong defense:** Difficult terrain until next turn.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Limit:** Grounded creatures only. Terrain lasts until the start of this creature’s next turn; conditions decay normally. No entry damage or repeated attack.\n\n### Weave the Roots\n\nChoose up to 3 connected difficult-terrain ground squares within 3 squares; they count as normal terrain until its next turn. Requires soil or living vegetation; cannot bridge empty space or bypass occupied squares.",
-      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Heavy Frame — Passive:** Stability 2; an explicit creature trait, not a bonus from size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Old Root Guardian profile in Deeds of Legend 3.7.4. CV 60 is an encounter estimate."
+      "specialtyMarkdown": "### Deadfall sweep\n\n**Target:** Up to two creatures within 3 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Push each 4. **Standard defense:** Push each 2.\n\n### Root snare\n\n**Target:** 5 connected visible ground squares within 6. **Player defense:** Agility. **Damage type:** None.\n\n**Weak defense:** Difficult terrain until next turn; Slowed 2. **Standard defense:** Difficult terrain until next turn; Slowed 1. **Strong defense:** Difficult terrain until next turn.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Limit:** Grounded creatures only. Terrain lasts until the start of this creature’s next turn; conditions decay normally. No entry damage or repeated attack.\n\n**Cost:** 2 SP. The creature uses a living root in place of a free hand.\n\n### Weave the Roots\n\nChoose up to 3 connected difficult-terrain ground squares within 3 squares; they count as normal terrain until its next turn. Requires soil or living vegetation; cannot bridge empty space or bypass occupied squares.\n\n### Tear out a timber\n\nPull one unattended, visibly rotten beam or door loose within reach, opening one adjacent square of obstructed ground. The DA identifies what is loose before the choice. This cannot damage creatures or collapse a structure.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Heavy Frame — Passive:** Stability 2; an explicit creature trait, not a bonus from size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Spell reserve:** 6 SP. A safe overnight rest restores the reserve. Resolve opportunity attacks and recheck the caster, target and remaining SP before paying once and resolving a spell.",
+      "designNotesMarkdown": "Adapted from the Old Root Guardian profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 4/7/11\n\n**Reference type:** physical\n\n**Expected targets:** 2\n\n**Utility factor:** 1.5\n\n**Regeneration per turn:** 0\n\nReference I=3.596, O=14.497. Estimated CV 60.\n\nDeadfall sweep can clear two defenders even with no SP. It gets three uses of Root snare and can break an unattended timber barrier as an alternative to preparing roots."
     },
-    "biography": "In the Ashen Woods a fallen trunk sometimes gets to its feet with the whole root plate at its back. Charcoal burners abandon a cutting when torn stumps begin to face the same direction overnight."
+    "biography": "In the Ashen Woods a fallen trunk sometimes gets to its feet with the whole root plate at its back. Charcoal burners abandon a cutting when torn stumps begin to face the same direction overnight.",
+    "sp": {
+      "value": 6,
+      "max": 6
+    }
   },
   "ownership": {
     "default": 0

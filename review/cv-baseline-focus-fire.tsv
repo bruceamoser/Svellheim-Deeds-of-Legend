@@ -1,0 +1,217 @@
+Group	Actor	Attack	Sequence	Extra defense Banes	Hero	First hit expected HP	All hits expected HP	P(0 HP) L1	P(0 HP) L3	P(0 HP) L7	P(0 HP) L10
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Borin	2.426	2.426	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Borin	2.426	4.852	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Borin	2.426	9.704	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Lira	2.926	2.926	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Lira	2.926	5.852	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Lira	2.926	11.704	0.042	0	0	0
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Mara	3.426	3.426	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Mara	3.426	6.852	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Mara	3.426	13.704	0.274	0	0	0
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Oren	3.426	3.426	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Oren	3.426	6.852	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Oren	3.426	13.704	0.681	0.005	0	0
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Pip	2.926	2.926	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Pip	2.926	5.852	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Pip	2.926	11.704	0.267	0.000	0	0
+Core	Goblin Scrapper	Scrap knife	1 hit	0	Vaelis	3.162	3.162	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	2 independent hits	0	Vaelis	3.162	6.324	0	0	0	0
+Core	Goblin Scrapper	Scrap knife	4 independent hits	0	Vaelis	3.162	12.648	0.470	0.001	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Borin	3.426	3.426	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Borin	3.426	6.852	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Borin	3.426	13.704	0.005	0	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Lira	3.926	3.926	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Lira	3.926	7.852	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Lira	3.926	15.704	0.781	0.000	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Mara	4.426	4.426	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Mara	4.426	8.852	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Mara	4.426	17.704	0.976	0.005	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Oren	4.426	4.426	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Oren	4.426	8.852	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Oren	4.426	17.704	1.000	0.274	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Pip	3.926	3.926	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Pip	3.926	7.852	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Pip	3.926	15.704	0.995	0.042	0	0
+Core	Road Bandit	Roadside cut	1 hit	0	Vaelis	4.162	4.162	0	0	0	0
+Core	Road Bandit	Roadside cut	2 independent hits	0	Vaelis	4.162	8.324	0	0	0	0
+Core	Road Bandit	Roadside cut	4 independent hits	0	Vaelis	4.162	16.648	0.999	0.121	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Borin	2.167	2.167	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Borin	2.167	4.333	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Borin	2.167	8.667	0	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Borin	2.460	2.460	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Borin	2.460	4.920	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Borin	2.460	9.840	0	0	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Lira	2.833	2.833	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Lira	2.833	5.667	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Lira	2.833	11.333	0.002	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Lira	3.127	3.127	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Lira	3.127	6.253	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Lira	3.127	12.506	0.036	0	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Mara	3.167	3.167	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Mara	3.167	6.333	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Mara	3.167	12.667	0.050	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Mara	3.460	3.460	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Mara	3.460	6.920	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Mara	3.460	13.840	0.281	0	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Oren	3.167	3.167	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Oren	3.167	6.333	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Oren	3.167	12.667	0.556	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Oren	3.460	3.460	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Oren	3.460	6.920	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Oren	3.460	13.840	0.890	0	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Pip	2.833	2.833	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Pip	2.833	5.667	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Pip	2.833	11.333	0.143	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Pip	3.127	3.127	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Pip	3.127	6.253	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Pip	3.127	12.506	0.498	0	0	0
+Core	Wolf	Snapping jaws	1 hit	0	Vaelis	3.000	3.000	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	0	Vaelis	3.000	6.000	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	0	Vaelis	3.000	12.000	0.322	0	0	0
+Core	Wolf	Snapping jaws	1 hit	1	Vaelis	3.298	3.298	0	0	0	0
+Core	Wolf	Snapping jaws	2 independent hits	1	Vaelis	3.298	6.596	0	0	0	0
+Core	Wolf	Snapping jaws	4 independent hits	1	Vaelis	3.298	13.191	0.732	0	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Borin	3.426	3.426	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Borin	3.426	6.852	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Borin	3.426	13.704	0.005	0	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Lira	3.926	3.926	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Lira	3.926	7.852	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Lira	3.926	15.704	0.781	0.000	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Mara	4.426	4.426	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Mara	4.426	8.852	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Mara	4.426	17.704	0.976	0.005	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Oren	4.426	4.426	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Oren	4.426	8.852	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Oren	4.426	17.704	1.000	0.274	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Pip	3.926	3.926	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Pip	3.926	7.852	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Pip	3.926	15.704	0.995	0.042	0	0
+Core	Shield Soldier	Measured thrust	1 hit	0	Vaelis	4.162	4.162	0	0	0	0
+Core	Shield Soldier	Measured thrust	2 independent hits	0	Vaelis	4.162	8.324	0	0	0	0
+Core	Shield Soldier	Measured thrust	4 independent hits	0	Vaelis	4.162	16.648	0.999	0.121	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Borin	4.920	4.920	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Borin	4.920	9.840	0	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Borin	4.920	19.679	0.629	0	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Lira	5.253	5.253	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Lira	5.253	10.506	0	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Lira	5.253	21.012	0.997	0.183	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Mara	5.920	5.920	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Mara	5.920	11.840	0	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Mara	5.920	23.679	1.000	0.629	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Oren	5.920	5.920	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Oren	5.920	11.840	0.238	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Oren	5.920	23.679	1.000	0.984	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Pip	5.253	5.253	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Pip	5.253	10.506	0.054	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Pip	5.253	21.012	1.000	0.824	0	0
+Core	Bridge Troll	Bridge club	1 hit	0	Vaelis	5.596	5.596	0	0	0	0
+Core	Bridge Troll	Bridge club	2 independent hits	0	Vaelis	5.596	11.191	0.126	0	0	0
+Core	Bridge Troll	Bridge club	4 independent hits	0	Vaelis	5.596	22.383	1.000	0.938	0	0
+Core	Red Dragon	Furnace breath	Breath opener	0	Borin	12.613	12.613	0	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Borin	12.613	20.581	0.656	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Borin	12.613	41.162	1.000	0.996	0	0
+Core	Red Dragon	Furnace breath	Breath opener	0	Lira	11.343	11.343	0	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Lira	11.343	19.391	0.974	0.142	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Lira	11.343	38.782	1.000	1.000	0.463	0
+Core	Red Dragon	Furnace breath	Breath opener	0	Mara	12.613	12.613	0	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Mara	12.613	21.581	0.997	0.437	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Mara	12.613	43.162	1.000	1.000	0.877	0
+Core	Red Dragon	Furnace breath	Breath opener	0	Oren	12.613	12.613	0.661	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Oren	12.613	21.581	1.000	0.880	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Oren	12.613	43.162	1.000	1.000	0.999	0.872
+Core	Red Dragon	Furnace breath	Breath opener	0	Pip	11.343	11.343	0.377	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Pip	11.343	19.391	0.998	0.596	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Pip	11.343	38.782	1.000	1.000	0.979	0.449
+Core	Red Dragon	Furnace breath	Breath opener	0	Vaelis	12.024	12.024	0.526	0	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep	0	Vaelis	12.024	20.562	1.000	0.765	0	0
+Core	Red Dragon	Furnace breath	Breath, sweep, breath, sweep	0	Vaelis	12.024	41.124	1.000	1.000	0.996	0.700
+Core	Red Dragon	Claw sweep	1 hit	0	Borin	7.968	7.968	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Borin	7.968	15.936	0	0	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Borin	7.968	31.871	1.000	0.574	0	0
+Core	Red Dragon	Claw sweep	1 hit	0	Lira	8.048	8.048	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Lira	8.048	16.097	0.612	0	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Lira	8.048	32.193	1.000	1.000	0.020	0
+Core	Red Dragon	Claw sweep	1 hit	0	Mara	8.968	8.968	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Mara	8.968	17.936	0.885	0	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Mara	8.968	35.871	1.000	1.000	0.191	0
+Core	Red Dragon	Claw sweep	1 hit	0	Oren	8.968	8.968	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Oren	8.968	17.936	0.995	0.437	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Oren	8.968	35.871	1.000	1.000	0.980	0.191
+Core	Red Dragon	Claw sweep	1 hit	0	Pip	8.048	8.048	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Pip	8.048	16.097	0.950	0.142	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Pip	8.048	32.193	1.000	1.000	0.780	0.020
+Core	Red Dragon	Claw sweep	1 hit	0	Vaelis	8.538	8.538	0	0	0	0
+Core	Red Dragon	Claw sweep	2 independent hits	0	Vaelis	8.538	17.075	0.982	0.276	0	0
+Core	Red Dragon	Claw sweep	4 independent hits	0	Vaelis	8.538	34.151	1.000	1.000	0.922	0.076
+Core	Red Dragon	Crushing bite	1 hit	0	Borin	8.425	8.425	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Borin	8.425	16.851	0.142	0	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Borin	8.425	33.702	1.000	0.781	0	0
+Core	Red Dragon	Crushing bite	1 hit	0	Lira	10.063	10.063	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Lira	10.063	20.127	0.982	0.276	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Lira	10.063	40.253	1.000	1.000	0.695	0
+Core	Red Dragon	Crushing bite	1 hit	0	Mara	10.063	10.063	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Mara	10.063	20.127	0.982	0.276	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Mara	10.063	40.253	1.000	1.000	0.695	0
+Core	Red Dragon	Crushing bite	1 hit	0	Oren	10.629	10.629	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Oren	10.629	21.258	1.000	0.875	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Oren	10.629	42.516	1.000	1.000	0.999	0.870
+Core	Red Dragon	Crushing bite	1 hit	0	Pip	10.629	10.629	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Pip	10.629	21.258	1.000	0.875	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Pip	10.629	42.516	1.000	1.000	0.999	0.870
+Core	Red Dragon	Crushing bite	1 hit	0	Vaelis	10.629	10.629	0	0	0	0
+Core	Red Dragon	Crushing bite	2 independent hits	0	Vaelis	10.629	21.258	1.000	0.875	0	0
+Core	Red Dragon	Crushing bite	4 independent hits	0	Vaelis	10.629	42.516	1.000	1.000	0.999	0.870
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Borin	4.920	4.920	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Borin	4.920	9.840	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Borin	4.920	19.679	0.629	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Lira	5.253	5.253	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Lira	5.253	10.506	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Lira	5.253	21.012	0.997	0.183	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Mara	5.920	5.920	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Mara	5.920	11.840	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Mara	5.920	23.679	1.000	0.629	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Oren	5.920	5.920	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Oren	5.920	11.840	0.238	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Oren	5.920	23.679	1.000	0.984	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Pip	5.253	5.253	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Pip	5.253	10.506	0.054	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Pip	5.253	21.012	1.000	0.824	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	1 hit	0	Vaelis	5.596	5.596	0	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	2 independent hits	0	Vaelis	5.596	11.191	0.126	0	0	0
+Svellheim	Rootgnaw Grub	Brood mandibles	4 independent hits	0	Vaelis	5.596	22.383	1.000	0.938	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Borin	4.253	4.253	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Borin	4.253	8.506	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Borin	4.253	17.012	0.183	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Lira	5.596	5.596	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Lira	5.596	11.191	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Lira	5.596	22.383	1.000	0.393	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Mara	5.596	5.596	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Mara	5.596	11.191	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Mara	5.596	22.383	1.000	0.393	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Oren	5.920	5.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Oren	5.920	11.840	0.238	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Oren	5.920	23.679	1.000	0.984	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Pip	5.920	5.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Pip	5.920	11.840	0.238	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Pip	5.920	23.679	1.000	0.984	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	1 hit	0	Vaelis	5.920	5.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	2 independent hits	0	Vaelis	5.920	11.840	0.238	0	0	0
+Svellheim	Rootgnaw Queen	Venomous brood-spine	4 independent hits	0	Vaelis	5.920	23.679	1.000	0.984	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Borin	3.920	3.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Borin	3.920	7.840	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Borin	3.920	15.679	0.057	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Lira	4.253	4.253	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Lira	4.253	8.506	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Lira	4.253	17.012	0.824	0.003	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Mara	4.920	4.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Mara	4.920	9.840	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Mara	4.920	19.679	0.984	0.057	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Oren	4.920	4.920	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Oren	4.920	9.840	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Oren	4.920	19.679	0.999	0.629	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Pip	4.253	4.253	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Pip	4.253	8.506	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Pip	4.253	17.012	0.967	0.183	0	0
+Svellheim	Rootgnaw Queen	Driving strike	1 hit	0	Vaelis	4.596	4.596	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	2 independent hits	0	Vaelis	4.596	9.191	0	0	0	0
+Svellheim	Rootgnaw Queen	Driving strike	4 independent hits	0	Vaelis	4.596	18.383	0.993	0.393	0	0

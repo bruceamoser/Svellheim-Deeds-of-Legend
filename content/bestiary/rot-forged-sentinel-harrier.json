@@ -37,11 +37,11 @@
     },
     "attributesSource": "Brawn -1; Fortitude +0; Agility +2; Guile -1; Knowledge +1; Reason +1",
     "health": {
-      "value": 6,
-      "baseMax": 6,
-      "sourceText": "6"
+      "value": 14,
+      "baseMax": 14,
+      "sourceText": "14"
     },
-    "cv": 5,
+    "cv": 10,
     "speed": 6,
     "speedSource": "6; climb 5",
     "alternateSpeeds": [
@@ -123,12 +123,12 @@
           "harmfulOnly": false,
           "hasOutcomes": true,
           "outcomes": {
-            "weak": "3",
-            "standard": "2",
-            "strong": "1"
+            "weak": "5 + Push 1",
+            "standard": "3",
+            "strong": "2"
           },
-          "effect": "3/2/1",
-          "referenceMarkdown": "### Splinter dart\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical."
+          "effect": "5 + Push 1 / 3 / 2",
+          "referenceMarkdown": "### Splinter dart\n\n**Target:** One visible creature within 5 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Push 1 away from the harrier. Apply Stability."
         },
         {
           "id": "maneuver-0",
@@ -180,18 +180,35 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "pace-brute",
+          "category": "reaction",
+          "name": "Pace the brute",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "After a visible allied sentinel brute within 5 squares finishes its ordinary movement, the harrier may move up to 2 squares toward a legal square beside it. Normal terrain and reactions apply. No attack is granted.",
+          "referenceMarkdown": "### Pace the brute\n\nAfter a visible allied sentinel brute within 5 squares finishes its ordinary movement, the harrier may move up to 2 squares toward a legal square beside it. Normal terrain and reactions apply. No attack is granted."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 4/2/1 |\n| Splinter dart | Agility | 3/2/1 |",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 4/2/1 |\n| Splinter dart | Agility | 5 + Push 1 / 3 / 2 |",
       "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Roll Away | Move 2 straight; no opportunities; normal terrain and occupancy. |\n| Defend | +1 Bane |",
-      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Pace the brute | After a visible allied sentinel brute within 5 squares finishes its ordinary movement, the harrier may move up to 2 squares toward a legal square beside it. Normal terrain and reactions apply. No attack is granted. |"
     },
     "details": {
       "flavorMarkdown": "This lightly built sentinel moves from one side of the road to the other, cutting off the easy way home. The light in its chest pulses toward the heavier machine following its tracks.",
-      "specialtyMarkdown": "### Splinter dart\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n### Roll Away\n\nMove up to 2 squares in a straight line without provoking opportunity attacks. Pay normal terrain costs from the 2-square allowance. Normal occupied-square restrictions apply.",
+      "specialtyMarkdown": "### Splinter dart\n\n**Target:** One visible creature within 5 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Push 1 away from the harrier. Apply Stability.\n\n### Roll Away\n\nMove up to 2 squares in a straight line without provoking opportunity attacks. Pay normal terrain costs from the 2-square allowance. Normal occupied-square restrictions apply.\n\n### Pace the brute\n\nAfter a visible allied sentinel brute within 5 squares finishes its ordinary movement, the harrier may move up to 2 squares toward a legal square beside it. Normal terrain and reactions apply. No attack is granted.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Healing:** Construct: ordinary HP healing does not repair it; destroyed at 0. Combat repair requires an explicit repair ability.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Clockwork Scout profile in Deeds of Legend 3.7.4. CV 5 is an encounter estimate."
+      "designNotesMarkdown": "Adapted from the Clockwork Scout profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 2/3/5\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=4.404, O=1.759. Estimated CV 10.\n\nThe splinter dart now herds a target from range. Roll Away and Pace the Brute let it work the flanks; modest HP lets it survive a glancing hit without matching the brute."
     },
     "biography": "This lightly built sentinel moves from one side of the road to the other, cutting off the easy way home. The light in its chest pulses toward the heavier machine following its tracks."
   },

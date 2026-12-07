@@ -41,7 +41,7 @@
       "baseMax": 40,
       "sourceText": "40"
     },
-    "cv": 45,
+    "cv": 46,
     "speed": 4,
     "speedSource": "4",
     "alternateSpeeds": [],
@@ -180,18 +180,35 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "guard-sill",
+          "category": "reaction",
+          "name": "Guard the sill",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a visible enemy walks into an adjacent square while the sentinel is motionless from Become Still, the sentinel can reveal itself. The enemy stops in that square and loses its remaining movement for this move. Forced movement and teleportation bypass the sentinel.",
+          "referenceMarkdown": "### Guard the sill\n\nWhen a visible enemy walks into an adjacent square while the sentinel is motionless from Become Still, the sentinel can reveal itself. The enemy stops in that square and loses its remaining movement for this move. Forced movement and teleportation bypass the sentinel."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates a complete outcome. All attacks use printed Threat unless stated otherwise.",
       "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Cairn maul | Fortitude | 10 + Push 3 / 7 + Push 1 / 4 |",
       "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Become Still | +1 Bane against next attack; ends on movement or next turn. |\n| Defend | +1 Bane |",
-      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Guard the sill | When a visible enemy walks into an adjacent square while the sentinel is motionless from Become Still, the sentinel can reveal itself. The enemy stops in that square and loses its remaining movement for this move. Forced movement and teleportation bypass the sentinel. |"
     },
     "details": {
       "flavorMarkdown": "The upright slab beside the grave door has a face beneath the lichen. The sentinel has stood there so long that the stone has grown into its shoulders. It waits for a foot to cross the sill.",
-      "specialtyMarkdown": "### Cairn maul\n\n**Target:** One visible creature within 2 squares. **Player defense:** Fortitude. **Damage type:** physical.\n\n**Weak defense:** Push 3. **Standard defense:** Push 1.\n\n**Limit:** Apply Stability, terrain costs and normal collision rules to the printed distance.\n\n### Become Still\n\nGain 1 additional Bane against the next player attack before its next turn, or 1 defense Boon when player-controlled. Ends if it voluntarily moves. Does not make it Hidden, alter its resistance or stack with itself.",
+      "specialtyMarkdown": "### Cairn maul\n\n**Target:** One visible creature within 2 squares. **Player defense:** Fortitude. **Damage type:** physical.\n\n**Weak defense:** Push 3. **Standard defense:** Push 1.\n\n**Limit:** Apply Stability, terrain costs and normal collision rules to the printed distance.\n\n### Become Still\n\nGain 1 additional Bane against the next player attack before its next turn, or 1 defense Boon when player-controlled. Ends if it voluntarily moves. Does not make it Hidden, alter its resistance or stack with itself.\n\n### Guard the sill\n\nWhen a visible enemy walks into an adjacent square while the sentinel is motionless from Become Still, the sentinel can reveal itself. The enemy stops in that square and loses its remaining movement for this move. Forced movement and teleportation bypass the sentinel.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Lifeless Body — Passive:** Does not breathe or eat; only its listed immunities apply.\n\n**Heavy Frame — Passive:** Stability 3; an explicit trait, not a bonus calculated from Size.\n\n**Healing:** Ordinary healing deals Life damage to this undead creature. If player-controlled, use Fortitude to defend against offensive healing.",
-      "designNotesMarkdown": "Adapted from the Stone Golem profile in Deeds of Legend 3.7.4. CV 45 is an encounter estimate."
+      "designNotesMarkdown": "Adapted from the Stone Golem profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 4/7/10\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=2.162, O=6.894. Estimated CV 46.\n\nA guardian can spend its Reaction to block a crossing while still. Its maul handles forced movement. Physical resistance 3 already makes the sentinel hard to dislodge."
     },
     "biography": "The upright slab beside the grave door has a face beneath the lichen. The sentinel has stood there so long that the stone has grown into its shoulders. It waits for a foot to cross the sill."
   },

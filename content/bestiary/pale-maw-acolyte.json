@@ -119,7 +119,8 @@
             "strong": "2"
           },
           "effect": "5/3/2",
-          "referenceMarkdown": "### Ember-dimming thread\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy."
+          "referenceMarkdown": "### Ember-dimming thread\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Cost:** 1 SP. Requires a free hand.",
+          "spCost": 1
         },
         {
           "id": "maneuver-0",
@@ -180,11 +181,15 @@
     },
     "details": {
       "flavorMarkdown": "An acolyte listens to the people turned away from a fuel yard. Later someone finds wet ash packed into the vents below a house. A neighbor’s account may be the only evidence the acolyte was there.",
-      "specialtyMarkdown": "### Ember-dimming thread\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy.\n\n### Rattle of the Grave\n\nOne creature within 2 squares that can hear it gains Frightened 1 of this creature. Once per turn; no damage.",
-      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.",
-      "designNotesMarkdown": "Adapted from the Grave Cultist profile in Deeds of Legend 3.7.4. CV 9 is an encounter estimate."
+      "specialtyMarkdown": "### Ember-dimming thread\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy.\n\n**Cost:** 1 SP. Requires a free hand.\n\n### Rattle of the Grave\n\nOne creature within 2 squares that can hear it gains Frightened 1 of this creature. Once per turn; no damage.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Spell reserve:** 4 SP. A safe overnight rest restores the reserve. Resolve opportunity attacks and recheck the caster, target and remaining SP before paying once and resolving a spell.",
+      "designNotesMarkdown": "Adapted from the Grave Cultist profile in Deeds of Legend 3.7.4.\n\n**Reference damage:** 2/3/5\n\n**Reference type:** life\n\n**Expected targets:** 1\n\n**Utility factor:** 1.1\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=3.162. Estimated CV 9.\n\nEmber-dimming thread drains a single target. Four inexpensive casts suit a covert novice. Fear gives it an escape attempt after spending the reserve."
     },
-    "biography": "An acolyte listens to the people turned away from a fuel yard. Later someone finds wet ash packed into the vents below a house. A neighbor’s account may be the only evidence the acolyte was there."
+    "biography": "An acolyte listens to the people turned away from a fuel yard. Later someone finds wet ash packed into the vents below a house. A neighbor’s account may be the only evidence the acolyte was there.",
+    "sp": {
+      "value": 4,
+      "max": 4
+    }
   },
   "ownership": {
     "default": 0
