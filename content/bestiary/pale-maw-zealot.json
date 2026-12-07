@@ -1,0 +1,209 @@
+{
+  "_key": "!actors!33a5ab57b7113531",
+  "_id": "33a5ab57b7113531",
+  "name": "Pale Maw Zealot",
+  "type": "creature",
+  "img": "icons/magic/unholy/silhouette-robe-evil-power.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/magic/unholy/silhouette-robe-evil-power.webp"
+    },
+    "name": "Pale Maw Zealot",
+    "actorLink": false
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 0
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +0; Agility +0; Guile +1; Knowledge +1; Reason +2",
+    "health": {
+      "value": 11,
+      "baseMax": 11,
+      "sourceText": "11"
+    },
+    "cv": 9,
+    "speed": 6,
+    "speedSource": "6",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-1",
+          "category": "main",
+          "name": "Last-breath cry",
+          "abilityId": "",
+          "attributeKey": "fortitude",
+          "defenseSource": "Fortitude",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": "### Last-breath cry\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy."
+        },
+        {
+          "id": "maneuver-0",
+          "category": "maneuver",
+          "name": "Rattle of the Grave",
+          "abilityId": "monster-rattle-bones",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "One hearing target within 2: Frightened 1 of this creature.",
+          "referenceMarkdown": "### Rattle of the Grave\n\nOne creature within 2 squares that can hear it gains Frightened 1 of this creature. Once per turn; no damage."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "setting-maneuver",
+          "category": "maneuver",
+          "name": "Cry in the dark",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "One ally of the Pale Maw within 3 squares that can hear the cry may move 1 square toward the zealot. Obey terrain and normal reactions.",
+          "referenceMarkdown": "### Cry in the dark\n\nOne ally of the Pale Maw within 3 squares that can hear the cry may move 1 square toward the zealot. Obey terrain and normal reactions."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Last-breath cry | Fortitude | 5/3/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Rattle of the Grave | One hearing target within 2: Frightened 1 of this creature. |\n| Defend | +1 Bane |\n| Cry in the dark | One ally of the Pale Maw within 3 squares that can hear the cry may move 1 square toward the zealot. Obey terrain and normal reactions. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "The zealot speaks quietly while a crowd still hopes for a fresh cart of wood. When the empty cart returns, the same voice carries to the far end of the square.",
+      "specialtyMarkdown": "### Last-breath cry\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** Life.\n\n**Spell:** Provokes when cast beside an enemy.\n\n### Rattle of the Grave\n\nOne creature within 2 squares that can hear it gains Frightened 1 of this creature. Once per turn; no damage.\n\n### Cry in the dark\n\nOne ally of the Pale Maw within 3 squares that can hear the cry may move 1 square toward the zealot. Obey terrain and normal reactions.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.",
+      "designNotesMarkdown": "Adapted from the Grave Cultist profile in Deeds of Legend 3.7.4. CV 9 is an encounter estimate."
+    },
+    "biography": "The zealot speaks quietly while a crowd still hopes for a fresh cart of wood. When the empty cart returns, the same voice carries to the far end of the square."
+  },
+  "ownership": {
+    "default": 0
+  }
+}

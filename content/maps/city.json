@@ -1,0 +1,266 @@
+{
+  "name": "Hrafnborg",
+  "slug": "city",
+  "width": 3150,
+  "height": 2100,
+  "background": "assets/maps/city.webp",
+  "journal": "10-hrafnborg-streets",
+  "pins": [
+    {
+      "name": "Harald’s Great Hall",
+      "x": 1566,
+      "y": 198,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "01. Harald’s Great Hall"
+    },
+    {
+      "name": "Ever-Ember Shrine",
+      "x": 1746,
+      "y": 618,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "02. Ever-Ember Shrine"
+    },
+    {
+      "name": "The spring grove",
+      "x": 1956,
+      "y": 519,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "03. The spring grove"
+    },
+    {
+      "name": "Keeper houses",
+      "x": 2247,
+      "y": 660,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "04. Keeper houses"
+    },
+    {
+      "name": "Hall of the Law-Speaker",
+      "x": 2241,
+      "y": 861,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "05. Hall of the Law-Speaker"
+    },
+    {
+      "name": "Temple of Thunar",
+      "x": 1086,
+      "y": 822,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "06. Temple of Thunar"
+    },
+    {
+      "name": "The Long-Market",
+      "x": 1605,
+      "y": 918,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "07. The Long-Market"
+    },
+    {
+      "name": "Chainwardens’ Ledger-House",
+      "x": 1404,
+      "y": 840,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "08. Chainwardens’ Ledger-House"
+    },
+    {
+      "name": "Main Gate and watchroom",
+      "x": 384,
+      "y": 303,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "09. Main Gate and watchroom"
+    },
+    {
+      "name": "East Gate and guard station",
+      "x": 2724,
+      "y": 309,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "10. East Gate and guard station"
+    },
+    {
+      "name": "West Wall Tower",
+      "x": 123,
+      "y": 528,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "11. West Wall Tower"
+    },
+    {
+      "name": "Tanneries and postern",
+      "x": 342,
+      "y": 1356,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "12. Tanneries and postern"
+    },
+    {
+      "name": "The Chain-Boom",
+      "x": 1173,
+      "y": 1845,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "13. The Chain-Boom"
+    },
+    {
+      "name": "Pilots’ landing and public quay",
+      "x": 1542,
+      "y": 1428,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "14. Pilots’ landing and public quay"
+    },
+    {
+      "name": "Boatyard and haul-out",
+      "x": 576,
+      "y": 1686,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "15. Boatyard and haul-out"
+    },
+    {
+      "name": "Chandlery, net loft, and ropewalk",
+      "x": 909,
+      "y": 1677,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "16. Chandlery, net loft, and ropewalk"
+    },
+    {
+      "name": "Fish landing and curing racks",
+      "x": 2700,
+      "y": 1626,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "17. Fish landing and curing racks"
+    },
+    {
+      "name": "Crown storehouses and weighhouse",
+      "x": 2454,
+      "y": 1584,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "18. Crown storehouses and weighhouse"
+    },
+    {
+      "name": "Ashwright fuel yard",
+      "x": 2106,
+      "y": 1425,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "19. Ashwright fuel yard"
+    },
+    {
+      "name": "The Bent Oar",
+      "x": 1149,
+      "y": 1314,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "20. The Bent Oar"
+    },
+    {
+      "name": "Gull House",
+      "x": 909,
+      "y": 1254,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "21. Gull House"
+    },
+    {
+      "name": "The Carter’s Rest",
+      "x": 639,
+      "y": 582,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "22. The Carter’s Rest"
+    },
+    {
+      "name": "East stables and Lantern Road yard",
+      "x": 2904,
+      "y": 1188,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "23. East stables and Lantern Road yard"
+    },
+    {
+      "name": "The quayside smithy",
+      "x": 2475,
+      "y": 1293,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "24. The quayside smithy"
+    },
+    {
+      "name": "Common ovens",
+      "x": 2691,
+      "y": 1428,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "25. Common ovens"
+    },
+    {
+      "name": "Draw-well and washhouse",
+      "x": 1701,
+      "y": 1317,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "26. Draw-well and washhouse"
+    },
+    {
+      "name": "Menders’ House",
+      "x": 1989,
+      "y": 1065,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "27. Menders’ House"
+    },
+    {
+      "name": "The winter lodgings",
+      "x": 795,
+      "y": 339,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "28. The winter lodgings"
+    },
+    {
+      "name": "Cloth and leather row",
+      "x": 789,
+      "y": 687,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "29. Cloth and leather row"
+    },
+    {
+      "name": "The burial house",
+      "x": 561,
+      "y": 471,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "30. The burial house"
+    },
+    {
+      "name": "Bathhouse and wood yard",
+      "x": 1929,
+      "y": 1227,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "31. Bathhouse and wood yard"
+    },
+    {
+      "name": "Carvers’ lane",
+      "x": 1020,
+      "y": 1071,
+      "icon": "house",
+      "journal": "10-hrafnborg-streets",
+      "page": "32. Carvers’ lane"
+    }
+  ]
+}

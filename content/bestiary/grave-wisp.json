@@ -1,0 +1,235 @@
+{
+  "_key": "!actors!a0ac04e50244da4b",
+  "_id": "a0ac04e50244da4b",
+  "name": "Grave-Wisp",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/grave-wisp.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/grave-wisp.webp"
+    },
+    "name": "Grave-Wisp",
+    "actorLink": false
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": -2
+      },
+      "fortitude": {
+        "base": 0
+      },
+      "agility": {
+        "base": 2
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn -2; Fortitude +0; Agility +2; Guile +1; Knowledge +0; Reason +1",
+    "health": {
+      "value": 6,
+      "baseMax": 6,
+      "sourceText": "6"
+    },
+    "cv": 7,
+    "speed": 0,
+    "speedSource": "0; fly 6",
+    "alternateSpeeds": [
+      {
+        "mode": "fly",
+        "value": 6
+      }
+    ],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [
+      "Bleeding",
+      "Poisoned",
+      "Asleep"
+    ],
+    "basicMelee": {
+      "weak": 4,
+      "standard": 2,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "4",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "4/2/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-1",
+          "category": "main",
+          "name": "Light of the lost",
+          "abilityId": "",
+          "attributeKey": "fortitude",
+          "defenseSource": "Fortitude",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "3",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "3/2/1",
+          "referenceMarkdown": "### Light of the lost\n\n**Target:** One visible creature within 3 squares. **Player defense:** Fortitude. **Damage type:** cold."
+        },
+        {
+          "id": "maneuver-0",
+          "category": "maneuver",
+          "name": "Guide the Light",
+          "abilityId": "monster-guide-the-light",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Brightly light 3 connected squares within 3 until its next turn.",
+          "referenceMarkdown": "### Guide the Light\n\nBrightly light up to 3 connected squares within 3 squares until the start of this creature's next turn. Requires an unobstructed path from this creature to each square; it may choose unlit squares. Ordinary darkness imposes no Boons or Banes for seeing those squares; cover, concealment and hiding still use the normal rules. This neither reveals Hidden creatures automatically nor penetrates opaque obstacles. Reusing this ability replaces its previous illuminated area."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Flicker Aside",
+          "abilityId": "monster-flicker-aside",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "After taking HP damage: teleport 1 to a visible empty legal square.",
+          "referenceMarkdown": "### Flicker Aside\n\nAfter an attack resolves and deals HP damage to this creature, teleport to a visible empty square within 1 square. This creature must survive and remain capable. The destination must support its footprint and be reachable by an unobstructed straight path; this does not pass through walls or occupied squares. No opportunity attacks from this teleport. No trigger from a free attack; no attack is granted."
+        },
+        {
+          "id": "reaction-1",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "setting-maneuver",
+          "category": "maneuver",
+          "name": "Borrow a lantern",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Extinguish one unattended ordinary candle or wick lamp within 1 square. Until its next turn the wisp can give off light of the same color. Magical flames and the Ever-Ember are unaffected.",
+          "referenceMarkdown": "### Borrow a lantern\n\nExtinguish one unattended ordinary candle or wick lamp within 1 square. Until its next turn the wisp can give off light of the same color. Magical flames and the Ever-Ember are unaffected."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 4/2/1 |\n| Light of the lost | Fortitude | 3/2/1 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Guide the Light | Brightly light 3 connected squares within 3 until its next turn. |\n| Defend | +1 Bane |\n| Borrow a lantern | Extinguish one unattended ordinary candle or wick lamp within 1 square. Until its next turn the wisp can give off light of the same color. Magical flames and the Ever-Ember are unaffected. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Flicker Aside | After taking HP damage: teleport 1 to a visible empty legal square. |\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "In the long dark a winter traveler sees a small light just ahead. As the trail bends away from the road the light keeps precisely the pace of the coldest walker.",
+      "specialtyMarkdown": "### Light of the lost\n\n**Target:** One visible creature within 3 squares. **Player defense:** Fortitude. **Damage type:** cold.\n\n### Flicker Aside\n\nAfter an attack resolves and deals HP damage to this creature, teleport to a visible empty square within 1 square. This creature must survive and remain capable. The destination must support its footprint and be reachable by an unobstructed straight path; this does not pass through walls or occupied squares. No opportunity attacks from this teleport. No trigger from a free attack; no attack is granted.\n\n### Guide the Light\n\nBrightly light up to 3 connected squares within 3 squares until the start of this creature's next turn. Requires an unobstructed path from this creature to each square; it may choose unlit squares. Ordinary darkness imposes no Boons or Banes for seeing those squares; cover, concealment and hiding still use the normal rules. This neither reveals Hidden creatures automatically nor penetrates opaque obstacles. Reusing this ability replaces its previous illuminated area.\n\n### Borrow a lantern\n\nExtinguish one unattended ordinary candle or wick lamp within 1 square. Until its next turn the wisp can give off light of the same color. Magical flames and the Ever-Ember are unaffected.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Healing:** Healing-harmed: ordinary healing resolves as Life damage instead; no beneficial riders.\n\n**Against offensive healing:** controller defends with Fortitude if this is player-controlled; a player attacking it still rolls only their attack.\n\n**Senses:** Dark sight 6 squares.",
+      "designNotesMarkdown": "Adapted from the Grave Wisp profile in Deeds of Legend 3.7.4. CV 7 is an encounter estimate."
+    },
+    "biography": "In the long dark a winter traveler sees a small light just ahead. As the trail bends away from the road the light keeps precisely the pace of the coldest walker."
+  },
+  "ownership": {
+    "default": 0
+  }
+}

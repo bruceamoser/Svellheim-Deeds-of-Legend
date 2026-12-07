@@ -1,0 +1,218 @@
+{
+  "_key": "!actors!ec949e7bea027dbe",
+  "_id": "ec949e7bea027dbe",
+  "name": "Grave-Singer",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/grave-singer.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/grave-singer.webp"
+    },
+    "name": "Grave-Singer",
+    "actorLink": false
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": -1
+      },
+      "fortitude": {
+        "base": 0
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn -1; Fortitude +0; Agility +1; Guile +1; Knowledge +1; Reason +2",
+    "health": {
+      "value": 16,
+      "baseMax": 16,
+      "sourceText": "16"
+    },
+    "cv": 25,
+    "speed": 6,
+    "speedSource": "6",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [
+      "Bleeding",
+      "Poisoned",
+      "Asleep"
+    ],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-1",
+          "category": "main",
+          "name": "Burial elegy",
+          "abilityId": "",
+          "attributeKey": "reason",
+          "defenseSource": "Reason",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5 + Dazed 2",
+            "standard": "3 + Dazed 1",
+            "strong": "2"
+          },
+          "effect": "5 + Dazed 2 / 3 + Dazed 1 / 2",
+          "referenceMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy."
+        },
+        {
+          "id": "maneuver-0",
+          "category": "maneuver",
+          "name": "Spectral Passage",
+          "abilityId": "monster-spectral-passage",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Move up to 2 squares through nonliving walls, finishing in a visible legal empty space. Cannot cross living bodies or remain in a wall. Provokes on leaving reach; does not bypass a ward expressly barring spirits.",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Answering Lament",
+          "abilityId": "monster-answering-lament",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "After taking HP damage: a hearing attacker within 3 gains Frightened 2.",
+          "referenceMarkdown": "### Answering Lament\n\nAfter an attack resolves and deals HP damage to this creature, one visible attacker within 3 squares that can hear it gains Frightened 2 of this creature. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible."
+        },
+        {
+          "id": "reaction-1",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Burial elegy | Reason | 5 + Dazed 2 / 3 + Dazed 1 / 2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Spectral Passage | Move up to 2 squares through nonliving walls, finishing in a visible legal empty space. Cannot cross living bodies or remain in a wall. Provokes on leaving reach; does not bypass a ward expressly barring spirits. |\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Answering Lament | After taking HP damage: a hearing attacker within 3 gains Frightened 2. |\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "A skald’s last song comes back in a voice the family recognizes. Some grave-singers can be drawn into answering a verse. Others sing for the draugr already gathering outside the hall.",
+      "specialtyMarkdown": "### Burial elegy\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy.\n\n### Answering Lament\n\nAfter an attack resolves and deals HP damage to this creature, one visible attacker within 3 squares that can hear it gains Frightened 2 of this creature. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Anchor Bound:** A burial verse binds the singer to its grave. A creature holding a token from the grave can spend its Main Action reciting the verse aloud to remove the singer’s physical damage resistance until the reader’s next turn.\n\n**Healing:** Spirit: ordinary magical HP healing applies; potions cannot be swallowed.\n\n**Senses:** Ordinary sight and hearing.",
+      "designNotesMarkdown": "Adapted from the Ghost — Sorrow-bound profile in Deeds of Legend 3.7.4. CV 25 is an encounter estimate."
+    },
+    "biography": "A skald’s last song comes back in a voice the family recognizes. Some grave-singers can be drawn into answering a verse. Others sing for the draugr already gathering outside the hall."
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "_key": "!actors!ddb04de724f66950",
+  "_id": "ddb04de724f66950",
+  "name": "Drowned Wolf",
+  "type": "creature",
+  "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/magic/death/undead-skeleton-deformed-red.webp"
+    },
+    "name": "Drowned Wolf",
+    "actorLink": false
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 2
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": -2
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +1; Agility +2; Guile +0; Knowledge -2; Reason +1",
+    "health": {
+      "value": 10,
+      "baseMax": 10,
+      "sourceText": "10"
+    },
+    "cv": 9,
+    "speed": 8,
+    "speedSource": "8; swim 6",
+    "alternateSpeeds": [
+      {
+        "mode": "swim",
+        "value": 6
+      }
+    ],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [
+      "Bleeding",
+      "Poisoned",
+      "Asleep"
+    ],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-1",
+          "category": "main",
+          "name": "Waterlogged jaws",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "4",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "4/3/2",
+          "referenceMarkdown": "### Waterlogged jaws\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical."
+        },
+        {
+          "id": "main-2",
+          "category": "main",
+          "name": "Pinning bite",
+          "abilityId": "",
+          "attributeKey": "brawn",
+          "defenseSource": "Brawn",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "3 + Grappled 1",
+            "standard": "2 + Grappled 1",
+            "strong": "1"
+          },
+          "effect": "3 + Grappled 1 / 2 + Grappled 1 / 1",
+          "referenceMarkdown": "### Pinning bite\n\n**Target:** One adjacent creature. **Player defense:** Brawn. **Damage type:** physical.\n\n**Weak defense:** Grappled 1. **Standard defense:** Grappled 1.\n\n**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold."
+        },
+        {
+          "id": "maneuver-0",
+          "category": "maneuver",
+          "name": "Circle the Prey",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "If another conscious, non-Paralyzed ally (not an uncommanded summon) is adjacent to an adjacent enemy, move up to 2 squares without provoking from that enemy. End adjacent to it. Other opportunity attacks and terrain costs apply.",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Follow the Pack",
+          "abilityId": "monster-follow-the-pack",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "After an ally closes on an enemy within 3: move 2 to that ally; provokes.",
+          "referenceMarkdown": "### Follow the Pack\n\nAfter a visible active ally ends voluntary movement adjacent to a visible enemy within 3 squares of this creature, move up to 2 squares, ending adjacent to that ally. Pay normal terrain costs and provoke normally. The ally must be conscious and not Paralyzed; an uncommanded summon cannot trigger this. No attack or command is granted, and movement granted by a free attack cannot trigger it."
+        },
+        {
+          "id": "reaction-1",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "setting-maneuver",
+          "category": "maneuver",
+          "name": "Beneath the landing",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "While swimming, move up to 2 squares toward an audible creature standing on a dock or on ice above the water. The wolf must remain in the water. This movement grants no attack.",
+          "referenceMarkdown": "### Beneath the landing\n\nWhile swimming, move up to 2 squares toward an audible creature standing on a dock or on ice above the water. The wolf must remain in the water. This movement grants no attack."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Waterlogged jaws | Agility | 4/3/2 |\n| Pinning bite | Brawn | 3 + Grappled 1 / 2 + Grappled 1 / 1 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Circle the Prey | If another conscious, non-Paralyzed ally (not an uncommanded summon) is adjacent to an adjacent enemy, move up to 2 squares without provoking from that enemy. End adjacent to it. Other opportunity attacks and terrain costs apply. |\n| Defend | +1 Bane |\n| Beneath the landing | While swimming, move up to 2 squares toward an audible creature standing on a dock or on ice above the water. The wolf must remain in the water. This movement grants no attack. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Follow the Pack | After an ally closes on an enemy within 3: move 2 to that ally; provokes. |\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Pale drops mark the river ice long after the pack has gone. Fishers on Urdvatn know to check underneath a landing before climbing down. A drowned wolf can wait below the planks for the sound of boots.",
+      "specialtyMarkdown": "### Waterlogged jaws\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n### Pinning bite\n\n**Target:** One adjacent creature. **Player defense:** Brawn. **Damage type:** physical.\n\n**Weak defense:** Grappled 1. **Standard defense:** Grappled 1.\n\n**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.\n\n### Follow the Pack\n\nAfter a visible active ally ends voluntary movement adjacent to a visible enemy within 3 squares of this creature, move up to 2 squares, ending adjacent to that ally. Pay normal terrain costs and provoke normally. The ally must be conscious and not Paralyzed; an uncommanded summon cannot trigger this. No attack or command is granted, and movement granted by a free attack cannot trigger it.\n\n### Beneath the landing\n\nWhile swimming, move up to 2 squares toward an audible creature standing on a dock or on ice above the water. The wolf must remain in the water. This movement grants no attack.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Pack Hunter:** When attacking a target adjacent to another active ally, impose 1 additional Bane on that target’s defense (or gain 1 attack Boon when controlled). Unconscious, Paralyzed and uncommanded summoned allies do not qualify.\n\n**Healing:** Ordinary healing deals Life damage to this undead creature. If player-controlled, use Fortitude to defend against offensive healing.\n\n**Senses:** Blind. Tracks living creatures by scent and sound within 6 squares.",
+      "designNotesMarkdown": "Adapted from the Wolf profile in Deeds of Legend 3.7.4. CV 9 is an encounter estimate."
+    },
+    "biography": "Pale drops mark the river ice long after the pack has gone. Fishers on Urdvatn know to check underneath a landing before climbing down. A drowned wolf can wait below the planks for the sound of boots."
+  },
+  "ownership": {
+    "default": 0
+  }
+}

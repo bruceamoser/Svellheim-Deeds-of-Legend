@@ -1,0 +1,474 @@
+{
+  "name": "Svellheim",
+  "slug": "world",
+  "width": 5520,
+  "height": 3966,
+  "background": "assets/maps/world.webp",
+  "journal": "04-atlas",
+  "pins": [
+    {
+      "name": "Hrafnborg",
+      "x": 702,
+      "y": 2862,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Hrafnborg"
+    },
+    {
+      "name": "Saltvik",
+      "x": 1350,
+      "y": 3132,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Saltvik"
+    },
+    {
+      "name": "Ketilsfjord",
+      "x": 318,
+      "y": 2358,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Ketilsfjord"
+    },
+    {
+      "name": "Grátholm",
+      "x": 2028,
+      "y": 3246,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Grátholm"
+    },
+    {
+      "name": "Brimstead",
+      "x": 3792,
+      "y": 3252,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Brimstead"
+    },
+    {
+      "name": "Eldøy",
+      "x": 366,
+      "y": 3468,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Eldøy"
+    },
+    {
+      "name": "Thornwall",
+      "x": 1716,
+      "y": 2796,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Thornwall"
+    },
+    {
+      "name": "Ormsund",
+      "x": 3144,
+      "y": 3270,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Ormsund"
+    },
+    {
+      "name": "Strandvik",
+      "x": 1614,
+      "y": 3216,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Strandvik"
+    },
+    {
+      "name": "Myrkwood",
+      "x": 1164,
+      "y": 1680,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Myrkwood"
+    },
+    {
+      "name": "Kolhavn",
+      "x": 2454,
+      "y": 2658,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Kolhavn"
+    },
+    {
+      "name": "Askveld",
+      "x": 3288,
+      "y": 2796,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Askveld"
+    },
+    {
+      "name": "Rindgate",
+      "x": 4530,
+      "y": 2406,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Rindgate"
+    },
+    {
+      "name": "Stairwatch",
+      "x": 2286,
+      "y": 2124,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Stairwatch"
+    },
+    {
+      "name": "Cairn Ness",
+      "x": 3858,
+      "y": 2694,
+      "icon": "anchor",
+      "journal": "02-hrafnborg",
+      "page": "Cairn Ness"
+    },
+    {
+      "name": "Reedbank",
+      "x": 4158,
+      "y": 2694,
+      "icon": "anchor",
+      "journal": "02-hrafnborg",
+      "page": "Reedbank"
+    },
+    {
+      "name": "Beinvaka",
+      "x": 3306,
+      "y": 2256,
+      "icon": "village",
+      "journal": "02-hrafnborg",
+      "page": "Beinvaka"
+    },
+    {
+      "name": "Frozen City",
+      "x": 2706,
+      "y": 588,
+      "icon": "ruins",
+      "journal": "02-hrafnborg",
+      "page": "The Frozen City"
+    },
+    {
+      "name": "Chain-Boom",
+      "x": 480,
+      "y": 3096,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Chain-Boom"
+    },
+    {
+      "name": "Salt-Pines",
+      "x": 762,
+      "y": 2376,
+      "icon": "mountain",
+      "journal": "09-landmarks",
+      "page": "Salt-Pines"
+    },
+    {
+      "name": "Siren’s Rock",
+      "x": 2826,
+      "y": 3504,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Siren’s Rock"
+    },
+    {
+      "name": "Mast-Forest",
+      "x": 1956,
+      "y": 3504,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "Mast-Forest"
+    },
+    {
+      "name": "Echoing Caves",
+      "x": 330,
+      "y": 3750,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Echoing Caves"
+    },
+    {
+      "name": "Vent-Gardens",
+      "x": 498,
+      "y": 3654,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Vent-Gardens"
+    },
+    {
+      "name": "Grove of Upsal",
+      "x": 858,
+      "y": 3666,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Grove of Upsal"
+    },
+    {
+      "name": "High-Hall",
+      "x": 1776,
+      "y": 906,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "High-Hall"
+    },
+    {
+      "name": "Titan’s Stair",
+      "x": 2532,
+      "y": 1980,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Titan’s Stair"
+    },
+    {
+      "name": "Ormá headwaters",
+      "x": 1662,
+      "y": 1236,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Ormá headwaters"
+    },
+    {
+      "name": "Walking Stones",
+      "x": 1782,
+      "y": 1662,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Walking Stones"
+    },
+    {
+      "name": "Myrvatn",
+      "x": 1020,
+      "y": 1980,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "Myrvatn"
+    },
+    {
+      "name": "Methane Vents",
+      "x": 972,
+      "y": 1434,
+      "icon": "mountain",
+      "journal": "09-landmarks",
+      "page": "Methane Vents"
+    },
+    {
+      "name": "Askfoss",
+      "x": 3570,
+      "y": 2940,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Askfoss"
+    },
+    {
+      "name": "Charcoal Keep",
+      "x": 2712,
+      "y": 2418,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Charcoal Keep"
+    },
+    {
+      "name": "Asksjø",
+      "x": 2958,
+      "y": 2664,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "Asksjø"
+    },
+    {
+      "name": "Bone-Fields",
+      "x": 3456,
+      "y": 2064,
+      "icon": "mountain",
+      "journal": "09-landmarks",
+      "page": "Bone-Fields"
+    },
+    {
+      "name": "Ivory Tower",
+      "x": 3936,
+      "y": 2058,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Ivory Tower"
+    },
+    {
+      "name": "Hornvatn",
+      "x": 4236,
+      "y": 2346,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "Hornvatn"
+    },
+    {
+      "name": "Iron Bogs",
+      "x": 984,
+      "y": 1536,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Iron Bogs"
+    },
+    {
+      "name": "Ashen Woods",
+      "x": 2190,
+      "y": 1890,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Ashen Woods"
+    },
+    {
+      "name": "Ormá",
+      "x": 2184,
+      "y": 2238,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Ormá"
+    },
+    {
+      "name": "Djupá",
+      "x": 1422,
+      "y": 2142,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Djupá"
+    },
+    {
+      "name": "Saltá",
+      "x": 1470,
+      "y": 2700,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Saltá"
+    },
+    {
+      "name": "Grátelva",
+      "x": 2070,
+      "y": 2934,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Grátelva"
+    },
+    {
+      "name": "Kolbekk",
+      "x": 2748,
+      "y": 2724,
+      "icon": "waterfall",
+      "journal": "09-landmarks",
+      "page": "Kolbekk"
+    },
+    {
+      "name": "Urdvatn",
+      "x": 3996,
+      "y": 2694,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "Urdvatn"
+    },
+    {
+      "name": "East-shore ring fort",
+      "x": 4164,
+      "y": 2658,
+      "icon": "anchor",
+      "journal": "09-landmarks",
+      "page": "East-shore ring fort"
+    },
+    {
+      "name": "Aurora Spire",
+      "x": 4164,
+      "y": 588,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Aurora Spire"
+    },
+    {
+      "name": "Ancestral Lumenkin coves",
+      "x": 4770,
+      "y": 1260,
+      "icon": "mountain",
+      "journal": "09-landmarks",
+      "page": "Ancestral Lumenkin coves"
+    },
+    {
+      "name": "Splintered Fjords",
+      "x": 606,
+      "y": 3018,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Splintered Fjords"
+    },
+    {
+      "name": "Weeping Coast",
+      "x": 3078,
+      "y": 3480,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Weeping Coast"
+    },
+    {
+      "name": "Singing Islands",
+      "x": 540,
+      "y": 3606,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Singing Islands"
+    },
+    {
+      "name": "Frozen Steppe",
+      "x": 4020,
+      "y": 1842,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Frozen Steppe"
+    },
+    {
+      "name": "Throat of the World",
+      "x": 3378,
+      "y": 1302,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The Throat of the World"
+    },
+    {
+      "name": "Inland waters",
+      "x": 2796,
+      "y": 2670,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The inland waters"
+    },
+    {
+      "name": "White Waste",
+      "x": 2964,
+      "y": 240,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "The White Waste"
+    },
+    {
+      "name": "Midgard’s Shield",
+      "x": 2202,
+      "y": 1296,
+      "icon": "mountain",
+      "journal": "04-atlas",
+      "page": "Midgard’s Shield"
+    },
+    {
+      "name": "Surt’s Forge",
+      "x": 3276,
+      "y": 774,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Surt’s Forge"
+    },
+    {
+      "name": "Steam-Oasis",
+      "x": 3300,
+      "y": 1530,
+      "icon": "ruins",
+      "journal": "09-landmarks",
+      "page": "Steam-Oasis"
+    }
+  ]
+}

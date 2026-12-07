@@ -1,0 +1,11 @@
+{
+  "name": "svellheim-deeds-of-legend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/build.mjs" },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5",
+    "marked": "15.0.12"
+  }
+}

@@ -1,0 +1,43 @@
+# The World of Svellheim
+
+Svellheim has entered its third year without a thaw. Follow the Ormá from the high passes to the southern ports, walk the streets of Hrafnborg, or open a cairn and meet the dead who guard it. This setting module works in a Deeds of Legend world on Foundry Virtual Tabletop.
+
+![The painted world map of Svellheim](assets/maps/svellheim-painted-atlas.webp)
+
+## Install and open the atlas
+
+1. Install Deeds of Legend 3.7.4 or later and create or open a world using that system. The system’s Foundry package ID is `heroes-of-legend`. The module targets Foundry V14, build 370 or later in the V14 series. [Deeds of Legend system](https://github.com/bruceamoser/deeds-of-legend-foundry)
+2. From Foundry Setup, open **Add-on Modules → Install Module**, paste the manifest URL below and select **Install**.
+
+   ```text
+   https://github.com/bruceamoser/Svellheim-Deeds-of-Legend/releases/latest/download/module.json
+   ```
+
+3. Enter the world as GM and enable **The World of Svellheim** under **Manage Modules**.
+4. In **Compendium Packs**, open **Svellheim • World Atlas**, open **The World of Svellheim** and import it with all content selected. Foundry uses its Adventure importer to bring in the maps and their journal targets together. Reimporting can overwrite local edits to the imported documents.
+5. Open **Scenes → Svellheim → Svellheim** to view the world map. Activate the scene to show it to the table. Enable map-note display in the canvas controls and double-click a pin to open its journal page. The city and precinct scenes work the same way.
+
+## At the table
+
+| Scene | Pins | What opens |
+| --- | ---: | --- |
+| Svellheim | 58 | Town profiles, regional gazetteer pages and individual landmark or waterway entries |
+| Hrafnborg | 32 | The street directory, from Harald’s Great Hall to the working harbor |
+| The Ever-Ember Precinct | 8 | The shrine, warming shelf, grove and adjacent courtyards |
+
+The eleven journals contain 147 pages. They cover the Age of Embers, the two great wars, the ten peoples, geography, settlements, worship, factions, languages and the calendar. The lake landings are approximate. The gazetteer records the traditions of Vanaheim’s Joy and the Green Heart without assigning them exact pins.
+
+**Svellheim • Bestiary** holds 48 native Deeds creature Actors. Drag an Actor from the pack onto an encounter scene or import it into the Actors directory. The roster includes the barrow-dead, Rot creatures, regional beasts, guardians, Chainwardens and Pale Maw troops. Each sheet carries its own combat profile, defense outcomes and setting lore. Resolve specialty text at the table. The printed CVs are estimates based on the Deeds profiles used for the adaptations.
+
+## Sources and development
+
+The current illustrated gazetteer supplies the setting text, maps, placement register and Hrafnborg directory. The older Entities module supplies the creature identities and available Svellheim portraits. The combat adaptations use Deeds of Legend 3.7.4 as their mechanical reference. Each Actor identifies its reference profile in the design notes. [Gazetteer source](https://github.com/bruceamoser/svellheim-gazetteer/tree/f57db8275e65ea98f10fd7b7030e280edab352bc) · [Legacy bestiary](https://github.com/bruceamoser/Svellheim-Entities/tree/173f5c57b0713ce4a134ad3f4e0649740f6be050) · [Deeds system release](https://github.com/bruceamoser/deeds-of-legend-foundry/releases/tag/v3.7.4)
+
+Use Node.js 22 or newer and the `zip` command. Build from the repository root.
+
+```sh
+npm ci
+npm run build
+```
+
+The installable archive is `dist/svellheim-deeds-of-legend.zip`. Edit journal Markdown in `content/gazetteer`, map coordinates and note targets in `content/maps`, and native Actor documents in `content/bestiary`. The build checks that every map note resolves to a journal page and that journal artwork is present.

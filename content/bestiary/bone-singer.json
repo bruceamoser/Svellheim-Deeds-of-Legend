@@ -1,0 +1,256 @@
+{
+  "_key": "!actors!2b693cea7083ba68",
+  "_id": "2b693cea7083ba68",
+  "name": "Bone-Singer",
+  "type": "creature",
+  "img": "icons/magic/death/undead-skeleton-deformed-red.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/magic/death/undead-skeleton-deformed-red.webp"
+    },
+    "name": "Bone-Singer",
+    "actorLink": false
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 2
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2",
+    "health": {
+      "value": 40,
+      "baseMax": 40,
+      "sourceText": "40"
+    },
+    "cv": 57,
+    "speed": 6,
+    "speedSource": "6",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "*",
+    "armorSource": "2\\*",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        },
+        {
+          "type": "Life",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2), Life (2)"
+    },
+    "immunities": [
+      "Bleeding",
+      "Poisoned",
+      "Asleep"
+    ],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-1",
+          "category": "main",
+          "name": "Song of the hollow bone",
+          "abilityId": "",
+          "attributeKey": "reason",
+          "defenseSource": "Reason",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "10 + Dazed 2",
+            "standard": "7 + Dazed 1",
+            "strong": "4"
+          },
+          "effect": "10 + Dazed 2 / 7 + Dazed 1 / 4",
+          "referenceMarkdown": "### Song of the hollow bone\n\n**Target:** One visible creature within 8 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy."
+        },
+        {
+          "id": "maneuver-0",
+          "category": "maneuver",
+          "name": "Study the Opening",
+          "abilityId": "monster-watch-the-opening",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Next attack this turn: 1 additional Bane on its target’s defense.",
+          "referenceMarkdown": "### Study the Opening\n\nIts next attack before the end of this turn imposes 1 additional Bane on player defense, or gains 1 Boon when player-controlled. One attack only; no stacking with itself."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Reproach the Caster",
+          "abilityId": "monster-reproach-the-caster",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "After taking spell HP damage: hearing caster within 6 gains Frightened 2.",
+          "referenceMarkdown": "### Reproach the Caster\n\nAfter a spell attack resolves and deals HP damage to this creature, its visible caster within 6 squares gains Frightened 2 of this creature if the caster can hear it. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible; the spell is not canceled."
+        },
+        {
+          "id": "reaction-1",
+          "category": "reaction",
+          "name": "Spell Screen",
+          "abilityId": "monster-spell-screen",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Impose 1 Bane on one incoming spell attack. See details.",
+          "referenceMarkdown": "### Spell Screen\n\nBefore one spell against it resolves, impose 1 Bane on that player attack (or give its controller 1 defense Boon). For one player AoE roll, include this when choosing worst-case modifiers. Does not cancel the spell."
+        },
+        {
+          "id": "reaction-2",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "setting-maneuver",
+          "category": "maneuver",
+          "name": "Answer from the cairn",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "An allied undead creature within 4 squares that hears the verse may answer it and stand from Prone. One ally can answer each verse.",
+          "referenceMarkdown": "### Answer from the cairn\n\nAn allied undead creature within 4 squares that hears the verse may answer it and stand from Prone. One ally can answer each verse."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Song of the hollow bone | Reason | 10 + Dazed 2 / 7 + Dazed 1 / 4 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Study the Opening | Next attack this turn: 1 additional Bane on its target’s defense. |\n| Defend | +1 Bane |\n| Answer from the cairn | An allied undead creature within 4 squares that hears the verse may answer it and stand from Prone. One ally can answer each verse. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Reproach the Caster | After taking spell HP damage: hearing caster within 6 gains Frightened 2. |\n| Spell Screen | Impose 1 Bane on one incoming spell attack. See details. |\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Long bones threaded on gut knock against the singer’s ribs before it opens its mouth. The notes travel under the burial turf. In a field of cairns the answer may come from behind the listener.",
+      "specialtyMarkdown": "### Song of the hollow bone\n\n**Target:** One visible creature within 8 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Spell:** Provokes when cast beside an enemy.\n\n### Spell Screen\n\nBefore one spell against it resolves, impose 1 Bane on that player attack (or give its controller 1 defense Boon). For one player AoE roll, include this when choosing worst-case modifiers. Does not cancel the spell.\n\n### Reproach the Caster\n\nAfter a spell attack resolves and deals HP damage to this creature, its visible caster within 6 squares gains Frightened 2 of this creature if the caster can hear it. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. Frightened applies only while this creature is perceptible; the spell is not canceled.\n\n### Study the Opening\n\nIts next attack before the end of this turn imposes 1 additional Bane on player defense, or gains 1 Boon when player-controlled. One attack only; no stacking with itself.\n\n### Answer from the cairn\n\nAn allied undead creature within 4 squares that hears the verse may answer it and stand from Prone. One ally can answer each verse.",
+      "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Lifeless Body:** does not breathe or eat; only the listed immunities apply.\n\n**Healing:** Healing-harmed: ordinary healing resolves as Life damage instead; no beneficial riders.\n\n**Against offensive healing:** controller defends with Fortitude if this is player-controlled; a player attacking it still rolls only their attack.\n\n**Senses:** Ordinary sight and hearing.",
+      "designNotesMarkdown": "Adapted from the Lich — Tomb Sage profile in Deeds of Legend 3.7.4. CV 57 is an encounter estimate."
+    },
+    "biography": "Long bones threaded on gut knock against the singer’s ribs before it opens its mouth. The notes travel under the burial turf. In a field of cairns the answer may come from behind the listener."
+  },
+  "ownership": {
+    "default": 0
+  }
+}

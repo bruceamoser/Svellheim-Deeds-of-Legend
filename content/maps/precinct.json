@@ -1,0 +1,74 @@
+{
+  "name": "The Ever-Ember Precinct",
+  "slug": "precinct",
+  "width": 3150,
+  "height": 2100,
+  "background": "assets/maps/precinct.webp",
+  "journal": "11-ember-precinct",
+  "pins": [
+    {
+      "name": "Market stair",
+      "x": 1395,
+      "y": 1824,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "A. Market stair"
+    },
+    {
+      "name": "Public warming shelf",
+      "x": 1620,
+      "y": 1332,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "B. Public warming shelf"
+    },
+    {
+      "name": "The flame cleft",
+      "x": 1554,
+      "y": 1146,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "C. The flame cleft"
+    },
+    {
+      "name": "Rowan and pine grove",
+      "x": 2121,
+      "y": 813,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "D. Rowan and pine grove"
+    },
+    {
+      "name": "Keeper houses and court",
+      "x": 2784,
+      "y": 1089,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "E. Keeper houses and court"
+    },
+    {
+      "name": "Lower chamber stair",
+      "x": 2391,
+      "y": 1560,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "F. Lower chamber stair"
+    },
+    {
+      "name": "Grove watch shelter",
+      "x": 351,
+      "y": 963,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "G. Grove watch shelter"
+    },
+    {
+      "name": "Royal courtyard",
+      "x": 2160,
+      "y": 372,
+      "icon": "temple",
+      "journal": "11-ember-precinct",
+      "page": "H. Royal courtyard"
+    }
+  ]
+}
