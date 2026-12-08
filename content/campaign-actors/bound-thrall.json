@@ -3,16 +3,23 @@
   "_id": "0803a5f950214976",
   "name": "Newly Bound Draugr Thrall",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/bound-thrall.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/bound-thrall.webp"
     },
     "name": "Newly Bound Draugr Thrall",
     "actorLink": false,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/bound-thrall.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "ea6c4abc90ad72a7"
+  "folder": "ea6c4abc90ad72a7",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp"
+    }
+  }
 }

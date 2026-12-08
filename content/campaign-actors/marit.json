@@ -3,16 +3,23 @@
   "_id": "044e01abe98c3849",
   "name": "Marit, Freight Clerk",
   "type": "creature",
-  "img": "icons/svg/book.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/marit.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/book.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/marit.webp"
     },
     "name": "Marit",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/marit.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "a9126979dd23f61f"
+  "folder": "a9126979dd23f61f",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/book.svg"
+    }
+  }
 }

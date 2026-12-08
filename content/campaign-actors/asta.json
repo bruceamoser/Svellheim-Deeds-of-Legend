@@ -3,16 +3,23 @@
   "_id": "92c1193e4f3b9de7",
   "name": "Asta, Harbor Pilot",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/campaign/ferrymans-oar.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/asta.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/campaign/ferrymans-oar.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/asta.webp"
     },
     "name": "Asta",
     "actorLink": true,
-    "disposition": 1
+    "disposition": 1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/asta.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/campaign/ferrymans-oar.webp"
+    }
+  }
 }

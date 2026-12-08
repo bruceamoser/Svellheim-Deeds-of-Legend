@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/chainwarden-militia.webp"
     },
     "name": "Chainwarden Militia",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/chainwarden-militia.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

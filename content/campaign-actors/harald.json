@@ -12,7 +12,14 @@
     },
     "name": "High King Harald",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/harald.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

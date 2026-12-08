@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-soldier.webp"
     },
     "name": "Pale Maw Soldier",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/pale-maw-soldier.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

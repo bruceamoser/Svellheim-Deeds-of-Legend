@@ -3,16 +3,23 @@
   "_id": "bc2c989f5b58b417",
   "name": "Grafvitnir I — The Grave-Wolf",
   "type": "creature",
-  "img": "icons/creatures/mammals/wolf-shadow-black.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-wolf.webp",
   "prototypeToken": {
     "width": 3,
     "height": 3,
     "texture": {
-      "src": "icons/creatures/mammals/wolf-shadow-black.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-wolf.webp"
     },
     "name": "Grafvitnir I — The Grave-Wolf",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/grafvitnir-wolf.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -234,5 +241,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "483c1206f8073835"
+  "folder": "483c1206f8073835",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/creatures/mammals/wolf-shadow-black.webp"
+    }
+  }
 }

@@ -3,6 +3,7 @@ import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import { marked } from "marked";
+import { checkTokenArt } from "./check-token-art.mjs";
 
 export async function buildCampaign({ manifest, id, temp, output }) {
   const actors = new Map();
@@ -21,9 +22,8 @@ export async function buildCampaign({ manifest, id, temp, output }) {
     assert.equal(doc._key, `!actors!${doc._id}`);
     assert.equal(doc.type, "creature", doc.name);
     assert.equal(doc.ownership.default, 0, doc.name);
-    assert.equal(doc.img, doc.prototypeToken.texture.src, doc.name);
-    if (doc.img.startsWith(modulePrefix)) await access(doc.img.slice(modulePrefix.length));
-    else assert(doc.img.startsWith("icons/"), doc.img);
+    await checkTokenArt(doc, "campaign", path.basename(file, ".json"), modulePrefix);
+    await access(doc.img.slice(modulePrefix.length));
     assert(!names.has(doc.name), doc.name);
     names.add(doc.name);
     actors.set(path.basename(file, ".json"), doc);
@@ -60,6 +60,12 @@ export async function buildCampaign({ manifest, id, temp, output }) {
       return { _id: pageId, _key: `!journal.pages!${journalId}.${pageId}`, name, type: "text", sort: (index + 1) * 1000,
         text: { format: 1, content: marked.parse(linked) } };
     });
+    for (const page of pages) {
+      for (const [, image] of page.text.content.matchAll(/<img[^>]* src="([^"]+)"/g)) {
+        assert(image.startsWith(modulePrefix), image);
+        await access(image.slice(modulePrefix.length));
+      }
+    }
     assert.equal(new Set(pages.map(p => p._id)).size, pages.length);
     const doc = { _id: journalId, _key: `!journal!${journalId}`, name: heading.slice(2).trim(), pages,
       ownership: { default: 0 } };

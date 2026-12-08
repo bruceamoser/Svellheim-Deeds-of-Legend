@@ -3,16 +3,23 @@
   "_id": "372362ae6c960013",
   "name": "Bone-Fields Barrow-Draugr",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/bone-field-draugr.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/bone-field-draugr.webp"
     },
     "name": "Bone-Fields Barrow-Draugr",
     "actorLink": false,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/bone-field-draugr.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -199,5 +206,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "ea6c4abc90ad72a7"
+  "folder": "ea6c4abc90ad72a7",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp"
+    }
+  }
 }

@@ -12,7 +12,14 @@
     },
     "name": "Kaelen the Seventh",
     "actorLink": true,
-    "disposition": 1
+    "disposition": 1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/kaelen.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

@@ -3,16 +3,23 @@
   "_id": "ddc57c14ce1444f2",
   "name": "Grafvitnir III — Hunger Made Manifest",
   "type": "creature",
-  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-hunger.webp",
   "prototypeToken": {
     "width": 4,
     "height": 4,
     "texture": {
-      "src": "icons/magic/unholy/silhouette-evil-horned-giant.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-hunger.webp"
     },
     "name": "Grafvitnir III — Hunger Made Manifest",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/grafvitnir-hunger.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -234,5 +241,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "483c1206f8073835"
+  "folder": "483c1206f8073835",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/magic/unholy/silhouette-evil-horned-giant.webp"
+    }
+  }
 }

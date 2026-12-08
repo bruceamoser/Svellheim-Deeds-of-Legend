@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/goblin-warrior.webp"
     },
     "name": "Goblin Warrior",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/goblin-warrior.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

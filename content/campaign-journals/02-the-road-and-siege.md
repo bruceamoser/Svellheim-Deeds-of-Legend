@@ -2,6 +2,8 @@
 
 ## Twelve days west
 
+![The two litters at Greyfen before dawn](modules/svellheim-deeds-of-legend/assets/artwork/campaign/greyfen-crossing.webp)
+
 The lower freight road takes about twelve days. Returning by Stairwatch adds two. There, [[hild|Hild]] keeps the Broken Stair and [[solvi|Solvi]] has news of the shrines. At Greypass the toll rope is coiled. [[eirik|Eirik]] has been recalled to the west wall. Kaelen can compare the false notice of her arrest with the genuine letter beside it.
 
 At the Hollow, check whether [[bryn|Bryn]] stayed. [[soldis|Söldís]] can carry a letter ahead. At Greyfen, [[thyra-blackhand|Thyra]] has two litters and fifteen people who cannot keep up. By dawn the [[burial-walker|burial dead]] will reach the crossing. They keep going west while the road is open. Which families get a wagon, a sled or an escort?

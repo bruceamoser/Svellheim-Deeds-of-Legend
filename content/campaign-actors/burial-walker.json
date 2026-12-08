@@ -3,16 +3,23 @@
   "_id": "82aa7519b2211455",
   "name": "Greyfen Burial Walker",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/burial-walker.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/burial-walker.webp"
     },
     "name": "Greyfen Burial Walker",
     "actorLink": false,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/burial-walker.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "b770333be2685c49"
+  "folder": "b770333be2685c49",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp"
+    }
+  }
 }

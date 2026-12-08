@@ -3,16 +3,23 @@
   "_id": "e2e0876e9adc6fe3",
   "name": "Vedis of Frostfen",
   "type": "creature",
-  "img": "icons/svg/house.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/vedis.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/house.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/vedis.webp"
     },
     "name": "Vedis",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/vedis.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "b770333be2685c49"
+  "folder": "b770333be2685c49",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/house.svg"
+    }
+  }
 }

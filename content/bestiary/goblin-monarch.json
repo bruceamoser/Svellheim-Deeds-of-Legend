@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/goblin-monarch.webp"
     },
     "name": "Goblin Monarch",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/goblin-monarch.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

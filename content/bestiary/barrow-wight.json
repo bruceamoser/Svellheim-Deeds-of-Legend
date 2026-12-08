@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-wight.webp"
     },
     "name": "Barrow-Wight",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/barrow-wight.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

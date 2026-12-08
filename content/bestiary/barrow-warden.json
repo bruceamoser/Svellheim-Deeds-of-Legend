@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-warden.webp"
     },
     "name": "Barrow-Warden",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/barrow-warden.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

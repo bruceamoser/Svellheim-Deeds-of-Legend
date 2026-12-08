@@ -3,16 +3,23 @@
   "_id": "b9693f2d25f15459",
   "name": "Rath, Freight Collector",
   "type": "creature",
-  "img": "icons/svg/coins.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/rath.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/coins.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/rath.webp"
     },
     "name": "Rath",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/rath.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "a9126979dd23f61f"
+  "folder": "a9126979dd23f61f",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/coins.svg"
+    }
+  }
 }

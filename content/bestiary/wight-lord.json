@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp"
     },
     "name": "Wight-Lord",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/wight-lord.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

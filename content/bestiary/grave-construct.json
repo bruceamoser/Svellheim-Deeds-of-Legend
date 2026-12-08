@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/grave-construct.webp"
     },
     "name": "Grave-Construct",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/grave-construct.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

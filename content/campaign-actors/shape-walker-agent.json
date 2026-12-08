@@ -3,16 +3,23 @@
   "_id": "2ffe2dbf3328f9c2",
   "name": "Pale Maw Shape-Walker Agent",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/shape-walker-agent.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/shape-walker-agent.webp"
     },
     "name": "Road traveler",
     "actorLink": false,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/shape-walker-agent.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -217,5 +224,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "483c1206f8073835"
+  "folder": "483c1206f8073835",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp"
+    }
+  }
 }

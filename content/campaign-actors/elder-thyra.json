@@ -12,7 +12,14 @@
     },
     "name": "Elder Thyra of the Steam-Oasis",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/elder-thyra.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

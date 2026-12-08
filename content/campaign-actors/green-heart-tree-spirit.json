@@ -3,16 +3,23 @@
   "_id": "45bef3d97f1086da",
   "name": "Tree Spirit of the Green Heart",
   "type": "creature",
-  "img": "icons/svg/oak.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/green-heart-tree-spirit.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/oak.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/green-heart-tree-spirit.webp"
     },
     "name": "Tree Spirit of the Green Heart",
     "actorLink": false,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/green-heart-tree-spirit.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -199,5 +206,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "ed69e43128aae6fb"
+  "folder": "ed69e43128aae6fb",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/oak.svg"
+    }
+  }
 }
