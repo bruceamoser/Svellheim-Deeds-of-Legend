@@ -1,0 +1,199 @@
+{
+  "_key": "!actors!a92aa1898016be9b",
+  "_id": "a92aa1898016be9b",
+  "name": "Llewyellen “Lew” Tosferd",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/lew.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/lew.webp"
+    },
+    "name": "Lew Tosferd",
+    "actorLink": true,
+    "disposition": 1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 2
+      },
+      "guile": {
+        "base": 2
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 0
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +1; Agility +2; Guile +2; Knowledge +1; Reason +0",
+    "health": {
+      "value": 17,
+      "baseMax": 17,
+      "sourceText": "17"
+    },
+    "cv": 9,
+    "speed": 6,
+    "speedSource": "6",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 4,
+      "standard": 3,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "4",
+            "standard": "3",
+            "strong": "1"
+          },
+          "effect": "4/3/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "The Finder’s eye",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "With a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles.",
+          "referenceMarkdown": "### The Finder’s eye\n\nWith a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
+          "spCost": 2
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Slip the crowd",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Move 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one.",
+          "referenceMarkdown": "### Slip the crowd\n\nMove 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 4/3/1 |\n| The Finder’s eye |  | With a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Slip the crowd | Move 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.",
+      "specialtyMarkdown": "### The Finder’s eye\n\nWith a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Slip the crowd\n\nMove 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 6 SP. Each spell lists its cost. Begin a fresh encounter at the current reserve and track expenditure on this sheet.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/3/4\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.15\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=2.000. Estimated CV 9."
+    },
+    "biography": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.",
+    "sp": {
+      "value": 6,
+      "max": 6
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "b770333be2685c49"
+}

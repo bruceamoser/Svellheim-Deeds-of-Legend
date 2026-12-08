@@ -1,0 +1,203 @@
+{
+  "_key": "!actors!228bede1f86b8eaa",
+  "_id": "228bede1f86b8eaa",
+  "name": "Brynja Steinsdóttir, Refugee Leader",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/brynja.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/brynja.webp"
+    },
+    "name": "Brynja Steinsdóttir, Refugee Leader",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +1; Guile +0; Knowledge +0; Reason +1",
+    "health": {
+      "value": 20,
+      "baseMax": 20,
+      "sourceText": "20"
+    },
+    "cv": 11,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 1,
+    "armorMarker": "",
+    "armorSource": "1",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 1
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (1)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Count the column",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "At a halt, identify who is missing and the last pair of travelers who saw them.",
+          "referenceMarkdown": "### Count the column\n\nAt a halt, identify who is missing and the last pair of travelers who saw them."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Make a pair",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Two willing travelers within earshot can each step 1 square toward each other to lift a pack or help someone stand.",
+          "referenceMarkdown": "### Make a pair\n\nTwo willing travelers within earshot can each step 1 square toward each other to lift a pack or help someone stand."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Count the column |  | At a halt, identify who is missing and the last pair of travelers who saw them. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Make a pair | Two willing travelers within earshot can each step 1 square toward each other to lift a pack or help someone stand. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Brynja used to guard caravans. Now she is trying to get forty people southwest to Hrafnborg. She counts them at every halt and knows whose boots will give out before the next one.",
+      "specialtyMarkdown": "### Count the column\n\nAt a halt, identify who is missing and the last pair of travelers who saw them.\n\n### Make a pair\n\nTwo willing travelers within earshot can each step 1 square toward each other to lift a pack or help someone stand.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 2/3/5\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.1\n\n**Regeneration per turn:** 0\n\nReference I=4.000, O=2.162. Estimated CV 11."
+    },
+    "biography": "Brynja used to guard caravans. Now she is trying to get forty people southwest to Hrafnborg. She counts them at every halt and knows whose boots will give out before the next one.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "483c1206f8073835"
+}

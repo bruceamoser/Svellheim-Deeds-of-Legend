@@ -1,0 +1,181 @@
+{
+  "_key": "!actors!b9693f2d25f15459",
+  "_id": "b9693f2d25f15459",
+  "name": "Rath, Freight Collector",
+  "type": "creature",
+  "img": "icons/svg/coins.svg",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/coins.svg"
+    },
+    "name": "Rath",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +1; Agility +0; Guile +0; Knowledge +0; Reason +1",
+    "health": {
+      "value": 16,
+      "baseMax": 16,
+      "sourceText": "16"
+    },
+    "cv": 7,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 4,
+      "standard": 2,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "4",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "4/2/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Produce the freight slip",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Lay the original beside a witness’s copy and lift the wax. Anyone at the table can see which mark was pressed into the wood.",
+          "referenceMarkdown": "### Produce the freight slip\n\nLay the original beside a witness’s copy and lift the wax. Anyone at the table can see which mark was pressed into the wood."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 4/2/1 |\n| Produce the freight slip |  | Lay the original beside a witness’s copy and lift the wax. Anyone at the table can see which mark was pressed into the wood. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Rath wants Lew’s advance returned in front of the witnesses who saw him pay it. Under the wax on his freight slip is the Pale Maw’s mark. He can take a copy of his employer’s false declaration to the elders without naming Marit.",
+      "specialtyMarkdown": "### Produce the freight slip\n\nLay the original beside a witness’s copy and lift the wax. Anyone at the table can see which mark was pressed into the wood.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/4\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.324. Estimated CV 7."
+    },
+    "biography": "Rath wants Lew’s advance returned in front of the witnesses who saw him pay it. Under the wax on his freight slip is the Pale Maw’s mark. He can take a copy of his employer’s false declaration to the elders without naming Marit.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "a9126979dd23f61f"
+}

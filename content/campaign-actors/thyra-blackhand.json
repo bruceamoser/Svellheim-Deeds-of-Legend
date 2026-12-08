@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!eeb33dc856226f24",
+  "_id": "eeb33dc856226f24",
+  "name": "Thyra Blackhand",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/thyra-blackhand.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/thyra-blackhand.webp"
+    },
+    "name": "Thyra Blackhand",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 2
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge +1; Reason +2",
+    "health": {
+      "value": 27,
+      "baseMax": 27,
+      "sourceText": "27"
+    },
+    "cv": 26,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 6,
+      "standard": 4,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6/4/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Hold the cattle gate",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7 + push the target 1 square away from a gate or gap Thyra is holding",
+            "standard": "5",
+            "strong": "2"
+          },
+          "effect": "7 + push the target 1 square away from a gate or gap Thyra is holding/5/2",
+          "referenceMarkdown": "### Hold the cattle gate\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, push the target 1 square away from a gate or gap Thyra is holding."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Set the litter down",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Two willing bearers within earshot may set down a litter together and each step 1 square. Nobody on the litter takes damage.",
+          "referenceMarkdown": "### Set the litter down\n\nTwo willing bearers within earshot may set down a litter together and each step 1 square. Nobody on the litter takes damage."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Take the rear",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When an adjacent ally leaves a square Thyra can reach, she may step into it after the ally moves.",
+          "referenceMarkdown": "### Take the rear\n\nWhen an adjacent ally leaves a square Thyra can reach, she may step into it after the ally moves."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 6/4/2 |\n| Hold the cattle gate | Agility | 7 + push the target 1 square away from a gate or gap Thyra is holding/5/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Set the litter down | Two willing bearers within earshot may set down a litter together and each step 1 square. Nobody on the litter takes damage. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Take the rear | When an adjacent ally leaves a square Thyra can reach, she may step into it after the ally moves. |"
+    },
+    "details": {
+      "flavorMarkdown": "Thyra deserted the Chainwardens when they ordered her back to the city and families still needed help. At Greyfen she has two litters and fifteen people who cannot keep pace. She puts an ear to the gatepost to count the feet coming down the road.",
+      "specialtyMarkdown": "### Hold the cattle gate\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, push the target 1 square away from a gate or gap Thyra is holding.\n\n### Set the litter down\n\nTwo willing bearers within earshot may set down a litter together and each step 1 square. Nobody on the litter takes damage.\n\n### Take the rear\n\nWhen an adjacent ally leaves a square Thyra can reach, she may step into it after the ally moves.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Hold the cattle gate.\n\n**Reference damage:** 2/5/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=3.000, O=4.539. Estimated CV 26."
+    },
+    "biography": "Thyra deserted the Chainwardens when they ordered her back to the city and families still needed help. At Greyfen she has two litters and fifteen people who cannot keep pace. She puts an ear to the gatepost to count the feet coming down the road.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "b770333be2685c49"
+}

@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!09a95f2873c89d57",
+  "_id": "09a95f2873c89d57",
+  "name": "High King Harald",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/harald.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/harald.webp"
+    },
+    "name": "High King Harald",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 2
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge +1; Reason +2",
+    "health": {
+      "value": 32,
+      "baseMax": 32,
+      "sourceText": "32"
+    },
+    "cv": 30,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 6,
+      "standard": 4,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6/4/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "The king’s sword",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "8",
+            "standard": "5",
+            "strong": "3"
+          },
+          "effect": "8/5/3",
+          "referenceMarkdown": "### The king’s sword\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical."
+        },
+        {
+          "id": "main-special-1",
+          "category": "main",
+          "name": "Dismiss a guest",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Before witnesses, Harald names the guest, withdraws shelter and offers a clear way out. Allow time for the guest to take it.",
+          "referenceMarkdown": "### Dismiss a guest\n\nBefore witnesses, Harald names the guest, withdraws shelter and offers a clear way out. Allow time for the guest to take it."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Call the household guard",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When someone offers violence in the gallery, one guard within earshot may immediately step 1 square toward the threatened person.",
+          "referenceMarkdown": "### Call the household guard\n\nWhen someone offers violence in the gallery, one guard within earshot may immediately step 1 square toward the threatened person."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 6/4/2 |\n| The king’s sword | Agility | 8/5/3 |\n| Dismiss a guest |  | Before witnesses, Harald names the guest, withdraws shelter and offers a clear way out. Allow time for the guest to take it. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Call the household guard | When someone offers violence in the gallery, one guard within earshot may immediately step 1 square toward the threatened person. |"
+    },
+    "details": {
+      "flavorMarkdown": "Harald hears his council in the gallery above the public spring. He gave Kaelen safe conduct and asked her to listen at the fissure. What he does about his hound depends on the warning he receives and who can witness a dismissal.",
+      "specialtyMarkdown": "### The king’s sword\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n### Dismiss a guest\n\nBefore witnesses, Harald names the guest, withdraws shelter and offers a clear way out. Allow time for the guest to take it.\n\n### Call the household guard\n\nWhen someone offers violence in the gallery, one guard within earshot may immediately step 1 square toward the threatened person.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: The king’s sword.\n\n**Reference damage:** 3/5/8\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=3.000, O=4.951. Estimated CV 30."
+    },
+    "biography": "Harald hears his council in the gallery above the public spring. He gave Kaelen safe conduct and asked her to listen at the fissure. What he does about his hound depends on the warning he receives and who can witness a dismissal.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "984379644256b2d3"
+}

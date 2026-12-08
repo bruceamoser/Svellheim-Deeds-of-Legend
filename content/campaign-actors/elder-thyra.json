@@ -1,0 +1,181 @@
+{
+  "_key": "!actors!e5cd508ca7f4369f",
+  "_id": "e5cd508ca7f4369f",
+  "name": "Elder Thyra of the Steam-Oasis",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/elder-thyra.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/elder-thyra.webp"
+    },
+    "name": "Elder Thyra of the Steam-Oasis",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 0
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +0; Agility +0; Guile +0; Knowledge +1; Reason +1",
+    "health": {
+      "value": 15,
+      "baseMax": 15,
+      "sourceText": "15"
+    },
+    "cv": 6,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 3,
+      "standard": 2,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "3",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "3/2/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Set the terms of shelter",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Name the entrances a guest must keep secret. A guest who gives their word may ask Thyra for water, a sleeping place and an introduction to the tunnel watch.",
+          "referenceMarkdown": "### Set the terms of shelter\n\nName the entrances a guest must keep secret. A guest who gives their word may ask Thyra for water, a sleeping place and an introduction to the tunnel watch."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Set the terms of shelter |  | Name the entrances a guest must keep secret. A guest who gives their word may ask Thyra for water, a sleeping place and an introduction to the tunnel watch. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Forty-three people live under the protection of Elder Thyra’s oath, twenty of them children. Before opening the Steam-Oasis she wants to know who else could follow the visitors’ tracks.",
+      "specialtyMarkdown": "### Set the terms of shelter\n\nName the entrances a guest must keep secret. A guest who gives their word may ask Thyra for water, a sleeping place and an introduction to the tunnel watch.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.162. Estimated CV 6."
+    },
+    "biography": "Forty-three people live under the protection of Elder Thyra’s oath, twenty of them children. Before opening the Steam-Oasis she wants to know who else could follow the visitors’ tracks.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ea6c4abc90ad72a7"
+}

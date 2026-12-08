@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!38385f7042da5e37",
+  "_id": "38385f7042da5e37",
+  "name": "Yrsa Frostbane, Pale Maw Strike Leader",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/yrsa.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/yrsa.webp"
+    },
+    "name": "Yrsa Frostbane, Pale Maw Strike Leader",
+    "actorLink": true,
+    "disposition": -1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 2
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge +1; Reason +2",
+    "health": {
+      "value": 30,
+      "baseMax": 30,
+      "sourceText": "30"
+    },
+    "cv": 30,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 6,
+      "standard": 4,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6/4/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Blightblade",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "8 + the target cannot take an Opportunity Attack against Yrsa until the start of its next turn",
+            "standard": "5",
+            "strong": "3"
+          },
+          "effect": "8 + the target cannot take an Opportunity Attack against Yrsa until the start of its next turn/5/3",
+          "referenceMarkdown": "### Blightblade\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense the target cannot take an Opportunity Attack against Yrsa until the start of its next turn."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "On my mark",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Up to two Pale Maw allies within 4 squares may move 1 square each toward the same named target.",
+          "referenceMarkdown": "### On my mark\n\nUp to two Pale Maw allies within 4 squares may move 1 square each toward the same named target."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Fill the gap",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a nearby strike-team member falls, Yrsa may step up to 2 squares toward the vacated position.",
+          "referenceMarkdown": "### Fill the gap\n\nWhen a nearby strike-team member falls, Yrsa may step up to 2 squares toward the vacated position."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 6/4/2 |\n| Blightblade | Agility | 8 + the target cannot take an Opportunity Attack against Yrsa until the start of its next turn/5/3 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| On my mark | Up to two Pale Maw allies within 4 squares may move 1 square each toward the same named target. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Fill the gap | When a nearby strike-team member falls, Yrsa may step up to 2 squares toward the vacated position. |"
+    },
+    "details": {
+      "flavorMarkdown": "Yrsa takes command of the Pale Maw strike on Surt’s Forge if Þráinn was killed at Beinvaka. She sends the first pair toward the forge workers while her reserve watches the exits.",
+      "specialtyMarkdown": "### Blightblade\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense the target cannot take an Opportunity Attack against Yrsa until the start of its next turn.\n\n### On my mark\n\nUp to two Pale Maw allies within 4 squares may move 1 square each toward the same named target.\n\n### Fill the gap\n\nWhen a nearby strike-team member falls, Yrsa may step up to 2 squares toward the vacated position.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Blightblade.\n\n**Reference damage:** 3/5/8\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.4\n\n**Regeneration per turn:** 0\n\nReference I=3.000, O=4.951. Estimated CV 30."
+    },
+    "biography": "Yrsa takes command of the Pale Maw strike on Surt’s Forge if Þráinn was killed at Beinvaka. She sends the first pair toward the forge workers while her reserve watches the exits.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ea6c4abc90ad72a7"
+}

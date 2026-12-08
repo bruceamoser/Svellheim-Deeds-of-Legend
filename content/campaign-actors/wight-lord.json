@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!938e3c2d918dc0ed",
+  "_id": "938e3c2d918dc0ed",
+  "name": "Wight-Lord of the West Wall",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp"
+    },
+    "name": "Wight-Lord of the West Wall",
+    "actorLink": true,
+    "disposition": -1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 3
+      },
+      "fortitude": {
+        "base": 3
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 2
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +3; Fortitude +3; Agility +1; Guile +1; Knowledge +2; Reason +2",
+    "health": {
+      "value": 40,
+      "baseMax": 40,
+      "sourceText": "40"
+    },
+    "cv": 55,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 3,
+    "armorMarker": "",
+    "armorSource": "3",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 2,
+      "sourceText": "2 Banes"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 3
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (3)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 7,
+      "standard": 5,
+      "strong": 3,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7",
+            "standard": "5",
+            "strong": "3"
+          },
+          "effect": "7/5/3",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Take the high end of the lane",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "9 + move the target 1 square downhill",
+            "standard": "6",
+            "strong": "3"
+          },
+          "effect": "9 + move the target 1 square downhill/6/3",
+          "referenceMarkdown": "### Take the high end of the lane\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, move the target 1 square downhill."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Send them in pairs",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Up to two burial soldiers within 4 squares who can see the black shield may each step 1 square toward the cleft.",
+          "referenceMarkdown": "### Send them in pairs\n\nUp to two burial soldiers within 4 squares who can see the black shield may each step 1 square toward the cleft."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Shut ranks",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a foe enters the square beside an allied burial soldier within 2 squares, the captain may step 1 square toward that soldier.",
+          "referenceMarkdown": "### Shut ranks\n\nWhen a foe enters the square beside an allied burial soldier within 2 squares, the captain may step 1 square toward that soldier."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 7/5/3 |\n| Take the high end of the lane | Agility | 9 + move the target 1 square downhill/6/3 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Send them in pairs | Up to two burial soldiers within 4 squares who can see the black shield may each step 1 square toward the cleft. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Shut ranks | When a foe enters the square beside an allied burial soldier within 2 squares, the captain may step 1 square toward that soldier. |"
+    },
+    "details": {
+      "flavorMarkdown": "In life the man carrying the black shield commanded these soldiers. He knows their names. Grafvitnir promised them rest if he quenches the spring. Separate him from the press of dead and he will hear evidence of what the wolf has done to their graves.",
+      "specialtyMarkdown": "### Take the high end of the lane\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, move the target 1 square downhill.\n\n### Send them in pairs\n\nUp to two burial soldiers within 4 squares who can see the black shield may each step 1 square toward the cleft.\n\n### Shut ranks\n\nWhen a foe enters the square beside an allied burial soldier within 2 squares, the captain may step 1 square toward that soldier.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Burial dead:** Ordinary healing deals Life damage to this creature. It needs neither food nor breath.\n\n**At the fissure:** A clear path to the spring gives the captain a chance to drive his sword into the root. Tell the players when he is close enough to attempt it.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Take the high end of the lane.\n\n**Reference damage:** 3/6/9\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.65\n\n**Regeneration per turn:** 0\n\nReference I=2.162, O=6.518. Estimated CV 55."
+    },
+    "biography": "In life the man carrying the black shield commanded these soldiers. He knows their names. Grafvitnir promised them rest if he quenches the spring. Separate him from the press of dead and he will hear evidence of what the wolf has done to their graves.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "984379644256b2d3"
+}

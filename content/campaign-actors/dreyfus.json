@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!6486ccb7057e09df",
+  "_id": "6486ccb7057e09df",
+  "name": "Dreyfus, the King’s Hound",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/dreyfus.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/dreyfus.webp"
+    },
+    "name": "Dreyfus",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 2
+      },
+      "guile": {
+        "base": 2
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +2; Guile +2; Knowledge +1; Reason +1",
+    "health": {
+      "value": 29,
+      "baseMax": 29,
+      "sourceText": "29"
+    },
+    "cv": 31,
+    "speed": 7,
+    "speedSource": "7",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 1,
+    "armorMarker": "",
+    "armorSource": "1",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 1
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (1)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 6,
+      "standard": 4,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6/4/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Bite the sword arm",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "8 + the target drops one object held in that hand in its own square",
+            "standard": "5",
+            "strong": "2"
+          },
+          "effect": "8 + the target drops one object held in that hand in its own square/5/2",
+          "referenceMarkdown": "### Bite the sword arm\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, the target drops one object held in that hand in its own square."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Turn at the shutter",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Change between hound and raven. The raven can fly 7 squares on its move and fits through an open shutter. Returning to hound form restores its bite.",
+          "referenceMarkdown": "### Turn at the shutter\n\nChange between hound and raven. The raven can fly 7 squares on its move and fits through an open shutter. Returning to hound form restores its bite."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Slip the bench",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a creature adjacent to Dreyfus misses with a melee attack, Dreyfus may step 1 square toward an open exit.",
+          "referenceMarkdown": "### Slip the bench\n\nWhen a creature adjacent to Dreyfus misses with a melee attack, Dreyfus may step 1 square toward an open exit."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 6/4/2 |\n| Bite the sword arm | Agility | 8 + the target drops one object held in that hand in its own square/5/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Turn at the shutter | Change between hound and raven. The raven can fly 7 squares on its move and fits through an open shutter. Returning to hound form restores its bite. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Slip the bench | When a creature adjacent to Dreyfus misses with a melee attack, Dreyfus may step 1 square toward an open exit. |"
+    },
+    "details": {
+      "flavorMarkdown": "The old gray hound listens under Harald’s table. Dreyfus serves Níðhöggr and sends news through a courier to Grafvitnir’s servants. Guest-right binds hound and host until peaceful departure or an act of violence. In the gallery it goes for the sword arm and the high shutter.",
+      "specialtyMarkdown": "### Bite the sword arm\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, the target drops one object held in that hand in its own square.\n\n### Turn at the shutter\n\nChange between hound and raven. The raven can fly 7 squares on its move and fits through an open shutter. Returning to hound form restores its bite.\n\n### Slip the bench\n\nWhen a creature adjacent to Dreyfus misses with a melee attack, Dreyfus may step 1 square toward an open exit.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Raven form:** The raven uses Basic Melee for a peck. Bite the sword arm requires hound form. Damage and spent actions carry across the change.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Bite the sword arm.\n\n**Reference damage:** 2/5/8\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.55\n\n**Regeneration per turn:** 0\n\nReference I=3.404, O=4.894. Estimated CV 31."
+    },
+    "biography": "The old gray hound listens under Harald’s table. Dreyfus serves Níðhöggr and sends news through a courier to Grafvitnir’s servants. Guest-right binds hound and host until peaceful departure or an act of violence. In the gallery it goes for the sword arm and the high shutter.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "984379644256b2d3"
+}
