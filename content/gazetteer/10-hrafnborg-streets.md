@@ -4,9 +4,13 @@
 
 Harald receives envoys in the long timber hall overlooking the fjord. Household business passes through the yard at its side. A traveler with a message for the king can give it to the steward there without waiting through a public audience.
 
+![The bench and high shutter in Harald’s gallery](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/royal-gallery.webp)
+
 ## 02. Ever-Ember Shrine
 
 A gabled roof keeps snow off the cleft where fire rises from the rock. Its harbor side stands open. A sailor coming ashore with wet sleeves has as much right to the warm shelf as a member of Harald’s household.
+
+![A traveler at the flame cleft above Hrafnborg’s harbor](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/ever-ember.webp)
 
 ## 03. The spring grove
 
@@ -28,6 +32,8 @@ Iron bands brace the posts of this tall timber hall. When storm water enters hou
 
 Oil sellers keep stoppered samples within reach. Buyers can smell what they are paying for before a barrel changes hands. Silver goes on the scales in cut pieces, though a coat or a day’s smoked fish buys plenty here without silver.
 
+![Weighing silver for lamp oil at the Long-Market](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/long-market.webp)
+
 ## 08. Chainwardens’ Ledger-House
 
 Clerks register the people sleeping under each roof and issue the household’s fuel allowance. The weighers and ration counters open onto the market. On distribution mornings a clerk walks the queue to tell families which witnesses they need.
@@ -35,6 +41,8 @@ Clerks register the people sleeping under each roof and issue the household’s 
 ## 09. Main Gate and watchroom
 
 The road through the salt-pines passes the outer checkpoint and the burial ground before reaching this gate. The Chainwardens can admit people through one leaf while a cart waits at the other. A stair in the gatehouse leads to the wall captain’s post.
+
+![The open wicket in Hrafnborg’s main gate](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/main-gate.webp)
 
 ## 10. East Gate and guard station
 
@@ -48,13 +56,19 @@ From the tower the west watch can see the approach to the main gate and the yard
 
 Southwest of the houses, hide workers soak and scrape skins in a yard of round vats. A small service gate lets them take waste out along the low shore. The postern is narrow enough that a handcart has to go through shafts first.
 
+![The tannery postern at low tide](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/tannery-postern.webp)
+
 ## 13. The Chain-Boom
 
 The iron chain spans the narrow water between two timber stations. Captain Styrbjorn’s Chainwardens work the lifting gear from the shore. A master who comes late to a raised chain must heave to outside or send word overland.
 
+![The harbor chain and its lifting gear at Hrafnborg](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/chain-boom.webp)
+
 ## 14. Pilots’ landing and public quay
 
 Pilots put passengers ashore at the common steps. Porters call for loads, and boat owners hire crews where newly landed travelers can hear the terms. The harbor watch takes reports of boats missing in the fjord.
+
+![Hrafnborg’s quay, the Ever-Ember and Harald’s hall above the fjord](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg-cover.webp)
 
 ## 15. Boatyard and haul-out
 

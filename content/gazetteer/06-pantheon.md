@@ -20,6 +20,8 @@ Thunar protects households against storms. His temple at Hrafnborg is a tall tim
 
 The temple at Thornwall serves as the muster hall for the coastal defenders. When a company goes out, their families wait on the benches along the walls and leave the floor clear to receive the wounded. Thunar’s followers owe shelter to any neighbor overtaken by a storm.
 
+![The iron-bound temple posts at Thornwall](modules/svellheim-deeds-of-legend/assets/artwork/settlements/thornwall.webp)
+
 ### Tyr, the Hand Given
 
 The wolf Fenrir suspected a trick when the gods asked to bind him beneath the World Tree. He demanded that one of them put a hand between his teeth as a pledge that they would let him go. Tyr gave him his right hand. When the gods left the binding in place, Fenrir closed his jaws. An oath sworn in Tyr’s name can bind only the person who speaks it. A parent may offer to work off a debt but cannot pledge a grown child’s labor.

@@ -6,6 +6,8 @@ When the barley harvest failed, Hrafnborg could still buy herring from Saltvik. 
 
 Hrafnborg, seat of High King Harald, is the largest surviving city in Svellheim. Its first houses stood on the slope between a sheltered landing and a natural fire in the rock. Sailors still steer by that fire, the Ever-Ember, when fog hides the quay. Heavy timber walls enclose the harbor district and the streets leading up to the spring.
 
+![Hrafnborg’s quay, the Ever-Ember and Harald’s hall above the fjord](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg-cover.webp)
+
 ### Crown, Thing, and Chainwardens
 
 Harald calls ships and soldiers to Hrafnborg for the common defense. The Chainwardens guard the gates and issue firewood according to the number of people registered in each house. A family that takes in an orphan may need its neighbors to vouch for the child before it can draw the extra ration. Disputed claims go before the Thing, the public assembly that sits in the Hall of the Law-Speaker. Its authority extends to promises made by the king.
@@ -28,6 +30,8 @@ Explore the [[10-hrafnborg-streets|07. The Long-Market|Long-Market and the stree
 
 Smokehouses line the beach at the mouth of the Saltá, where crews can unload herring directly from the boats. Their fires burn through the night in fishing season. Above the high-water mark lies an old longship with planking so rotten a thumb will go through it. The town still meets on her deck.
 
+![The herring landing and the beached longship at Saltvik](modules/svellheim-deeds-of-legend/assets/artwork/settlements/saltvik.webp)
+
 ### Salt and herring
 
 When several boats land together, the smokehouses hire extra hands by the tide. Children carry fish in baskets from the boats. Cutters gut the catch for salting or smoking, and the coopers supply casks for the inland trade. Saltvik harvests its own salt from the crust of brine-ice along the Saltá. The riverbank is treacherous underfoot, and a salt claim is valuable enough to bring its holders into court.
@@ -41,6 +45,8 @@ Saltvik's Thing, or public assembly, hears those claims aboard the beached longs
 ### The Splintered Fjords
 
 Ketilsfjord occupies both sides of a steep inlet at the western end of the fjords. Families can hail one another across the water. To reach the opposite bank on foot, they cross a swaying deck of timber planks slung from iron chains. The nearest overland detour runs miles around the head of the inlet.
+
+![The chain-hung footbridge at Ketilsfjord](modules/svellheim-deeds-of-legend/assets/artwork/settlements/ketilsfjord.webp)
 
 ### The bridge toll
 
@@ -56,6 +62,8 @@ When a gale makes the deck unsafe, traffic backs up on both cliffs. The closure 
 
 Grátholm grew inside the ruined customs house where merchants once paid duty on the southern grain trade. Old ship timbers roof the surviving stone walls. Empty cargo crates serve as stalls on the customs floor. Outside lies the Mast-Forest, a bay so crowded with wrecks that at low tide a salvager can walk from deck to deck far out from shore.
 
+![Salvagers at work in the Mast-Forest off Grátholm](modules/svellheim-deeds-of-legend/assets/artwork/atlas/wrecks.webp)
+
 ### Salvage from the Mast-Forest
 
 Crews row out on the falling tide to recover cargo, rope, and hardware. A salvaged door with sound hinges can be sold whole. Split planking finds buyers among householders who need roofing, and smiths buy the iron from hulls too rotten to work. By high water the crews are back at the customs house to sell the day's haul.
@@ -69,6 +77,8 @@ A crate brought ashore with its seal intact stays shut after dark. A buyer can b
 ### The Weeping Coast
 
 Brimstead stands on chalk cliffs at the southern end of the Weeping Coast. In daylight the cliffs can be seen for miles offshore. After dusk, ships steer by the lighthouse above them. Sailcloth tents crowd the ground outside the town walls, where families driven out of the southern sea lanes by ice have taken shelter.
+
+![A lighthouse keeper at the memorial loom in Brimstead](modules/svellheim-deeds-of-legend/assets/artwork/settlements/brimstead.webp)
 
 ### The lighthouse weavers
 
@@ -84,6 +94,8 @@ A family whose dead never came ashore can visit the lighthouse and ask a weaver 
 
 Eldøy is the name of both the largest of the Singing Islands and the town at its harbor. From the landing, streets climb past stone houses and gardens built in terraces on the volcanic slope. Underground springs warm the beds where gardeners still raise fresh greens. In a single terrace, the ground can be frozen within a few feet of a growing bed.
 
+![Growing terraces on Eldøy](modules/svellheim-deeds-of-legend/assets/artwork/atlas/islands.webp)
+
 ### The Vent-Gardens
 
 The Vent-Gardens supply mainland markets that have gone three years without a harvest. Growers keep the baskets under cover on deck so the salt wind will not spoil the leaves before they reach market. Eldøy still needs grain. Its sheltered plots yield enough greens to sell, but there is little warm ground to spare for barley.
@@ -97,6 +109,8 @@ The Thing meets in a natural amphitheater of volcanic rock. Even a quiet speaker
 ### The coastal road
 
 Between the fjords and the wreck ports, the coastal road passes through the timber palisades of Thornwall. Behind them stands a stave-built temple to Thunar, the god of protection. Iron bands reinforce its posts. Hammers carved over the entrances identify the god's hall, where defenders gather when the coastal watch is called.
+
+![The iron-bound temple posts at Thornwall](modules/svellheim-deeds-of-legend/assets/artwork/settlements/thornwall.webp)
 
 ### The coastal muster
 
@@ -120,11 +134,15 @@ The Ormá remains the best route into the interior while the river is open. Near
 
 During the Second War, the rulers of ten peoples met at Ormsund to raise an army against Vargeld Hollowking. The people they needed on the battlefield were also the hands that fed their families. By pledging the grain in their storehouses to soldiers and dependents alike, the rulers kept the allied army in the field through the following season.
 
+![Ormsund’s grain quay during the Silver Era](modules/svellheim-deeds-of-legend/assets/artwork/ormsund-silver-era.webp)
+
 ## Strandvik
 
 ### The Weeping Coast
 
 West of Grátholm, the houses of Strandvik overlook a seabird colony. Paths cut into the cliffs descend to rope and plank bridges that give access to the nesting ledges and sea stacks. In still weather the cries of the birds carry all the way up to the houses.
+
+![An egg collector crossing to the nesting ledges at Strandvik](modules/svellheim-deeds-of-legend/assets/artwork/settlements/strandvik.webp)
 
 ### The nesting ledges
 
@@ -140,6 +158,8 @@ A stone shrine to Njoror, god of the sea, stands at the cliff edge above the lan
 
 Myrkwood stands on timber piles sunk deep into the peat. Plank walks link the forges, barracks, and storehouses above the iron-red mud. The town settles a little every year. Driving new supports beneath buildings already occupied is a regular expense of working the bog.
 
+![Bog ore coming in to the furnaces at Myrkwood](modules/svellheim-deeds-of-legend/assets/artwork/atlas/bogs.webp)
+
 ### The bog-iron forges
 
 Workers dig bog iron from shallow beds and carry it in baskets to the charcoal furnaces. The forges make nails, weapons, and tools for much of the southern interior and ship their surplus to the coast. When charcoal shipments fail, an entire forge crew can be idle with a yard full of ore.
@@ -153,6 +173,8 @@ Peat preserves bodies with their clothes still on. Some of the dead rise from th
 ### The Ashen Woods
 
 Kolhavn occupies a fortified camp beside Asksjø, a reservoir half filled with silt and ash. Residents strain their drinking water through cloth at the outlet. The town market and warehouses face the Kolbekk, where barges take on charcoal for the forges downstream.
+
+![A charcoal shipment on the Kolbekk at Kolhavn](modules/svellheim-deeds-of-legend/assets/artwork/settlements/kolhavn.webp)
 
 ### The charcoal market
 
@@ -168,6 +190,8 @@ The finest charcoal can be spoiled in transit. Wet sacks are heavy, and rough ha
 
 Askveld began as a logging camp at the edge of the Greenweald. The saw pits and timber racks now stand among permanent houses. The eastern edge of the burned country passes close to town. Woodcutters can see both living forest and acres of black trunks from their yards.
 
+![A charcoal burner at the edge of the burned Greenweald](modules/svellheim-deeds-of-legend/assets/artwork/atlas/woods.webp)
+
 ### The timber camps
 
 Charcoal crews work the dead stands while growers search the surviving trees for cuttings. The Veil-Council, an alliance sworn to protect surviving groves and springs, keeps agents here. Crews going deep into the burn sometimes disappear. Searchers have found their axes and other tools still in camp.
@@ -181,6 +205,8 @@ The foreman retained the right to settle disputes when the camp became a town. A
 ### The Frozen Steppe
 
 Rindgate controls the road from the eastern mountain passes to the sea. A timber gate backed by earthworks blocks the approach. The short river from Hornvatn passes through town on its way to the coast. The ruins of the farms that once fed Rindgate still stand along the lakeshore.
+
+![A traveler paying the Rindgate toll in dried fish](modules/svellheim-deeds-of-legend/assets/artwork/settlements/rindgate.webp)
 
 ### Payment at the gate
 
@@ -196,6 +222,8 @@ Local households lodge families waiting to pass. Vigmund Haldorsson, the jarl wh
 
 Stairwatch stands on the western approach to Titan's Stair, the mountain pass cut by giants. The steps are too high for wheels. Drivers unload in a yard flanked by stone shelters, and guides lead the pack animals up the narrow tracks beside the stair.
 
+![A guide loading a pack pony in the yard at Stairwatch](modules/svellheim-deeds-of-legend/assets/artwork/settlements/stairwatch.webp)
+
 ### Guides and shelter
 
 The settlement stocks rope and iron climbing spikes. Its communal hall, the Hearthstone, offers broth, bread, and sleeping alcoves cut off from the wind. Drivers pay in fuel, iron, or labor. When snow closes the pass, the village may have several days' traffic to feed before the first pack train can leave.
@@ -209,6 +237,8 @@ In the Second War, Vargeld's troops drove the western army down through Stairwat
 ### Lake Urdvatn
 
 Cairn Ness occupies the western headland of Lake Urdvatn, across from the fishing sheds at Reedbank. Two lamps mark its deepwater landing. Before the War of the Dead the ferryman's young son Leif filled them each evening. He died on the opposite shore helping people reach the boats during the raid on Reedbank.
+
+![The two lamps at the deepwater landing in Cairn Ness](modules/svellheim-deeds-of-legend/assets/artwork/settlements/cairn-ness.webp)
 
 ### The boatyards
 
@@ -224,6 +254,8 @@ The burial house prepares the dead of the lakeshore. A silver coin beneath the t
 
 Reedbank occupies the eastern shore of Lake Urdvatn. Reeds grow well out into the shallows, and crews bring their loaded boats in through narrow gaps to the net sheds. Many of the hulls were built in Cairn Ness, whose yards are visible across the lake.
 
+![The channel between the reeds at the net sheds of Reedbank](modules/svellheim-deeds-of-legend/assets/artwork/settlements/reedbank.webp)
+
 ### The lakeshore fisheries
 
 Smokehouses line the strip of dry land between the reeds and the ferry landing. Lake families have kin on both shores. Long before the war, a fishing household whose smokehouse had lost its roof in a storm could take its catch across to relatives rather than lose it.
@@ -238,6 +270,8 @@ Reedbank sheltered the first known community of Barrowbound, people who had died
 
 Beinvaka occupies a windbreak formed by the fossil hip bones of an immense beast on the western Bone-Fields. Tents and shelters of hide and bone fill the space between them. The market draws traders throughout the month, although the herding families in camp change from one visit to the next.
 
+![Bone carvers at work in the Bone-Fields](modules/svellheim-deeds-of-legend/assets/artwork/atlas/steppe.webp)
+
 ### The ivory market
 
 Carvers work ghost-ivory, the pale material cut from the oldest bones, into small fittings and ornaments. Traders buy the finished carvings and sound pieces large enough for a handle or tool. They also buy provisions and hire guides who know where the wind has scoured a safe track through the drifts.
@@ -251,6 +285,8 @@ At the new moon, the keepers of the signal fires gather on the stone cairns. The
 ### The White Waste
 
 Deep in the western face of the White Waste, a city is visible through several hundred feet of clear blue ice. No one knows its old name or the names of its builders. Travelers call it the Frozen City.
+
+![Towers and a dome seen through the glacier](modules/svellheim-deeds-of-legend/assets/artwork/atlas/ice.webp)
 
 ### The view through the glacier
 

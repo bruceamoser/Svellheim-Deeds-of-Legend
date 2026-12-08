@@ -54,6 +54,8 @@ The beacon towers of the eastern headlands are sanctuaries of Hallinskidi, the g
 
 Iron-bound timber posts mark Thunar’s storm shelters at Hrafnborg and Thornwall. A nail driven into the threshold of a house invokes the same protection at home. On the Weeping Coast, families who lose someone at sea travel to Frigg’s lighthouse at Brimstead. The women who tend its beacon weave the name of each drowned sailor into a memorial tapestry.
 
+![A lighthouse keeper at the memorial loom in Brimstead](modules/svellheim-deeds-of-legend/assets/artwork/settlements/brimstead.webp)
+
 Freyr’s oldest altars on the upper Ormá are standing stones at the edge of grain fields. Reapers left the last sheaf uncut and poured honey on the stone. Tyr’s sign at a peace gathering is a blade broken in the presence of both parties. Skalds honor Bragi, the patron of poets and messengers, with a verse or a little mead poured onto the hearth.
 
 ## The worlds of the ash

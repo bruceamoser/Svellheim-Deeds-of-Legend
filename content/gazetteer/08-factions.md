@@ -6,6 +6,8 @@ The charcoal that heats Hrafnborg comes downriver from country High King Harald 
 
 Harald rules Hrafnborg and commands the common defense of the kingdoms. He earned the second office by pledging a share of his harbor revenues to reopen the mountain grain roads. The rulers who elected him kept their lands and courts. Even where the skalds sing of Harald the Unifier, a local assembly still hears disputes over an unpaid debt or an inherited farm. In the third winter Harald has too few escorts to defend every route that once fell under his protection.
 
+![The harbor chain and its lifting gear at Hrafnborg](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/chain-boom.webp)
+
 Captain Styrbjorn the Exile and his Chainwardens serve Hrafnborg under contract. They guard the city gates and operate the iron chain that closes the harbor to enemy ships. The Chainwardens also keep the household rolls used to distribute firewood. A family that takes in a sister’s orphaned children must have their names entered to draw their share. If the captain’s clerks refuse the claim, the family can appeal to the city assembly.
 
 ## Queen Isolde and the Ashen Crown
