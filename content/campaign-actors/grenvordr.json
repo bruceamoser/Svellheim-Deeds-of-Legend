@@ -1,0 +1,203 @@
+{
+  "_key": "!actors!32f9620882123a93",
+  "_id": "32f9620882123a93",
+  "name": "Grénvörðr, Elder of the Green Heart",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/grenvordr.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/grenvordr.webp"
+    },
+    "name": "Grénvörðr, Elder of the Green Heart",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 1
+      },
+      "knowledge": {
+        "base": 2
+      },
+      "reason": {
+        "base": 1
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +1; Guile +1; Knowledge +2; Reason +1",
+    "health": {
+      "value": 32,
+      "baseMax": 32,
+      "sourceText": "32"
+    },
+    "cv": 27,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 1,
+    "armorMarker": "",
+    "armorSource": "1",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 1
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (1)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Lift the root bed",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7 + move that target 1 square toward the edge of the grove",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "7 + move that target 1 square toward the edge of the grove/4/2",
+          "referenceMarkdown": "### Lift the root bed\n\n**Target:** Up to two creatures standing on the same patch of soil within 4 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, move that target 1 square toward the edge of the grove."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-1",
+          "category": "reaction",
+          "name": "Draw the roots aside",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a guest within 3 squares would trip or fall over a living root, clear its footing. The guest remains standing.",
+          "referenceMarkdown": "### Draw the roots aside\n\nWhen a guest within 3 squares would trip or fall over a living root, clear its footing. The guest remains standing."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Lift the root bed | Agility | 7 + move that target 1 square toward the edge of the grove/4/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Draw the roots aside | When a guest within 3 squares would trip or fall over a living root, clear its footing. The guest remains standing. |"
+    },
+    "details": {
+      "flavorMarkdown": "The three spirits stand guard at the hedge. Grénvörðr tends what lies beneath it. Kaelen once saw the elder draw roots back into the mud under an injured visitor’s feet. Give Grénvörðr time to watch how strangers treat people in the grove.",
+      "specialtyMarkdown": "### Lift the root bed\n\n**Target:** Up to two creatures standing on the same patch of soil within 4 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, move that target 1 square toward the edge of the grove.\n\n### Draw the roots aside\n\nWhen a guest within 3 squares would trip or fall over a living root, clear its footing. The guest remains standing.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Lift the root bed.\n\n**Reference damage:** 2/4/7\n\n**Reference type:** physical\n\n**Expected targets:** 2\n\n**Utility factor:** 1.25\n\n**Regeneration per turn:** 0\n\nReference I=4.000, O=6.324. Estimated CV 27."
+    },
+    "biography": "The three spirits stand guard at the hedge. Grénvörðr tends what lies beneath it. Kaelen once saw the elder draw roots back into the mud under an injured visitor’s feet. Give Grénvörðr time to watch how strangers treat people in the grove.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ed69e43128aae6fb"
+}

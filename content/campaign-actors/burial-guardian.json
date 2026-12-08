@@ -1,0 +1,198 @@
+{
+  "_key": "!actors!217d3824db1cc074",
+  "_id": "217d3824db1cc074",
+  "name": "Guardian of the Bronze Neck Ring",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-sentinel.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-sentinel.webp"
+    },
+    "name": "Guardian of the Bronze Neck Ring",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": -1
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 0
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +0; Guile -1; Knowledge +0; Reason +0",
+    "health": {
+      "value": 23,
+      "baseMax": 23,
+      "sourceText": "23"
+    },
+    "cv": 15,
+    "speed": 4,
+    "speedSource": "4",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Hand on the lid",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7 + the guardian holds the target in its square until it spends a Maneuver to break free or she releases it",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "7 + the guardian holds the target in its square until it spends a Maneuver to break free or she releases it/4/2",
+          "referenceMarkdown": "### Hand on the lid\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, the guardian holds the target in its square until it spends a Maneuver to break free or she releases it."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-1",
+          "category": "reaction",
+          "name": "Release at the threshold",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When a creature she holds tries to retreat from the burial room, release it and let it move. She stays with the lid.",
+          "referenceMarkdown": "### Release at the threshold\n\nWhen a creature she holds tries to retreat from the burial room, release it and let it move. She stays with the lid."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Hand on the lid | Agility | 7 + the guardian holds the target in its square until it spends a Maneuver to break free or she releases it/4/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Release at the threshold | When a creature she holds tries to retreat from the burial room, release it and let it move. She stays with the lid. |"
+    },
+    "details": {
+      "flavorMarkdown": "In the burial chamber under Stairwatch, a dead woman watches Keli’s body and the broken lid. A miner took a child’s wooden horse from the lid. Returning it lets her rest. She allows the crew to carry Keli out if they leave the inner chamber alone.",
+      "specialtyMarkdown": "### Hand on the lid\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, the guardian holds the target in its square until it spends a Maneuver to break free or she releases it.\n\n### Release at the threshold\n\nWhen a creature she holds tries to retreat from the burial room, release it and let it move. She stays with the lid.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Burial dead:** Ordinary healing deals Life damage to this creature. It needs neither food nor breath.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Hand on the lid.\n\n**Reference damage:** 2/4/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.25\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=3.162. Estimated CV 15."
+    },
+    "biography": "In the burial chamber under Stairwatch, a dead woman watches Keli’s body and the broken lid. A miner took a child’s wooden horse from the lid. Returning it lets her rest. She allows the crew to carry Keli out if they leave the inner chamber alone.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "a9126979dd23f61f"
+}

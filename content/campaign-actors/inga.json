@@ -1,0 +1,181 @@
+{
+  "_key": "!actors!c3d339a2cf1307e1",
+  "_id": "c3d339a2cf1307e1",
+  "name": "Inga of the Blue Stocking",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/draugr-thrall.webp"
+    },
+    "name": "Burial walker",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": -1
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 0
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +0; Guile -1; Knowledge +0; Reason +0",
+    "health": {
+      "value": 10,
+      "baseMax": 10,
+      "sourceText": "10"
+    },
+    "cv": 7,
+    "speed": 4,
+    "speedSource": "4",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Pass with the burial train",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Move up to Speed toward the city with the other dead if the path is open. A witness close to the road can see the stocking or the bare foot it slipped from.",
+          "referenceMarkdown": "### Pass with the burial train\n\nMove up to Speed toward the city with the other dead if the path is open. A witness close to the road can see the stocking or the bare foot it slipped from."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Pass with the burial train |  | Move up to Speed toward the city with the other dead if the path is open. A witness close to the road can see the stocking or the bare foot it slipped from. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Jora knows her sister by the ridge she darned into a blue stocking. Use Inga among the burial dead if her body is still on the road. Ask what news the travelers gave Jora before placing this token.",
+      "specialtyMarkdown": "### Pass with the burial train\n\nMove up to Speed toward the city with the other dead if the path is open. A witness close to the road can see the stocking or the bare foot it slipped from.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Burial dead:** Ordinary healing deals Life damage to this creature. It needs neither food nor breath.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 2/3/5\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=2.162. Estimated CV 7."
+    },
+    "biography": "Jora knows her sister by the ridge she darned into a blue stocking. Use Inga among the burial dead if her body is still on the road. Ask what news the travelers gave Jora before placing this token.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "984379644256b2d3"
+}

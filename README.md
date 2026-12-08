@@ -29,6 +29,14 @@ The eleven journals contain 147 pages. They cover the Age of Embers, the two gre
 
 **Svellheim • Bestiary** holds 48 native Deeds creature Actors. Drag an Actor from the pack onto an encounter scene or import it into the Actors directory. The roster includes the barrow-dead, Rot creatures, regional beasts, guardians, Chainwardens and Pale Maw troops. Each creature has an original transparent illustration shared by its portrait and prototype token. Each sheet carries its own combat profile, defense outcomes and setting lore. Resolve specialty text at the table. The printed CVs are estimates based on the Deeds profiles used for the adaptations.
 
+## Resume the campaign at the Great Green
+
+Open **Compendium Packs → Svellheim • Campaign Journals → The Great Green — Start Here**. Kaelen has agreed to go home with the company. Her name in the text opens her sheet. Import the journal into your world to write down the terms the company gave her and where the next session ends.
+
+**Svellheim • Campaign Actors** holds 57 native Deeds Actors sorted by where the GM will need them. Start in **The Great Green** for Kaelen, Grénvörðr, the tree spirits and Orri. **The Road to Hrafnborg** covers Greyfen and the warning about the hound. **The First Siege** includes the gate crew, the royal household, the dead captain and his soldiers. The remaining folders cover Stairwatch, the northern journey and Grafvitnir’s three forms. Use one form at a time.
+
+Drag an Actor from the pack onto a scene or import its sheet into the Actors directory. Named allies keep their HP and SP across linked tokens. Reusable creatures such as the tree spirits have independent tokens. Both campaign packs are GM-only by default and can be used in a world that already has the atlas.
+
 ## Sources and development
 
 The current illustrated gazetteer supplies the setting text, maps, placement register and Hrafnborg directory. The older Entities module supplies the creature identities. The combat adaptations use Deeds of Legend 3.7.4 as their mechanical reference. Each Actor identifies its reference profile and revised CV worksheet in the design notes. The seven spellcasting creatures track their own SP on the creature sheet. [Gazetteer source](https://github.com/bruceamoser/svellheim-gazetteer/tree/f57db8275e65ea98f10fd7b7030e280edab352bc) · [Legacy bestiary](https://github.com/bruceamoser/Svellheim-Entities/tree/173f5c57b0713ce4a134ad3f4e0649740f6be050) · [Deeds system release](https://github.com/bruceamoser/deeds-of-legend-foundry/releases/tag/v3.7.4)
@@ -40,7 +48,11 @@ npm ci
 npm run build
 ```
 
-The installable archive is `dist/svellheim-deeds-of-legend.zip`. Edit journal Markdown in `content/gazetteer`, map coordinates and note targets in `content/maps`, and native Actor documents in `content/bestiary`. The build checks that every map note resolves to a journal page and that journal artwork is present.
+The installable archive is `dist/svellheim-deeds-of-legend.zip`. Edit journal Markdown in `content/gazetteer`, map coordinates and note targets in `content/maps`, and native Actor documents in `content/bestiary` and `content/campaign-actors`. Campaign journal Markdown lives in `content/campaign-journals`. The build checks that every map note resolves to a journal page and that journal artwork is present.
+
+The campaign sheets use the current Gathering manuscript for the trip home and the first siege, and the earlier Svellheim Acts and Entities for later foes and allies. Their Deeds combat statistics are playtest values. [The Gathering manuscript](https://github.com/bruceamoser/svellheim-gazetteer/tree/f57db8275e65ea98f10fd7b7030e280edab352bc/campaign/the-gathering)
+
+Run `python3 scripts/audit-cv-current.py --campaign` to check the campaign profiles.
 
 ## Bestiary review
 

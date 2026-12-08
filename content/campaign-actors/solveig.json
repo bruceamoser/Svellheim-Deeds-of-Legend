@@ -1,0 +1,198 @@
+{
+  "_key": "!actors!7f6a103649cab221",
+  "_id": "7f6a103649cab221",
+  "name": "Solveig the Burner",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/solveig.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/solveig.webp"
+    },
+    "name": "Solveig the Burner",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 2
+      },
+      "guile": {
+        "base": 2
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 0
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +1; Agility +2; Guile +2; Knowledge +1; Reason +0",
+    "health": {
+      "value": 16,
+      "baseMax": 16,
+      "sourceText": "16"
+    },
+    "cv": 8,
+    "speed": 6,
+    "speedSource": "6",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 4,
+      "standard": 3,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "4",
+            "standard": "3",
+            "strong": "1"
+          },
+          "effect": "4/3/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Read the burn",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Examine tracks or rubbed bark in a woodcutting track. Tell the company what animal passed, whether it is injured and where there is room to go around it.",
+          "referenceMarkdown": "### Read the burn\n\nExamine tracks or rubbed bark in a woodcutting track. Tell the company what animal passed, whether it is injured and where there is room to go around it."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-1",
+          "category": "reaction",
+          "name": "Rake the coals",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "If a loose brand falls beside her, Solveig can draw it clear with her rake before the fire catches.",
+          "referenceMarkdown": "### Rake the coals\n\nIf a loose brand falls beside her, Solveig can draw it clear with her rake before the fire catches."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 4/3/1 |\n| Read the burn |  | Examine tracks or rubbed bark in a woodcutting track. Tell the company what animal passed, whether it is injured and where there is room to go around it. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Rake the coals | If a loose brand falls beside her, Solveig can draw it clear with her rake before the fire catches. |"
+    },
+    "details": {
+      "flavorMarkdown": "Solveig makes charcoal in the Ashen Woods. She knows the timber sled run and how the animals used it before the black growth appeared. Visitors who help her at the burn can ask the way to the creek.",
+      "specialtyMarkdown": "### Read the burn\n\nExamine tracks or rubbed bark in a woodcutting track. Tell the company what animal passed, whether it is injured and where there is room to go around it.\n\n### Rake the coals\n\nIf a loose brand falls beside her, Solveig can draw it clear with her rake before the fire catches.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/3/4\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.05\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=2.000. Estimated CV 8."
+    },
+    "biography": "Solveig makes charcoal in the Ashen Woods. She knows the timber sled run and how the animals used it before the black growth appeared. Visitors who help her at the burn can ask the way to the creek.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "a9126979dd23f61f"
+}

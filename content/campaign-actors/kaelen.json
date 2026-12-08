@@ -1,0 +1,216 @@
+{
+  "_key": "!actors!5cd5d729b85dd018",
+  "_id": "5cd5d729b85dd018",
+  "name": "Kaelen the Seventh",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp"
+    },
+    "name": "Kaelen the Seventh",
+    "actorLink": true,
+    "disposition": 1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 2
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +1; Agility +0; Guile +0; Knowledge +2; Reason +2",
+    "health": {
+      "value": 22,
+      "baseMax": 22,
+      "sourceText": "22"
+    },
+    "cv": 10,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 3,
+      "standard": 2,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "3",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "3/2/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Listen at the fissure",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.",
+          "referenceMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears."
+        },
+        {
+          "id": "main-special-1",
+          "category": "main",
+          "name": "Keeper’s warmth",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Restore 4 HP to one willing living creature Kaelen can touch.",
+          "referenceMarkdown": "### Keeper’s warmth\n\nRestore 4 HP to one willing living creature Kaelen can touch.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
+          "spCost": 2
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Get behind me",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.",
+          "referenceMarkdown": "### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Listen at the fissure |  | At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears. |\n| Keeper’s warmth |  | Restore 4 HP to one willing living creature Kaelen can touch. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Get behind me | When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once. |"
+    },
+    "details": {
+      "flavorMarkdown": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.",
+      "specialtyMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.\n\n### Keeper’s warmth\n\nRestore 4 HP to one willing living creature Kaelen can touch.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 6 SP. Each spell lists its cost. Begin a fresh encounter at the current reserve and track expenditure on this sheet.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.162. Estimated CV 10."
+    },
+    "biography": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.",
+    "sp": {
+      "value": 6,
+      "max": 6
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ed69e43128aae6fb"
+}

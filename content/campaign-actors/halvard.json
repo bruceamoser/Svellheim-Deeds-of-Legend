@@ -1,0 +1,220 @@
+{
+  "_key": "!actors!c26ca30aa3e20184",
+  "_id": "c26ca30aa3e20184",
+  "name": "Warden-Captain Halvard",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/halvard.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/halvard.webp"
+    },
+    "name": "Warden-Captain Halvard",
+    "actorLink": true,
+    "disposition": 0
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 2
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 1
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 1
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge +1; Reason +2",
+    "health": {
+      "value": 28,
+      "baseMax": 28,
+      "sourceText": "28"
+    },
+    "cv": 35,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 1,
+      "sourceText": "1 Bane"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 6,
+      "standard": 4,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6/4/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Chain-flail sweep",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7 + that target falls prone",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "7 + that target falls prone/4/2",
+          "referenceMarkdown": "### Chain-flail sweep\n\n**Target:** Up to two adjacent creatures. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense that target falls prone."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-1",
+          "category": "maneuver",
+          "name": "Form up",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Two willing Chainwardens within 3 squares may each step 1 square toward Halvard.",
+          "referenceMarkdown": "### Form up\n\nTwo willing Chainwardens within 3 squares may each step 1 square toward Halvard."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-2",
+          "category": "reaction",
+          "name": "Shield wall",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When an adjacent ally is attacked through Halvard’s shield line, give that ally 1 Boon on its player defense, or impose 1 Bane on the player attack against it. Applies to that attack only.",
+          "referenceMarkdown": "### Shield wall\n\nWhen an adjacent ally is attacked through Halvard’s shield line, give that ally 1 Boon on its player defense, or impose 1 Bane on the player attack against it. Applies to that attack only."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 6/4/2 |\n| Chain-flail sweep | Agility | 7 + that target falls prone/4/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Form up | Two willing Chainwardens within 3 squares may each step 1 square toward Halvard. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Shield wall | When an adjacent ally is attacked through Halvard’s shield line, give that ally 1 Boon on its player defense, or impose 1 Bane on the player attack against it. Applies to that attack only. |"
+    },
+    "details": {
+      "flavorMarkdown": "Halvard keeps a warrant at hand and a chain-flail within reach. When the Chainwardens form up in a narrow street he leaves one file open for a prisoner to come out voluntarily.",
+      "specialtyMarkdown": "### Chain-flail sweep\n\n**Target:** Up to two adjacent creatures. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense that target falls prone.\n\n### Form up\n\nTwo willing Chainwardens within 3 squares may each step 1 square toward Halvard.\n\n### Shield wall\n\nWhen an adjacent ally is attacked through Halvard’s shield line, give that ally 1 Boon on its player defense, or impose 1 Bane on the player attack against it. Applies to that attack only.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Chain-flail sweep.\n\n**Reference damage:** 2/4/7\n\n**Reference type:** physical\n\n**Expected targets:** 2\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=3.000, O=7.901. Estimated CV 35."
+    },
+    "biography": "Halvard keeps a warrant at hand and a chain-flail within reach. When the Chainwardens form up in a narrow street he leaves one file open for a prisoner to come out voluntarily.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ea6c4abc90ad72a7"
+}

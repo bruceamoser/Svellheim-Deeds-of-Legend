@@ -1,0 +1,203 @@
+{
+  "_key": "!actors!372362ae6c960013",
+  "_id": "372362ae6c960013",
+  "name": "Bone-Fields Barrow-Draugr",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp"
+    },
+    "name": "Bone-Fields Barrow-Draugr",
+    "actorLink": false,
+    "disposition": -1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 1
+      },
+      "fortitude": {
+        "base": 2
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": -1
+      },
+      "knowledge": {
+        "base": 0
+      },
+      "reason": {
+        "base": 0
+      }
+    },
+    "attributesSource": "Brawn +1; Fortitude +2; Agility +0; Guile -1; Knowledge +0; Reason +0",
+    "health": {
+      "value": 22,
+      "baseMax": 22,
+      "sourceText": "22"
+    },
+    "cv": 19,
+    "speed": 4,
+    "speedSource": "4",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 2,
+    "armorMarker": "",
+    "armorSource": "2",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [
+        {
+          "type": "Physical",
+          "value": 2
+        }
+      ],
+      "special": [],
+      "sourceText": "Physical (2)"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 5,
+      "standard": 3,
+      "strong": 2,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "5",
+            "standard": "3",
+            "strong": "2"
+          },
+          "effect": "5/3/2",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Bone-shatter strike",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "7",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "7/4/2",
+          "referenceMarkdown": "### Bone-shatter strike\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical."
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "reaction-special-1",
+          "category": "reaction",
+          "name": "Calcified grasp",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "When an adjacent enemy starts to move away, substitute this for the Opportunity Attack. On a Weak Agility defense its movement ends. On a Standard or Strong defense it leaves freely.",
+          "referenceMarkdown": "### Calcified grasp\n\nWhen an adjacent enemy starts to move away, substitute this for the Opportunity Attack. On a Weak Agility defense its movement ends. On a Standard or Strong defense it leaves freely."
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Bone-shatter strike | Agility | 7/4/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Calcified grasp | When an adjacent enemy starts to move away, substitute this for the Opportunity Attack. On a Weak Agility defense its movement ends. On a Standard or Strong defense it leaves freely. |"
+    },
+    "details": {
+      "flavorMarkdown": "Calcified bone shows through the old leather of the Bone-Fields dead. These are the bodies the Bone-Singer calls from the mounds. Ice in their finger joints cracks when they close a hand around a traveler.",
+      "specialtyMarkdown": "### Bone-shatter strike\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n### Calcified grasp\n\nWhen an adjacent enemy starts to move away, substitute this for the Opportunity Attack. On a Weak Agility defense its movement ends. On a Standard or Strong defense it leaves freely.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Burial dead:** Ordinary healing deals Life damage to this creature. It needs neither food nor breath.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Bone-shatter strike.\n\n**Reference damage:** 2/4/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.25\n\n**Regeneration per turn:** 0\n\nReference I=3.000, O=3.162. Estimated CV 19."
+    },
+    "biography": "Calcified bone shows through the old leather of the Bone-Fields dead. These are the bodies the Bone-Singer calls from the mounds. Ice in their finger joints cracks when they close a hand around a traveler.",
+    "sp": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "ea6c4abc90ad72a7"
+}

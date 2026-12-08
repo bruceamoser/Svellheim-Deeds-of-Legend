@@ -124,10 +124,13 @@ def audit(actor, errors):
 
 def run():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--actors", type=Path,
-                        default=Path(__file__).resolve().parents[1] / "content" / "bestiary")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--actors", type=Path, help="Path to the regional bestiary sources.")
+    source.add_argument("--campaign", action="store_true", help="Check the campaign Actor compendium.")
     args = parser.parse_args()
-    paths = sorted(args.actors.glob("*.json"))
+    content = Path(__file__).resolve().parents[1] / "content"
+    directory = args.actors or content / ("campaign-actors" if args.campaign else "bestiary")
+    paths = sorted(p for p in directory.glob("*.json") if not p.name.startswith("folder-"))
     errors, spells = [], []
     for path in paths:
         try:
@@ -135,7 +138,9 @@ def run():
             spells.extend((actor["name"], *row) for row in audit(actor, errors))
         except (KeyError, TypeError, ValueError) as error:
             errors.append(f"{path.name}: {error}")
-    if len(paths) != 48 or len(spells) != 7:
+    if not paths:
+        errors.append(f"No Actors found in {directory}")
+    if not args.campaign and (len(paths) != 48 or len(spells) != 7):
         errors.append(f"Expected 48 Actors and seven priced spells, found {len(paths)} and {len(spells)}")
     if errors:
         print("\n".join(errors), file=sys.stderr)

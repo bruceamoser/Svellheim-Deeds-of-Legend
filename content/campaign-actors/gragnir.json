@@ -1,0 +1,216 @@
+{
+  "_key": "!actors!e2bf13e9f600c37d",
+  "_id": "e2bf13e9f600c37d",
+  "name": "Gragnir, the Ash-Walker",
+  "type": "creature",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/gragnir.webp",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/gragnir.webp"
+    },
+    "name": "Gragnir, the Ash-Walker",
+    "actorLink": true,
+    "disposition": 1
+  },
+  "system": {
+    "schemaVersion": 1,
+    "attributes": {
+      "brawn": {
+        "base": 0
+      },
+      "fortitude": {
+        "base": 1
+      },
+      "agility": {
+        "base": 0
+      },
+      "guile": {
+        "base": 0
+      },
+      "knowledge": {
+        "base": 2
+      },
+      "reason": {
+        "base": 2
+      }
+    },
+    "attributesSource": "Brawn +0; Fortitude +1; Agility +0; Guile +0; Knowledge +2; Reason +2",
+    "health": {
+      "value": 23,
+      "baseMax": 23,
+      "sourceText": "23"
+    },
+    "cv": 15,
+    "speed": 5,
+    "speedSource": "5",
+    "alternateSpeeds": [],
+    "size": 1,
+    "sizeLabel": "medium",
+    "sizeSource": "1 (medium)",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "armor": 0,
+    "armorMarker": "",
+    "armorSource": "0",
+    "stability": 0,
+    "threat": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "evasion": {
+      "boons": 0,
+      "banes": 0,
+      "sourceText": "None"
+    },
+    "weaknesses": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "resistances": {
+      "numeric": [],
+      "special": [],
+      "sourceText": "None"
+    },
+    "immunities": [],
+    "basicMelee": {
+      "weak": 3,
+      "standard": 2,
+      "strong": 1,
+      "defenseAttribute": "agility",
+      "orientation": "player-defense"
+    },
+    "actions": {
+      "orientation": "player-defense",
+      "entries": [
+        {
+          "id": "main-0",
+          "category": "main",
+          "name": "Basic Melee",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "3",
+            "standard": "2",
+            "strong": "1"
+          },
+          "effect": "3/2/1",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "main-special-0",
+          "category": "main",
+          "name": "Read the living root",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "At exposed roots or a spring, distinguish fresh rot from an old winter scar and find the direction of the nearest living growth.",
+          "referenceMarkdown": "### Read the living root\n\nAt exposed roots or a spring, distinguish fresh rot from an old winter scar and find the direction of the nearest living growth."
+        },
+        {
+          "id": "main-special-1",
+          "category": "main",
+          "name": "Ashwood snare",
+          "abilityId": "",
+          "attributeKey": "agility",
+          "defenseSource": "Agility",
+          "harmfulOnly": false,
+          "hasOutcomes": true,
+          "outcomes": {
+            "weak": "6 + its Speed is reduced by 2 until the end of its next turn",
+            "standard": "4",
+            "strong": "2"
+          },
+          "effect": "6 + its Speed is reduced by 2 until the end of its next turn/4/2",
+          "referenceMarkdown": "### Ashwood snare\n\n**Target:** One grounded creature within 4 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, its Speed is reduced by 2 until the end of its next turn.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
+          "spCost": 2
+        },
+        {
+          "id": "maneuver-1",
+          "category": "maneuver",
+          "name": "Defend",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "+1 Bane",
+          "referenceMarkdown": ""
+        },
+        {
+          "id": "maneuver-special-2",
+          "category": "maneuver",
+          "name": "Mark a safe step",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Point out a firm square beside Gragnir. One ally who can hear him may enter it on their next move without paying extra movement for tangled roots.",
+          "referenceMarkdown": "### Mark a safe step\n\nPoint out a firm square beside Gragnir. One ally who can hear him may enter it on their next move without paying extra movement for tangled roots."
+        },
+        {
+          "id": "reaction-0",
+          "category": "reaction",
+          "name": "Opportunity Attack",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "effect": "Basic Melee",
+          "referenceMarkdown": ""
+        }
+      ],
+      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Read the living root |  | At exposed roots or a spring, distinguish fresh rot from an old winter scar and find the direction of the nearest living growth. |\n| Ashwood snare | Agility | 6 + its Speed is reduced by 2 until the end of its next turn/4/2 |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Mark a safe step | Point out a firm square beside Gragnir. One ally who can hear him may enter it on their next move without paying extra movement for tangled roots. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+    },
+    "details": {
+      "flavorMarkdown": "Two nights out from Hrafnborg, Gragnir limps into the shelter with a raw heel. Only he, Harald and the gray hound heard him invent a shipment. A porter was paid to watch that very boat. Gragnir has also seen the hound pass through a barred loft as a raven.",
+      "specialtyMarkdown": "### Read the living root\n\nAt exposed roots or a spring, distinguish fresh rot from an old winter scar and find the direction of the nearest living growth.\n\n### Ashwood snare\n\n**Target:** One grounded creature within 4 squares. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** On a Weak defense, its Speed is reduced by 2 until the end of its next turn.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Mark a safe step\n\nPoint out a firm square beside Gragnir. One ally who can hear him may enter it on their next move without paying extra movement for tangled roots.",
+      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 8 SP. Each spell lists its cost. Begin a fresh encounter at the current reserve and track expenditure on this sheet.",
+      "designNotesMarkdown": "Campaign playtest profile. Reference action: Ashwood snare.\n\n**Reference damage:** 2/4/6\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.3\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=3.000. Estimated CV 15."
+    },
+    "biography": "Two nights out from Hrafnborg, Gragnir limps into the shelter with a raw heel. Only he, Harald and the gray hound heard him invent a shipment. A porter was paid to watch that very boat. Gragnir has also seen the hound pass through a barred loft as a raven.",
+    "sp": {
+      "value": 8,
+      "max": 8
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "b770333be2685c49"
+}

@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import { marked } from "marked";
+import { buildCampaign } from "./campaign.mjs";
 
 process.chdir(fileURLToPath(new URL("../", import.meta.url)));
 const json = async file => JSON.parse(await readFile(file, "utf8"));
@@ -102,13 +103,15 @@ try {
   await rm(output, { recursive: true, force: true });
   await mkdir(path.join(output, "packs"), { recursive: true });
   await cp("assets", path.join(output, "assets"), { recursive: true });
+  await cp("runtime", path.join(output, "runtime"), { recursive: true });
   await cp("module.json", path.join(output, "module.json"));
   await writeFile(path.join(temp, "atlas.json"), JSON.stringify(atlas));
   await compilePack(temp, path.join(output, "packs/atlas"));
   await compilePack("content/bestiary", path.join(output, "packs/bestiary"));
+  await buildCampaign({ manifest, id, temp, output });
   const zip = path.resolve("dist", manifest.id + ".zip");
   await rm(zip, { force: true });
-  execFileSync("zip", ["-q", "-r", zip, "module.json", "assets", "packs", "-x", "*/LOCK", "*/LOG", "*/LOG.old"], { cwd: output });
+  execFileSync("zip", ["-q", "-r", zip, "module.json", "assets", "packs", "runtime", "-x", "*/LOCK", "*/LOG", "*/LOG.old"], { cwd: output });
   console.log(`Built ${scenes.length} scenes, ${scenes.reduce((n, s) => n + s.notes.length, 0)} linked notes and ${journals.size} journals.`);
 } finally {
   await rm(temp, { recursive: true, force: true });
