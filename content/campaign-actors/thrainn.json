@@ -12,7 +12,14 @@
     },
     "name": "Þráinn Ashward, Pale Maw Inquisitor",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/thrainn.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

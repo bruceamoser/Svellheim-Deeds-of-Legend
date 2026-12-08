@@ -3,16 +3,23 @@
   "_id": "b27bdcfd05558da2",
   "name": "Orri, the Lookout",
   "type": "creature",
-  "img": "icons/svg/eye.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/orri.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/eye.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/orri.webp"
     },
     "name": "Orri",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/orri.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "ed69e43128aae6fb"
+  "folder": "ed69e43128aae6fb",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/eye.svg"
+    }
+  }
 }

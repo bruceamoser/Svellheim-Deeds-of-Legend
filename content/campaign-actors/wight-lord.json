@@ -3,16 +3,23 @@
   "_id": "938e3c2d918dc0ed",
   "name": "Wight-Lord of the West Wall",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/wight-lord.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/wight-lord.webp"
     },
     "name": "Wight-Lord of the West Wall",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/wight-lord.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -216,5 +223,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-lord.webp"
+    }
+  }
 }

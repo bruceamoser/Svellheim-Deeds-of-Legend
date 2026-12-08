@@ -3,16 +3,23 @@
   "_id": "59b818c11c8ad6be",
   "name": "Courier at the Pilot Steps",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-courier.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-courier.webp"
     },
     "name": "Harbor courier",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/harbor-courier.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp"
+    }
+  }
 }

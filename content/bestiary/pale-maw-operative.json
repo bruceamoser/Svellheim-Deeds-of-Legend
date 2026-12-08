@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-operative.webp"
     },
     "name": "Pale Maw Operative",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/pale-maw-operative.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

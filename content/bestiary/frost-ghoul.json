@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/frost-ghoul.webp"
     },
     "name": "Frost-Ghoul",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/frost-ghoul.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

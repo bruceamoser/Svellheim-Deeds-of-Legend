@@ -3,16 +3,23 @@
   "_id": "df535abec5c6738a",
   "name": "Captain Styrbjorn",
   "type": "creature",
-  "img": "icons/svg/anchor.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/styrbjorn.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/anchor.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/styrbjorn.webp"
     },
     "name": "Captain Styrbjorn",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/styrbjorn.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -216,5 +223,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/anchor.svg"
+    }
+  }
 }

@@ -3,16 +3,23 @@
   "_id": "217d3824db1cc074",
   "name": "Guardian of the Bronze Neck Ring",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-sentinel.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/burial-guardian.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-sentinel.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/burial-guardian.webp"
     },
     "name": "Guardian of the Bronze Neck Ring",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/burial-guardian.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "a9126979dd23f61f"
+  "folder": "a9126979dd23f61f",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-sentinel.webp"
+    }
+  }
 }

@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/rootbound-demolisher.webp"
     },
     "name": "Rootbound Demolisher",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/rootbound-demolisher.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

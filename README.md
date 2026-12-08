@@ -27,7 +27,7 @@ Svellheim has entered its third year without a thaw. Follow the Ormá from the h
 
 The eleven journals contain 147 pages. They cover the Age of Embers, the two great wars, the ten peoples, geography, settlements, worship, factions, languages and the calendar. The lake landings are approximate. The gazetteer records the traditions of Vanaheim’s Joy and the Green Heart without assigning them exact pins.
 
-**Svellheim • Bestiary** holds 48 native Deeds creature Actors. Drag an Actor from the pack onto an encounter scene or import it into the Actors directory. The roster includes the barrow-dead, Rot creatures, regional beasts, guardians, Chainwardens and Pale Maw troops. Each creature has an original transparent illustration shared by its portrait and prototype token. Each sheet carries its own combat profile, defense outcomes and setting lore. Resolve specialty text at the table. The printed CVs are estimates based on the Deeds profiles used for the adaptations.
+**Svellheim • Bestiary** holds 48 native Deeds creature Actors. Drag an Actor from the pack onto an encounter scene or import it into the Actors directory. The roster includes the barrow-dead, Rot creatures, regional beasts, guardians, Chainwardens and Pale Maw troops. Each creature has a full-length portrait and a separately cropped transparent subject for Foundry’s dynamic token ring. Each sheet carries its own combat profile, defense outcomes and setting lore. Resolve specialty text at the table. The printed CVs are estimates based on the Deeds profiles used for the adaptations.
 
 ## Resume the campaign at the Great Green
 
@@ -35,7 +35,9 @@ Open **Compendium Packs → Svellheim • Campaign Journals → The Great Green 
 
 **Svellheim • Campaign Actors** holds 57 native Deeds Actors sorted by where the GM will need them. Start in **The Great Green** for Kaelen, Grénvörðr, the tree spirits and Orri. **The Road to Hrafnborg** covers Greyfen and the warning about the hound. **The First Siege** includes the gate crew, the royal household, the dead captain and his soldiers. The remaining folders cover Stairwatch, the northern journey and Grafvitnir’s three forms. Use one form at a time.
 
-Drag an Actor from the pack onto a scene or import its sheet into the Actors directory. Named allies keep their HP and SP across linked tokens. Reusable creatures such as the tree spirits have independent tokens. Both campaign packs are GM-only by default and can be used in a world that already has the atlas.
+Drag an Actor from the pack onto a scene or import its sheet into the Actors directory. Named allies keep their HP and SP across linked tokens. Reusable creatures such as the tree spirits have independent tokens. All 57 campaign Actors have illustrated portraits and masked tokens. The first journal shows Kaelen’s washing line in the Great Green. The second shows the crossing at Greyfen. Both campaign packs are GM-only by default and can be used in a world that already has the atlas.
+
+For a previously imported Actor, right-click its entry in the world Actors directory and choose **Refresh compendium artwork**. This applies the new default art to the prototype and its placed tokens, preserving custom pictures and ring subjects. The command also supports creatures imported from the core Deeds bestiary when the installed system includes token subjects.
 
 ## Sources and development
 

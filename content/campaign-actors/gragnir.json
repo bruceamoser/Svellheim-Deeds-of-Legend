@@ -12,7 +12,14 @@
     },
     "name": "Gragnir, the Ash-Walker",
     "actorLink": true,
-    "disposition": 1
+    "disposition": 1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/gragnir.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

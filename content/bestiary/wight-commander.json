@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/wight-commander.webp"
     },
     "name": "Wight-Commander",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/wight-commander.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

@@ -3,16 +3,23 @@
   "_id": "66a083cf9948d776",
   "name": "Liv, Bersi’s Daughter",
   "type": "creature",
-  "img": "icons/svg/sound.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/liv.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/sound.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/liv.webp"
     },
     "name": "Liv",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/liv.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/sound.svg"
+    }
+  }
 }

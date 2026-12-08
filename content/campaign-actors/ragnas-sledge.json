@@ -3,16 +3,23 @@
   "_id": "1dfc35373bf4e20c",
   "name": "Ragna, Fish-Sledge Driver",
   "type": "creature",
-  "img": "icons/svg/barrel.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/ragnas-sledge.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/barrel.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/ragnas-sledge.webp"
     },
     "name": "Ragna",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/ragnas-sledge.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/barrel.svg"
+    }
+  }
 }

@@ -3,16 +3,23 @@
   "_id": "788e18c6d50532b6",
   "name": "Grafvitnir II — Rot Given Shape",
   "type": "creature",
-  "img": "icons/magic/nature/root-vine-entangled-humanoid.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-rot.webp",
   "prototypeToken": {
     "width": 4,
     "height": 4,
     "texture": {
-      "src": "icons/magic/nature/root-vine-entangled-humanoid.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/grafvitnir-rot.webp"
     },
     "name": "Grafvitnir II — Rot Given Shape",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/grafvitnir-rot.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -216,5 +223,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "483c1206f8073835"
+  "folder": "483c1206f8073835",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/magic/nature/root-vine-entangled-humanoid.webp"
+    }
+  }
 }

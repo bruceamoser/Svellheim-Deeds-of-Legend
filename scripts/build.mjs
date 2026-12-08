@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import { marked } from "marked";
+import { checkTokenArt } from "./check-token-art.mjs";
 import { buildCampaign } from "./campaign.mjs";
 
 process.chdir(fileURLToPath(new URL("../", import.meta.url)));
@@ -89,12 +90,11 @@ const atlas = {
   folders: [sceneFolder, journalFolder], journal: [...journals.values()], scenes
 };
 
-// Every bestiary entry ships with its own portrait and uses it on the canvas.
+// Check both the full sheet illustration and the masked ring subject.
 for (const file of await readdir("content/bestiary")) {
   const actor = await json(path.join("content/bestiary", file));
   const portrait = `assets/bestiary/${path.basename(file, ".json")}.webp`;
-  assert.equal(actor.img, assetPrefix + portrait, `Missing local portrait for ${actor.name}`);
-  assert.equal(actor.prototypeToken.texture.src, actor.img, `Token art mismatch for ${actor.name}`);
+  await checkTokenArt(actor, "bestiary", path.basename(file, ".json"), assetPrefix);
   await access(portrait);
 }
 

@@ -3,16 +3,23 @@
   "_id": "6578c2932c68c5e7",
   "name": "Joste, Storehouse Porter",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/joste.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/joste.webp"
     },
     "name": "Joste",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/joste.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/campaign/harbor-tally.webp"
+    }
+  }
 }

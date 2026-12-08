@@ -11,7 +11,14 @@
       "src": "modules/svellheim-deeds-of-legend/assets/bestiary/pale-maw-veteran.webp"
     },
     "name": "Pale Maw Veteran",
-    "actorLink": false
+    "actorLink": false,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/bestiary/pale-maw-veteran.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

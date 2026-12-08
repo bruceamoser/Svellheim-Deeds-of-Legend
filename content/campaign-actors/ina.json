@@ -3,16 +3,23 @@
   "_id": "50f163605fa4cd1a",
   "name": "Ina of the Keeper Houses",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/campaign/weaving-shuttle.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/ina.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/campaign/weaving-shuttle.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/ina.webp"
     },
     "name": "Ina",
     "actorLink": true,
-    "disposition": 1
+    "disposition": 1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/ina.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -177,5 +184,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/campaign/weaving-shuttle.webp"
+    }
+  }
 }

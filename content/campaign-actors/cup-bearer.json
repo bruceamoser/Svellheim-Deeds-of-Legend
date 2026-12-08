@@ -3,16 +3,23 @@
   "_id": "aa0584c0ce5642d4",
   "name": "Dead Bearer of the Bronze Cup",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/cup-bearer.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/cup-bearer.webp"
     },
     "name": "Dead Bearer of the Bronze Cup",
     "actorLink": false,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/cup-bearer.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -194,5 +201,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "a9126979dd23f61f"
+  "folder": "a9126979dd23f61f",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp"
+    }
+  }
 }

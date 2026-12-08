@@ -3,16 +3,23 @@
   "_id": "d115ff2a0e854fb6",
   "name": "Barrow-Warden of the Burial Road",
   "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-warden.webp",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/west-road-warden.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-warden.webp"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/west-road-warden.webp"
     },
     "name": "Barrow-Warden of the Burial Road",
     "actorLink": true,
-    "disposition": -1
+    "disposition": -1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/west-road-warden.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -199,5 +206,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-warden.webp"
+    }
+  }
 }

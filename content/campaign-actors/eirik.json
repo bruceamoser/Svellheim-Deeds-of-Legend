@@ -12,7 +12,14 @@
     },
     "name": "Warden-Sergeant Eirik Greyhand",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/eirik.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,

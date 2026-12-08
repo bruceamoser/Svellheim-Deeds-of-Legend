@@ -3,16 +3,23 @@
   "_id": "cae91928b26b6f34",
   "name": "Tova, Hrafnborg Gate Clerk",
   "type": "creature",
-  "img": "icons/svg/door-steel.svg",
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/tova.webp",
   "prototypeToken": {
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "icons/svg/door-steel.svg"
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/tova.webp"
     },
     "name": "Tova",
     "actorLink": true,
-    "disposition": 0
+    "disposition": 0,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/tova.webp",
+        "scale": 1
+      }
+    }
   },
   "system": {
     "schemaVersion": 1,
@@ -199,5 +206,10 @@
   "ownership": {
     "default": 0
   },
-  "folder": "984379644256b2d3"
+  "folder": "984379644256b2d3",
+  "flags": {
+    "svellheim-deeds-of-legend": {
+      "previousPortrait": "icons/svg/door-steel.svg"
+    }
+  }
 }
