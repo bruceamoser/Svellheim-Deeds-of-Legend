@@ -12,6 +12,8 @@ Benches stand where the stone is warm enough to sit on. The open edge faces the 
 
 The roof stands on either side of the split rock. Through the open front, visitors can see the flame rising out of the stone. At dusk a pilot in the harbor can still see its light between the posts.
 
+![A traveler at the flame cleft above Hrafnborg’s harbor](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/ever-ember.webp)
+
 ## D. Rowan and pine grove
 
 The trees shelter the paths to the Keeper houses. A walker can follow the eastern path around the stair, with space to pause under the rowans before coming out beside the shelf.
@@ -31,3 +33,5 @@ From the western path a watchkeeper sees the public approach and can summon help
 ## H. Royal courtyard
 
 The great hall stands on the next terrace. Its doors face the grove across the court. Petitioners wait under the side gallery, out of the snow and clear of the path to the spring.
+
+![The bench and high shutter in Harald’s gallery](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/royal-gallery.webp)

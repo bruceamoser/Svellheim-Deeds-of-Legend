@@ -28,11 +28,15 @@ At the western face of the northern glacier, a belt of transparent ice reveals t
 
 A broad plateau rises above the eastern foothills. In the **Bone-Fields**, ribs and skulls of ancient beasts stand among the bones of giants killed in the First War. The **Ivory Tower**, a fortress carved out of one enormous tusk, rises above the fields. At **Rindgate**, the road descends toward the sea.
 
+![Bone carvers at work in the Bone-Fields](modules/svellheim-deeds-of-legend/assets/artwork/atlas/steppe.webp)
+
 [[04-atlas|The Frozen Steppe|Read the regional gazetteer]]
 
 ## Chain-Boom
 
 Long arms of the sea cut deep into the southwestern hills. Most traffic goes by water. At **Ketilsfjord**, two rows of houses stand within hailing distance across an inlet, while the road from one shore to the other climbs miles of exposed headland. An iron chain bridge spans the gap. The great chain at **Hrafnborg** serves a different purpose. Called the **Chain-Boom**, it can close the harbor against a raiding fleet.
+
+![The harbor chain and its lifting gear at Hrafnborg](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/chain-boom.webp)
 
 [[04-atlas|The Splintered Fjords|Read the regional gazetteer]]
 
@@ -100,6 +104,8 @@ Before Fimbulwinter, grain barges could descend the Ormá from the inland farms 
 
 The **Mast-Forest** takes its name from the spars of wrecked ships standing out of the bay. Grátholm's crews recover sound planks and iron fittings for sale. West of the bay, Strandvik maintains rope bridges out to the nesting ledges. Its egg collectors buy rope and iron hooks from the wreckers.
 
+![Salvagers at work in the Mast-Forest off Grátholm](modules/svellheim-deeds-of-legend/assets/artwork/atlas/wrecks.webp)
+
 [[04-atlas|The Weeping Coast|Read the regional gazetteer]]
 
 ## Methane Vents
@@ -148,6 +154,8 @@ Ships bound for the southern ports once took their last bearing on **Siren’s R
 
 The Throat of the World lies between Midgard’s Shield and the southern edge of the White Waste. Its largest active crater, **Surt’s Forge**, glows red after dark. Surt is the giant who rules the realm of fire, and northerners say his people still work beneath the rim. At the **Steam-Oasis**, a sheltered valley below the craters, hot springs flow even in deep winter.
 
+![Cultivated plots below the steam springs](modules/svellheim-deeds-of-legend/assets/artwork/atlas/springs.webp)
+
 [[04-atlas|The Throat of the World|Read the regional gazetteer]]
 
 ## Surt’s Forge
@@ -160,6 +168,8 @@ The Throat of the World lies between Midgard’s Shield and the southern edge of
 
 The central range divides the river valleys from the eastern plateau. At **Titan’s Stair**, a flight of giant-cut steps climbs the pass. Pack trains follow narrow tracks beside the steps and stop at **Stairwatch** on the western approach. Above the headwaters of the Ormá stands **High-Hall**, an observatory the Deepforged built after they first came out of their mines to study the sky. Its doors have remained shut for generations.
 
+![The allied host climbing beside Titan’s Stair in the Second War](modules/svellheim-deeds-of-legend/assets/artwork/titans-stair.webp)
+
 [[04-atlas|Midgard’s Shield|Read the regional gazetteer]]
 
 ## Urdvatn
@@ -171,6 +181,8 @@ River landings freeze while the deeper channels are still navigable. On **Urdvat
 ## Vent-Gardens
 
 The **Vent-Gardens** supply mainland markets with fresh greens through the winter. A grower can sell a basket as soon as the boat ties up. The islanders still have to buy grain. A terrace warm enough to raise vegetables scarcely has room for a field of barley.
+
+![Growing terraces on Eldøy](modules/svellheim-deeds-of-legend/assets/artwork/atlas/islands.webp)
 
 [[04-atlas|The Singing Islands|Read the regional gazetteer]]
 

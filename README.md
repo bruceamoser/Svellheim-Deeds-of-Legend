@@ -27,6 +27,8 @@ Svellheim has entered its third year without a thaw. Follow the Ormá from the h
 
 The eleven journals contain 147 pages. They cover the Age of Embers, the two great wars, the ten peoples, geography, settlements, worship, factions, languages and the calendar. The lake landings are approximate. The gazetteer records the traditions of Vanaheim’s Joy and the Green Heart without assigning them exact pins.
 
+Every settlement in **Cities and Towns** has an illustration. The main gate, tannery postern and Chain-Boom also have pictures on their Hrafnborg map pins. The regional maps retain their labels for use at the table.
+
 **Svellheim • Bestiary** holds 48 native Deeds creature Actors. Drag an Actor from the pack onto an encounter scene or import it into the Actors directory. The roster includes the barrow-dead, Rot creatures, regional beasts, guardians, Chainwardens and Pale Maw troops. Each creature has a full-length portrait and a separately cropped transparent subject for Foundry’s dynamic token ring. Each sheet carries its own combat profile, defense outcomes and setting lore. Resolve specialty text at the table. The printed CVs are estimates based on the Deeds profiles used for the adaptations.
 
 ## Resume the campaign at the Great Green
@@ -38,6 +40,14 @@ Open **Compendium Packs → Svellheim • Campaign Journals → The Great Green 
 Drag an Actor from the pack onto a scene or import its sheet into the Actors directory. Named allies keep their HP and SP across linked tokens. Reusable creatures such as the tree spirits have independent tokens. All 57 campaign Actors have illustrated portraits and masked tokens. The first journal shows Kaelen’s washing line in the Great Green. The second shows the crossing at Greyfen. Both campaign packs are GM-only by default and can be used in a world that already has the atlas.
 
 For a previously imported Actor, right-click its entry in the world Actors directory and choose **Refresh compendium artwork**. This applies the new default art to the prototype and its placed tokens, preserving custom pictures and ring subjects. The command also supports creatures imported from the core Deeds bestiary when the installed system includes token subjects.
+
+## Show a location to the players
+
+Open **Svellheim • Campaign Journals → Greyfen and Hrafnborg** for ten views along the road home, including all three entrances to the city. **Across Svellheim** has the other twenty paintings, from the washing line in the Great Green to the city under the glacier. Every picture is a native Foundry image page.
+
+Right-click the page in the journal’s contents, choose **Show Players**, and leave **Show Image Only** checked. The GM can choose who sees it and whether to show the title or caption. Both journals work directly from the compendium in an ongoing campaign.
+
+Previously imported journals keep your session notes. Replaced illustrations load at their original paths. Open the compendium copies to see pictures newly added to the text.
 
 ## Sources and development
 

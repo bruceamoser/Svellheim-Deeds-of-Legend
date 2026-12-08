@@ -10,6 +10,8 @@ Three old terms still describe a household’s means. Its **heat** is the food a
 
 In Hrafnborg the firewood allowance goes by the number of people registered in each household. A family taking in relatives must share its allowance until the new arrivals are entered on the rolls. The city’s flame spring is open to everyone. An Ember Keeper maintains this natural fire above the harbor, where newcomers can dry their clothes and warm themselves from the day they land.
 
+![A traveler at the flame cleft above Hrafnborg’s harbor](modules/svellheim-deeds-of-legend/assets/artwork/hrafnborg/ever-ember.webp)
+
 ## The southern routes
 
 The chief grain port was Ormsund, at the mouth of the Ormá River. Ships from the south brought silver and foreign goods to Ormsund and sailed home with barley from the inland valleys. Pilots on the Weeping Coast still remember the names of the foreign harbors they visited. The customs rolls at Ormsund preserve the names of merchants who came north to trade. Ice has since closed the southern passage, although small boats can still fish in sheltered waters and reach the wrecks along the coast.

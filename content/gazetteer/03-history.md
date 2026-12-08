@@ -58,6 +58,8 @@ At Ormsund, the port at the mouth of the Ormá, all ten peoples joined the allia
 
 At Titan’s Stair a broad flight of steps cut by giants carries the mountain road over the crest to the eastern plateau. The galleries beneath the Stair supplied Vargeld’s army and offered a line of retreat. Nearly thirty thousand allied troops gathered to take the crest and cut off the galleries. On the first day Vargeld drove the western army downhill through the shelters at Stairwatch. On the second, island crews reinforced the western climb and the other army attacked from the plateau. Beneath them, Deepforged miners and Cragbound guides freed the captive workers and brought down the gate to the galleries. Eleven of the volunteers came out alive.
 
+![The allied host climbing beside Titan’s Stair in the Second War](modules/svellheim-deeds-of-legend/assets/artwork/titans-stair.webp)
+
 The allies met at the crest, where Vargeld fell with his guard. More than eight thousand allied soldiers died at the Stair or of their wounds that autumn. The surviving enemy companies surrendered or withdrew into the deep places. The allies kept their armies together through the winter to find the last prisoners and bring them home.
 
 In some districts the king was dead, the land records were lost, and the farmers had no oxen left to plow. The army storehouses still issued grain to those districts under the oath sworn at Ormsund. Island fishers fed crews rebuilding the inland settlements. Woodland growers supplied seed for abandoned farms. Many veterans settled on that land and raised families among the people with whom they had served. The mixed towns of present-day Svellheim date from those years.
@@ -73,6 +75,8 @@ At Thingvellir the rulers made the agreement permanent. Ports contributed ships 
 ### The Silver Era
 
 Ring-shaped forts along the grain roads housed travelers and supplied armed escorts. A merchant could take barley from the inland valleys to Ormsund and find a southern buyer waiting at the quay. Southern merchants paid in worked silver, giving the Silver Era its name. Pieces of their jewelry still circulate in river towns days from the sea, cut and weighed for ordinary purchases. When early frosts began to spoil the barley, the ports could borrow against the following harvest to buy food for the winter.
+
+![Ormsund’s grain quay during the Silver Era](modules/svellheim-deeds-of-legend/assets/artwork/ormsund-silver-era.webp)
 
 ## Fimbulwinter
 
