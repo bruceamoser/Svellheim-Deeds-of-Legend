@@ -25,7 +25,7 @@
     "schemaVersion": 1,
     "attributes": {
       "brawn": {
-        "base": 0
+        "base": -1
       },
       "fortitude": {
         "base": 1
@@ -37,21 +37,21 @@
         "base": 0
       },
       "knowledge": {
-        "base": 2
+        "base": 1
       },
       "reason": {
         "base": 2
       }
     },
-    "attributesSource": "Brawn +0; Fortitude +1; Agility +0; Guile +0; Knowledge +2; Reason +2",
+    "attributesSource": "Brawn -1; Fortitude +1; Agility +0; Guile +0; Knowledge +1; Reason +2",
     "health": {
-      "value": 22,
-      "baseMax": 22,
-      "sourceText": "22"
+      "value": 23,
+      "baseMax": 23,
+      "sourceText": "23"
     },
-    "cv": 10,
-    "speed": 5,
-    "speedSource": "5",
+    "cv": 13,
+    "speed": 6,
+    "speedSource": "6",
     "alternateSpeeds": [],
     "size": 1,
     "sizeLabel": "medium",
@@ -132,7 +132,7 @@
         {
           "id": "main-special-1",
           "category": "main",
-          "name": "Keeper’s warmth",
+          "name": "Keeper’s warmth (Triage)",
           "abilityId": "",
           "attributeKey": "",
           "defenseSource": "",
@@ -143,8 +143,8 @@
             "standard": "",
             "strong": ""
           },
-          "effect": "Restore 4 HP to one willing living creature Kaelen can touch.",
-          "referenceMarkdown": "### Keeper’s warmth\n\nRestore 4 HP to one willing living creature Kaelen can touch.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
+          "effect": "Spend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.",
+          "referenceMarkdown": "### Keeper’s warmth (Triage)\n\nSpend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
           "spCost": 2
         },
         {
@@ -197,23 +197,74 @@
           },
           "effect": "When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.",
           "referenceMarkdown": "### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once."
+        },
+        {
+          "id": "steady-voice",
+          "category": "maneuver",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Steady Voice",
+          "effect": "One ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition.",
+          "referenceMarkdown": "### Steady Voice\n\nOne ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition."
+        },
+        {
+          "id": "fever-watch",
+          "category": "main",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "The fever watch",
+          "effect": "Outside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP.",
+          "referenceMarkdown": "### The fever watch\n\nOutside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP."
+        },
+        {
+          "id": "clear-the-litter",
+          "category": "maneuver",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Clear a place for the litter",
+          "effect": "Choose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally.",
+          "referenceMarkdown": "### Clear a place for the litter\n\nChoose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Listen at the fissure |  | At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears. |\n| Keeper’s warmth |  | Restore 4 HP to one willing living creature Kaelen can touch. |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Listen at the fissure |  | At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears. |\n| Keeper’s warmth (Triage) |  | Spend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized. |\n| The fever watch |  | Outside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Steady Voice | One ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition. |\n| Clear a place for the litter | Choose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally. |",
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Get behind me | When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once. |"
     },
     "details": {
-      "flavorMarkdown": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.",
-      "specialtyMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.\n\n### Keeper’s warmth\n\nRestore 4 HP to one willing living creature Kaelen can touch.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.",
-      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 6 SP. Each spell lists its cost. Begin a fresh encounter at the current reserve and track expenditure on this sheet.",
-      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.162. Estimated CV 10."
+      "flavorMarkdown": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\n**Level 3 companion.** Ember Keeper and field healer.",
+      "specialtyMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.\n\n### Keeper’s warmth (Triage)\n\nSpend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.\n\n### Steady Voice\n\nOne ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition.\n\n### The fever watch\n\nOutside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP.\n\n### Clear a place for the litter\n\nChoose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally.",
+      "generalMarkdown": "**Field skills.** Roll Knowledge to recognize fever, dress a wound or judge whether a spring is failing. Roll Reason to interpret a disturbance in a living root. A witness must still supply the memory for Listen at the fissure.\n\n**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 11 SP. Track spending between encounters. A safe overnight rest refills the reserve.",
+      "designNotesMarkdown": "Level 3 companion. Shepherd benchmark, ancestry HP +2 and SP +1, Fortitude +1, Reason +2. Level 1 Steady Voice and level 3 Triage. Her other features come from her work as a Keeper. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.75\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.162. Estimated CV 13."
     },
-    "biography": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.",
+    "biography": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\n**Level 3 companion.** Ember Keeper and field healer.",
     "sp": {
-      "value": 6,
-      "max": 6
+      "value": 11,
+      "max": 11
     }
   },
   "ownership": {
