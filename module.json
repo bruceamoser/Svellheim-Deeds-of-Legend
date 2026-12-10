@@ -3,19 +3,19 @@
   "title": "The World of Svellheim",
   "description": "Explore the ports, barrows and winter roads of Svellheim with an illustrated gazetteer, linked maps and a Deeds of Legend bestiary. GM compendiums contain the campaign cast, adversaries and notes for the journey home from the Great Green.",
   "authors": [{ "name": "Bruce A. Moser" }],
-  "version": "0.6.1",
+  "version": "0.6.2",
   "compatibility": { "minimum": "14.370", "verified": "14.370", "maximum": "14" },
   "relationships": {
     "systems": [{ "id": "heroes-of-legend", "type": "system", "compatibility": { "minimum": "3.8.0" } }]
   },
-  "esmodules": ["runtime/campaign-tokens.mjs", "runtime/refresh-artwork.mjs", "runtime/return-road-companions.mjs"],
+  "esmodules": ["runtime/campaign-tokens.mjs", "runtime/refresh-artwork.mjs", "runtime/return-road-companions.mjs", "runtime/atlas-icons.mjs"],
   "packs": [
-    { "name": "atlas", "label": "Svellheim • World Atlas", "type": "Adventure", "path": "packs/atlas", "system": "heroes-of-legend" },
-    { "name": "bestiary", "label": "Svellheim • Bestiary", "type": "Actor", "path": "packs/bestiary", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } },
-    { "name": "campaign-actors", "label": "Svellheim • Campaign Actors", "type": "Actor", "path": "packs/campaign-actors", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } },
-    { "name": "campaign-journals", "label": "Svellheim • Campaign Journals", "type": "JournalEntry", "path": "packs/campaign-journals", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } }
+    { "name": "atlas", "label": "Svellheim • World Atlas", "type": "Adventure", "path": "packs/atlas", "banner": "modules/svellheim-deeds-of-legend/assets/maps/world.webp", "system": "heroes-of-legend" },
+    { "name": "bestiary", "label": "Svellheim • Bestiary", "type": "Actor", "path": "packs/bestiary", "banner": "modules/svellheim-deeds-of-legend/assets/bestiary/barrow-draugr.webp", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "campaign-actors", "label": "Svellheim • Campaign Actors", "type": "Actor", "path": "packs/campaign-actors", "banner": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "campaign-journals", "label": "Svellheim • Campaign Journals", "type": "JournalEntry", "path": "packs/campaign-journals", "banner": "modules/svellheim-deeds-of-legend/assets/artwork/campaign/greyfen-crossing.webp", "system": "heroes-of-legend", "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "OWNER" } }
   ],
   "url": "https://github.com/bruceamoser/Svellheim-Deeds-of-Legend",
   "manifest": "https://github.com/bruceamoser/Svellheim-Deeds-of-Legend/releases/latest/download/module.json",
-  "download": "https://github.com/bruceamoser/Svellheim-Deeds-of-Legend/releases/download/v0.6.1/svellheim-deeds-of-legend.zip"
+  "download": "https://github.com/bruceamoser/Svellheim-Deeds-of-Legend/releases/download/v0.6.2/svellheim-deeds-of-legend.zip"
 }

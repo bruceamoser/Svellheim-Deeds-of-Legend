@@ -68,11 +68,12 @@ for (const slug of ["world", "city", "precinct"]) {
   const map = await json(`content/maps/${slug}.json`);
   await access(map.background);
   const level = { _id: id("level", slug), name: map.name, background: { src: assetPrefix + map.background } };
+  for (const icon of new Set(map.pins.map(pin => pin.icon))) await access(`assets/icons/atlas/${icon}.svg`);
   const notes = map.pins.map(pin => {
     assert(pin.x >= 0 && pin.x < map.width && pin.y >= 0 && pin.y < map.height, pin.name);
     return { _id: id("note", slug, pin.name), ...linkedPage(pin.journal, pin.page),
       text: pin.name, x: pin.x, y: pin.y, levels: [level._id],
-      texture: { src: `icons/svg/${pin.icon}.svg` }, iconSize: 32, fontSize: 22 };
+      texture: { src: `${assetPrefix}assets/icons/atlas/${pin.icon}.svg` }, iconSize: 32, fontSize: 22 };
   });
   assert.equal(new Set(notes.map(note => note._id)).size, notes.length);
   scenes.push({
