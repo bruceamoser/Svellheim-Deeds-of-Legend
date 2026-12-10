@@ -43,6 +43,8 @@ Kaelen and Lew are level-3-equivalent companions for the return road. Open eithe
 
 For a previously imported Actor, right-click its entry in the world Actors directory and choose **Refresh compendium artwork**. This applies the new default art to the prototype and its placed tokens, preserving custom pictures and ring subjects. The command also supports creatures imported from the core Deeds bestiary when the installed system includes token subjects.
 
+The atlas uses seven Svellheim symbols for its map pins. To update an existing map, right-click it in the Scenes directory and choose **Refresh Svellheim map pins**. This keeps pins you moved, renamed or gave custom artwork.
+
 ## Show a location to the players
 
 Open **Svellheim • Campaign Journals → Greyfen and Hrafnborg** for ten views along the road home, including all three entrances to the city. **Across Svellheim** has the other twenty paintings, from the washing line in the Great Green to the city under the glacier. Every picture is a native Foundry image page.
