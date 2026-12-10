@@ -39,6 +39,8 @@ Open **Compendium Packs → Svellheim • Campaign Journals → The Great Green 
 
 Drag an Actor from the pack onto a scene or import its sheet into the Actors directory. Named allies keep their HP and SP across linked tokens. Reusable creatures such as the tree spirits have independent tokens. All 57 campaign Actors have illustrated portraits and masked tokens. The first journal shows Kaelen’s washing line in the Great Green. The second shows the crossing at Greyfen. Both campaign packs are GM-only by default and can be used in a world that already has the atlas.
 
+Kaelen and Lew are level-3-equivalent companions for the return road. Open either name in **The Great Green — Start Here**. For an earlier world copy, right-click the imported Actor in the Actors directory and choose **Apply level 3 companion profile**. This replaces the companion’s action list, attributes and rules notes, including edits to those fields. It keeps the Actor’s ID, biography, artwork and linked tokens. An injured companion above 0 gains the difference in maximum HP. A companion at 0 stays there, and current SP carries over.
+
 For a previously imported Actor, right-click its entry in the world Actors directory and choose **Refresh compendium artwork**. This applies the new default art to the prototype and its placed tokens, preserving custom pictures and ring subjects. The command also supports creatures imported from the core Deeds bestiary when the installed system includes token subjects.
 
 ## Show a location to the players

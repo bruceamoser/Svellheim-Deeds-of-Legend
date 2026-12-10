@@ -25,13 +25,13 @@
     "schemaVersion": 1,
     "attributes": {
       "brawn": {
-        "base": 0
+        "base": -1
       },
       "fortitude": {
         "base": 1
       },
       "agility": {
-        "base": 2
+        "base": 1
       },
       "guile": {
         "base": 2
@@ -40,16 +40,16 @@
         "base": 1
       },
       "reason": {
-        "base": 0
+        "base": -1
       }
     },
-    "attributesSource": "Brawn +0; Fortitude +1; Agility +2; Guile +2; Knowledge +1; Reason +0",
+    "attributesSource": "Brawn -1; Fortitude +1; Agility +1; Guile +2; Knowledge +1; Reason -1",
     "health": {
-      "value": 17,
-      "baseMax": 17,
-      "sourceText": "17"
+      "value": 20,
+      "baseMax": 20,
+      "sourceText": "20"
     },
-    "cv": 9,
+    "cv": 12,
     "speed": 6,
     "speedSource": "6",
     "alternateSpeeds": [],
@@ -180,23 +180,91 @@
           },
           "effect": "Basic Melee",
           "referenceMarkdown": ""
+        },
+        {
+          "id": "fast-talk",
+          "category": "maneuver",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Fast Talk",
+          "effect": "Name a social goal and the concrete thing Lew wants someone to do. One listener within 5 squares must hear and understand him. Set the progress target first, then roll Guile for 2 / 3 / 5 progress on Weak / Standard / Strong. Further attempts need a new contribution. Agreement stays within the listener’s wants and loyalties.",
+          "referenceMarkdown": "### Fast Talk\n\nName a social goal and the concrete thing Lew wants someone to do. One listener within 5 squares must hear and understand him. Set the progress target first, then roll Guile for 2 / 3 / 5 progress on Weak / Standard / Strong. Further attempts need a new contribution. Agreement stays within the listener’s wants and loyalties."
+        },
+        {
+          "id": "read-room",
+          "category": "maneuver",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Read the Room",
+          "effect": "Once per scene per visible creature within 5 squares, roll Guile. Learn what the person wants here or intends to do next. On Standard or Strong, Lew also gains 1 or 2 Boons respectively on his next social roll against them this scene. He can spot a collector watching the wagons without learning who hired him.",
+          "referenceMarkdown": "### Read the Room\n\nOnce per scene per visible creature within 5 squares, roll Guile. Learn what the person wants here or intends to do next. On Standard or Strong, Lew also gains 1 or 2 Boons respectively on his next social roll against them this scene. He can spot a collector watching the wagons without learning who hired him."
+        },
+        {
+          "id": "read-trail",
+          "category": "main",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Pick up the trail",
+          "effect": "Outside combat, examine tracks at a fork, ford or gate for one minute. Roll Knowledge. On Weak, identify the last usable sign. On Standard, also distinguish the route taken by a person on foot, a litter or a wagon. On Strong, find a second sign an ally can follow and give them 1 Boon on their next tracking roll along that route. Requires physical traces.",
+          "referenceMarkdown": "### Pick up the trail\n\nOutside combat, examine tracks at a fork, ford or gate for one minute. Roll Knowledge. On Weak, identify the last usable sign. On Standard, also distinguish the route taken by a person on foot, a litter or a wagon. On Strong, find a second sign an ally can follow and give them 1 Boon on their next tracking roll along that route. Requires physical traces."
+        },
+        {
+          "id": "mind-rut",
+          "category": "reaction",
+          "abilityId": "",
+          "attributeKey": "",
+          "defenseSource": "",
+          "harmfulOnly": false,
+          "hasOutcomes": false,
+          "outcomes": {
+            "weak": "",
+            "standard": "",
+            "strong": ""
+          },
+          "name": "Mind the rut",
+          "effect": "When an ally within 2 squares who can hear Lew is about to roll against a fall, a slipping wheel or forced movement, point out a foothold or handhold before the roll. Give that ally 1 Boon on this roll. Requires a foothold or handhold Lew can see.",
+          "referenceMarkdown": "### Mind the rut\n\nWhen an ally within 2 squares who can hear Lew is about to roll against a fall, a slipping wheel or forced movement, point out a foothold or handhold before the roll. Give that ally 1 Boon on this roll. Requires a foothold or handhold Lew can see."
         }
       ],
       "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 4/3/1 |\n| The Finder’s eye |  | With a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles. |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Slip the crowd | Move 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one. |",
-      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
+      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 4/3/1 |\n| The Finder’s eye |  | With a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles. |\n| Pick up the trail |  | Outside combat, examine tracks at a fork, ford or gate for one minute. Roll Knowledge. On Weak, identify the last usable sign. On Standard, also distinguish the route taken by a person on foot, a litter or a wagon. On Strong, find a second sign an ally can follow and give them 1 Boon on their next tracking roll along that route. Requires physical traces. |",
+      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Slip the crowd | Move 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one. |\n| Fast Talk | Name a social goal and the concrete thing Lew wants someone to do. One listener within 5 squares must hear and understand him. Set the progress target first, then roll Guile for 2 / 3 / 5 progress on Weak / Standard / Strong. Further attempts need a new contribution. Agreement stays within the listener’s wants and loyalties. |\n| Read the Room | Once per scene per visible creature within 5 squares, roll Guile. Learn what the person wants here or intends to do next. On Standard or Strong, Lew also gains 1 or 2 Boons respectively on his next social roll against them this scene. He can spot a collector watching the wagons without learning who hired him. |",
+      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Mind the rut | When an ally within 2 squares who can hear Lew is about to roll against a fall, a slipping wheel or forced movement, point out a foothold or handhold before the roll. Give that ally 1 Boon on this roll. Requires a foothold or handhold Lew can see. |"
     },
     "details": {
-      "flavorMarkdown": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.",
-      "specialtyMarkdown": "### The Finder’s eye\n\nWith a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Slip the crowd\n\nMove 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one.",
-      "generalMarkdown": "**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 6 SP. Each spell lists its cost. Begin a fresh encounter at the current reserve and track expenditure on this sheet.",
-      "designNotesMarkdown": "Campaign playtest profile. Reference action: Basic Melee.\n\n**Reference damage:** 1/3/4\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.15\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=2.000. Estimated CV 9."
+      "flavorMarkdown": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.\n\n**Level 3 companion.** Finder and road guide.",
+      "specialtyMarkdown": "### The Finder’s eye\n\nWith a name and an object the missing person handled, close the amber eye and feel which direction to travel. It gives a bearing from here, without revealing the distance or obstacles.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Slip the crowd\n\nMove 2 squares through a crowd willing to make way. Lew may pass through an ally’s square but must end in an open one.\n\n### Fast Talk\n\nName a social goal and the concrete thing Lew wants someone to do. One listener within 5 squares must hear and understand him. Set the progress target first, then roll Guile for 2 / 3 / 5 progress on Weak / Standard / Strong. Further attempts need a new contribution. Agreement stays within the listener’s wants and loyalties.\n\n### Read the Room\n\nOnce per scene per visible creature within 5 squares, roll Guile. Learn what the person wants here or intends to do next. On Standard or Strong, Lew also gains 1 or 2 Boons respectively on his next social roll against them this scene. He can spot a collector watching the wagons without learning who hired him.\n\n### Pick up the trail\n\nOutside combat, examine tracks at a fork, ford or gate for one minute. Roll Knowledge. On Weak, identify the last usable sign. On Standard, also distinguish the route taken by a person on foot, a litter or a wagon. On Strong, find a second sign an ally can follow and give them 1 Boon on their next tracking roll along that route. Requires physical traces.\n\n### Mind the rut\n\nWhen an ally within 2 squares who can hear Lew is about to roll against a fall, a slipping wheel or forced movement, point out a foothold or handhold before the roll. Give that ally 1 Boon on this roll. Requires a foothold or handhold Lew can see.",
+      "generalMarkdown": "**Field skills.** Roll Knowledge to read a freight map, follow tracks or choose a crossing. Roll Guile to compare a witness’s story with the toll record or to ask after someone discreetly. The amber eye gives a bearing even when the trail runs out. It cannot tell Lew why someone left.\n\n**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 11 SP. Track spending between encounters. A safe overnight rest refills the reserve.",
+      "designNotesMarkdown": "Level 3 companion. Shadow benchmark, small-folk ancestry HP +1 and SP +1, Fortitude +1, Guile +2. Level 1 Fast Talk and level 3 Read the Room. The amber eye is Gragnir’s gift. Reference action: Basic Melee.\n\n**Reference damage:** 1/3/4\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.3\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=2.000. Estimated CV 12."
     },
-    "biography": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.",
+    "biography": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.\n\n**Level 3 companion.** Finder and road guide.",
     "sp": {
-      "value": 6,
-      "max": 6
+      "value": 11,
+      "max": 11
     }
   },
   "ownership": {
