@@ -1,0 +1,179 @@
+{
+  "name": "Llewyellen “Lew” Tosferd",
+  "ancestryId": "ancestry-halfling",
+  "classId": "class-shadow",
+  "traitIds": [
+    "trait-halfling-good-cheer",
+    "trait-halfling-quiet-company"
+  ],
+  "culture": {
+    "id": "origin-culture-traveling-companies",
+    "pair": 0
+  },
+  "background": {
+    "id": "origin-background-messenger",
+    "pair": 1
+  },
+  "classDisciplines": [
+    "subterfuge"
+  ],
+  "signatureId": "ability-signature-shadow-turn-their-eye",
+  "attributes": {
+    "brawn": -1,
+    "fortitude": 1,
+    "agility": 1,
+    "guile": 2,
+    "knowledge": 1,
+    "reason": -1
+  },
+  "languages": {
+    "home": "halfling",
+    "extraSpoken": []
+  },
+  "purchases": {
+    "0": [],
+    "1": [
+      {
+        "id": "divination"
+      },
+      {
+        "id": "farseeing:0"
+      },
+      {
+        "id": "farseeing:1"
+      },
+      {
+        "id": "wilderness"
+      },
+      {
+        "id": "wilderness:tracking:1"
+      },
+      {
+        "id": "wilderness:trailcraft:1"
+      },
+      {
+        "id": "influence:negotiation:1"
+      },
+      {
+        "id": "arms:bladework:1"
+      }
+    ]
+  },
+  "acquisitions": {},
+  "shopping": [
+    {
+      "id": "item-ordinary-melee-weapon",
+      "quantity": 1,
+      "hands": 1,
+      "instanceId": "shop-svellheim-lew-ordinary-melee-weapon"
+    },
+    {
+      "id": "item-travel-pack",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-lew-travel-pack"
+    },
+    {
+      "id": "item-water-flask",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-lew-water-flask"
+    },
+    {
+      "id": "item-food-bundle",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-lew-food-bundle"
+    },
+    {
+      "id": "item-sleeping-roll",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-lew-sleeping-roll"
+    },
+    {
+      "id": "item-rope-coil",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-lew-rope-coil"
+    }
+  ],
+  "loadout": {
+    "shop-svellheim-lew-ordinary-melee-weapon": {
+      "carried": true,
+      "worn": false,
+      "held": true
+    },
+    "shop-svellheim-lew-travel-pack": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-lew-water-flask": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-lew-food-bundle": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-lew-sleeping-roll": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-lew-rope-coil": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    }
+  },
+  "progression": {
+    "level": 3,
+    "levels": {
+      "2": {
+        "purchases": [
+          {
+            "id": "wilderness:tracking:2"
+          },
+          {
+            "id": "wilderness:trailcraft:2"
+          },
+          {
+            "id": "subterfuge:stealth:1"
+          },
+          {
+            "id": "influence:negotiation:2"
+          }
+        ],
+        "acquisitions": {},
+        "signatures": {}
+      },
+      "3": {
+        "purchases": [
+          {
+            "id": "wilderness:tracking:3"
+          },
+          {
+            "id": "wilderness:tracking:4"
+          },
+          {
+            "id": "subterfuge:stealth:2"
+          },
+          {
+            "id": "arms:bladework:2"
+          }
+        ],
+        "acquisitions": {},
+        "signatures": {
+          "3": "ability-signature-shadow-pass-the-guard"
+        }
+      }
+    }
+  },
+  "profile": {
+    "story": "Lew found Marit and refused to give her hiding place to the man who bought Keepers’ names. He asked for the same promise about Kaelen. One eye catches lamplight like amber. In camp he keeps a spoon handy for warming patches onto his boots.\n\nThe Finder’s amber eye is Gragnir’s gift. Lew uses it when describing the standard Locate Creature ritual. Use the printed 10-minute ritual, target requirements, range, duration and 2 SP cost. For ordinary tracking and crossings use his Wilderness techniques."
+  }
+}

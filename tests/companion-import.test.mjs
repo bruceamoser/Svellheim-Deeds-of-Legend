@@ -1,0 +1,58 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+test("old companion import is opt-in and creates a separate, reusable character", async () => {
+  const id = "5cd5d729b85dd018";
+  const packId = "svellheim-deeds-of-legend.campaign-actors";
+  const uuid = `Compendium.${packId}.Actor.${id}`;
+  const legacy = { id: "older-actor", type: "creature", _stats: { compendiumSource: uuid }, system: { note: "personal note" } };
+  const unrelated = { id: "wolf", type: "creature" };
+  const token = { id: "existing-token", actorId: legacy.id };
+  const existingCombatant = { id: "existing-combatant", actorId: legacy.id, tokenId: token.id };
+  const original = structuredClone({ legacy, token, existingCombatant });
+  const imported = { id: "fresh-actor", type: "character", _stats: { compendiumSource: uuid } };
+  const actors = new Map([[legacy.id, legacy], [unrelated.id, unrelated]]);
+  actors.find = predicate => [...actors.values()].find(predicate);
+  let imports = 0;
+  const pack = { getDocument: async candidate => candidate === id ? imported : undefined };
+  actors.importFromCompendium = async (sourcePack, sourceId, changes, options) => {
+    assert.equal(sourcePack, pack);
+    assert.equal(sourceId, id);
+    assert.deepEqual(changes, {});
+    assert.equal(options.keepId, false);
+    imports++;
+    actors.set(imported.id, imported);
+    return imported;
+  };
+  globalThis.game = { user: { isGM: false }, actors, packs: new Map([[packId, pack]]) };
+  const notifications = [];
+  globalThis.ui = { notifications: { info: message => notifications.push(message) } };
+  let confirmed = false;
+  globalThis.foundry = { applications: { api: { DialogV2: { confirm: async () => confirmed } } } };
+  let addContextOptions;
+  globalThis.Hooks = { on: (hook, callback) => {
+    assert.equal(hook, "getActorContextOptions");
+    addContextOptions = callback;
+  } };
+  await import("../runtime/return-road-companions.mjs");
+  const options = [];
+  const directory = { collection: actors };
+  addContextOptions(directory, options);
+  assert.equal(options.length, 0);
+  game.user.isGM = true;
+  addContextOptions(directory, options);
+  const [option] = options;
+  const row = entryId => ({ dataset: { entryId } });
+  assert.equal(option.condition(row(legacy.id)), true);
+  assert.equal(option.condition(row(unrelated.id)), false);
+  await option.callback(row(legacy.id));
+  assert.equal(imports, 0);
+  confirmed = true;
+  await option.callback(row(legacy.id));
+  assert.equal(imports, 1);
+  assert.deepEqual({ legacy, token, existingCombatant }, original);
+  assert.equal(option.condition(row(imported.id)), false);
+  await option.callback(row(legacy.id));
+  assert.equal(imports, 1);
+  assert.match(notifications.at(-1), /already in the Actors directory/);
+});

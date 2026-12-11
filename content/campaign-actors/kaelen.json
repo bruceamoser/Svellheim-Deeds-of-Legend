@@ -2,27 +2,908 @@
   "_key": "!actors!5cd5d729b85dd018",
   "_id": "5cd5d729b85dd018",
   "name": "Kaelen the Seventh",
-  "type": "creature",
-  "img": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp",
-  "prototypeToken": {
-    "width": 1,
-    "height": 1,
-    "texture": {
-      "src": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp"
-    },
-    "name": "Kaelen the Seventh",
-    "actorLink": true,
-    "disposition": 1,
-    "ring": {
-      "enabled": true,
-      "subject": {
-        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/kaelen.webp",
-        "scale": 1
+  "flags": {
+    "heroes-of-legend": {
+      "forgeMovement": {
+        "speedBase": 6
+      },
+      "bladeCastingSpUpdated": true,
+      "profile": {
+        "story": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\nKeeper’s account: Kaelen can listen at a living spring with her hands in the water while a witness recalls its warmth. Her reading of the wounded root is a story scene, resolved by the DA. For ordinary treatment use her Medicine techniques and Restoration spells. Her sacred flame uses the printed Flame spells."
+      },
+      "forgeVitals": {
+        "dying": false,
+        "dead": false,
+        "failedDeathRolls": 0,
+        "successfulDeathRolls": 0,
+        "gritTrigger": null,
+        "scars": [],
+        "firstAidUsed": false,
+        "firstAidPending": false,
+        "spellcraftRecoveryUsed": false
+      },
+      "forgeLearned": [
+        "elements",
+        "medicine",
+        "life",
+        "restoration:0",
+        "restoration:1",
+        "flame:0",
+        "medicine:first-aid:1",
+        "medicine:first-aid:2",
+        "medicine:nursing:1",
+        "medicine:diagnosis:1",
+        "medicine:diagnosis:2",
+        "medicine:nursing:2",
+        "medicine:resuscitation:1",
+        "restoration:2",
+        "medicine:first-aid:3",
+        "medicine:first-aid:4"
+      ],
+      "nativeWorkshop": {
+        "revision": 1,
+        "portable": {
+          "format": "heroes-of-legend-character",
+          "schemaVersion": 7,
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "draft": {
+            "name": "Kaelen the Seventh",
+            "attributes": {
+              "brawn": -1,
+              "fortitude": 1,
+              "agility": 0,
+              "guile": 0,
+              "knowledge": 1,
+              "reason": 2
+            },
+            "traitIds": [
+              "trait-human-far-walker",
+              "trait-human-weathered"
+            ],
+            "classDisciplines": [
+              "life"
+            ],
+            "languages": {
+              "home": "dwarven",
+              "extraSpoken": []
+            },
+            "purchases": {
+              "0": [],
+              "1": [
+                {
+                  "id": "restoration:0"
+                },
+                {
+                  "id": "restoration:1"
+                },
+                {
+                  "id": "flame:0"
+                },
+                {
+                  "id": "medicine:first-aid:1"
+                },
+                {
+                  "id": "medicine:first-aid:2"
+                },
+                {
+                  "id": "medicine:nursing:1"
+                },
+                {
+                  "id": "medicine:diagnosis:1"
+                }
+              ]
+            },
+            "acquisitions": {},
+            "shopping": [
+              {
+                "id": "item-travel-pack",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-travel-pack"
+              },
+              {
+                "id": "item-water-flask",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-water-flask"
+              },
+              {
+                "id": "item-food-bundle",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-food-bundle"
+              },
+              {
+                "id": "item-sleeping-roll",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-sleeping-roll"
+              },
+              {
+                "id": "item-lesser-healing-bottle",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-lesser-healing-bottle"
+              },
+              {
+                "id": "item-first-aid-supplies",
+                "quantity": 1,
+                "hands": 0,
+                "instanceId": "shop-svellheim-kaelen-first-aid-supplies"
+              }
+            ],
+            "ancestryId": "ancestry-human",
+            "classId": "class-shepherd",
+            "signatureId": "ability-signature-shepherd-ease-the-burden",
+            "culture": {
+              "id": "origin-culture-ember-cities",
+              "pair": 0
+            },
+            "background": {
+              "id": "origin-background-physician-s-student",
+              "pair": 1
+            },
+            "loadout": {
+              "shop-svellheim-kaelen-travel-pack": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              },
+              "shop-svellheim-kaelen-water-flask": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              },
+              "shop-svellheim-kaelen-food-bundle": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              },
+              "shop-svellheim-kaelen-sleeping-roll": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              },
+              "shop-svellheim-kaelen-lesser-healing-bottle": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              },
+              "shop-svellheim-kaelen-first-aid-supplies": {
+                "carried": true,
+                "worn": false,
+                "held": false
+              }
+            },
+            "progression": {
+              "level": 3,
+              "levels": {
+                "2": {
+                  "purchases": [
+                    {
+                      "id": "medicine:diagnosis:2"
+                    },
+                    {
+                      "id": "medicine:nursing:2"
+                    },
+                    {
+                      "id": "medicine:resuscitation:1"
+                    }
+                  ],
+                  "acquisitions": {},
+                  "signatures": {}
+                },
+                "3": {
+                  "purchases": [
+                    {
+                      "id": "restoration:2"
+                    },
+                    {
+                      "id": "medicine:first-aid:3"
+                    },
+                    {
+                      "id": "medicine:first-aid:4"
+                    }
+                  ],
+                  "acquisitions": {},
+                  "signatures": {
+                    "3": "ability-signature-shepherd-careful-transfer"
+                  }
+                }
+              }
+            },
+            "profile": {
+              "story": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\nKeeper’s account: Kaelen can listen at a living spring with her hands in the water while a witness recalls its warmth. Her reading of the wounded root is a story scene, resolved by the DA. For ordinary treatment use her Medicine techniques and Restoration spells. Her sacred flame uses the printed Flame spells."
+            }
+          },
+          "status": "ready"
+        },
+        "inventoryInstances": [
+          "creation-outfit",
+          "shop-svellheim-kaelen-travel-pack",
+          "shop-svellheim-kaelen-water-flask",
+          "shop-svellheim-kaelen-food-bundle",
+          "shop-svellheim-kaelen-sleeping-roll",
+          "shop-svellheim-kaelen-lesser-healing-bottle",
+          "shop-svellheim-kaelen-first-aid-supplies"
+        ],
+        "view": {
+          "mode": "sheet"
+        }
+      },
+      "creationReceipt": {
+        "status": "complete",
+        "revision": 1,
+        "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "currentWorkshop": true
+      },
+      "development": {
+        "level": 3,
+        "stage": "advancement",
+        "dp": 12,
+        "learned": [
+          "elements",
+          "medicine",
+          "life",
+          "restoration:0",
+          "restoration:1",
+          "flame:0",
+          "medicine:first-aid:1",
+          "medicine:first-aid:2",
+          "medicine:nursing:1",
+          "medicine:diagnosis:1",
+          "medicine:diagnosis:2",
+          "medicine:nursing:2",
+          "medicine:resuscitation:1",
+          "restoration:2",
+          "medicine:first-aid:3",
+          "medicine:first-aid:4"
+        ],
+        "signatureChoices": {
+          "1": "ability-signature-shepherd-ease-the-burden",
+          "3": "ability-signature-shepherd-careful-transfer"
+        },
+        "languages": [
+          {
+            "id": "common",
+            "name": "Common",
+            "form": "spoken",
+            "source": "creation-common",
+            "permissions": {
+              "understand": true,
+              "express": true,
+              "speak": true,
+              "sign": false,
+              "read": true,
+              "write": true
+            }
+          },
+          {
+            "id": "dwarven",
+            "name": "Dwarven",
+            "form": "spoken",
+            "source": "creation-home",
+            "permissions": {
+              "understand": true,
+              "express": true,
+              "speak": true,
+              "sign": false,
+              "read": true,
+              "write": true
+            }
+          }
+        ],
+        "ancestryTraitIds": [
+          "trait-human-far-walker",
+          "trait-human-weathered"
+        ],
+        "recipes": [],
+        "items": [
+          {
+            "instanceId": "creation-outfit",
+            "catalogId": "item-travel-clothes",
+            "quantity": 1,
+            "source": "creation"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-travel-pack",
+            "catalogId": "item-travel-pack",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": null,
+            "source": "coins"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-water-flask",
+            "catalogId": "item-water-flask",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": 8,
+            "source": "coins"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-food-bundle",
+            "catalogId": "item-food-bundle",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": 8,
+            "source": "coins"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-sleeping-roll",
+            "catalogId": "item-sleeping-roll",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": null,
+            "source": "coins"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-lesser-healing-bottle",
+            "catalogId": "item-lesser-healing-bottle",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": 4,
+            "source": "coins"
+          },
+          {
+            "instanceId": "shop-svellheim-kaelen-first-aid-supplies",
+            "catalogId": "item-first-aid-supplies",
+            "quantity": 1,
+            "hands": 0,
+            "inventoryDie": 6,
+            "source": "coins"
+          }
+        ],
+        "classId": "class-shepherd",
+        "gritGranted": 2,
+        "gritSpent": 0,
+        "safePlace": true,
+        "acquisitionReceipts": [
+          {
+            "abilityId": "ability-signature-shepherd-ease-the-burden",
+            "sourceHash": "c49fc2d9eb1e19a7855e21fab35df8f1165a5251844df51d3960d9b502bb94d4",
+            "selection": {},
+            "grants": [],
+            "recipes": []
+          },
+          {
+            "abilityId": "ability-signature-shepherd-careful-transfer",
+            "sourceHash": "beea85baa0ab29636239e64c5e1a6b2284b661cb7b44d7d0a884197b3653c0cc",
+            "selection": {},
+            "grants": [],
+            "recipes": []
+          }
+        ],
+        "signatureLines": [
+          {
+            "id": "ability-signature-shepherd-ease-the-burden",
+            "name": "Steady Voice",
+            "classId": "class-shepherd",
+            "level": 1,
+            "lineId": "shepherd:steady-voice",
+            "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One ally within 3 squares that can hear and understand you.\n\nMake a Guile roll. Choose Frightened or Dazed on the target. Weak: reduce that condition by 1. Standard: reduce it by 1, and the target gains 1 Boon to its next roll to resist fear or Daze. Strong: reduce it by 2, and the target gains 1 Boon to its next roll to resist fear or Daze. If the target has neither condition, it gains the Boon on a Standard or Strong result.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nAn unused Boon expires at the start of your next turn. This reassuring voice is an ordinary ability, not a spell."
+          },
+          {
+            "id": "ability-signature-shepherd-careful-transfer",
+            "name": "Triage",
+            "classId": "class-shepherd",
+            "level": 3,
+            "lineId": "shepherd:mend",
+            "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell."
+          }
+        ],
+        "signatureComponents": [
+          {
+            "id": "ability-signature-shepherd-ease-the-burden",
+            "name": "Steady Voice",
+            "classId": "class-shepherd",
+            "level": 1,
+            "lineId": "shepherd:steady-voice",
+            "signatureComponent": true,
+            "kind": "ability",
+            "action": "Maneuver",
+            "attribute": "Guile",
+            "target": "One ally within 3 squares that can hear and understand you.",
+            "duration": "Immediate.",
+            "equipment": "None.",
+            "effect": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One ally within 3 squares that can hear and understand you.\n\nMake a Guile roll. Choose Frightened or Dazed on the target. Weak: reduce that condition by 1. Standard: reduce it by 1, and the target gains 1 Boon to its next roll to resist fear or Daze. Strong: reduce it by 2, and the target gains 1 Boon to its next roll to resist fear or Daze. If the target has neither condition, it gains the Boon on a Standard or Strong result.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nAn unused Boon expires at the start of your next turn. This reassuring voice is an ordinary ability, not a spell.",
+            "rulesMarkdown": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One ally within 3 squares that can hear and understand you.\n\nMake a Guile roll. Choose Frightened or Dazed on the target. Weak: reduce that condition by 1. Standard: reduce it by 1, and the target gains 1 Boon to its next roll to resist fear or Daze. Strong: reduce it by 2, and the target gains 1 Boon to its next roll to resist fear or Daze. If the target has neither condition, it gains the Boon on a Standard or Strong result.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nAn unused Boon expires at the start of your next turn. This reassuring voice is an ordinary ability, not a spell."
+          },
+          {
+            "id": "ability-signature-shepherd-careful-transfer",
+            "name": "Triage",
+            "classId": "class-shepherd",
+            "level": 3,
+            "lineId": "shepherd:mend",
+            "signatureComponent": true,
+            "kind": "ability",
+            "action": "Main Action",
+            "attribute": "Class",
+            "target": "One or two living allies within 3 squares.",
+            "duration": "Immediate.",
+            "equipment": "A free hand.",
+            "sp": 2,
+            "magic": "Spell",
+            "effect": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell.",
+            "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell."
+          }
+        ],
+        "abilities": [
+          "medicine:first-aid:1",
+          "medicine:nursing:1",
+          "medicine:diagnosis:1",
+          "medicine:resuscitation:1",
+          "medicine:first-aid:4",
+          "ability-signature-shepherd-ease-the-burden",
+          "ability-signature-shepherd-careful-transfer"
+        ],
+        "compatibleRecipes": [],
+        "learning": {
+          "disciplines": [
+            {
+              "id": "elements",
+              "name": "Elements",
+              "kind": "discipline",
+              "dp": 1,
+              "level": 1,
+              "requires": [],
+              "effect": "Shape the physical world: heat, water, stone and air."
+            },
+            {
+              "id": "medicine",
+              "name": "Medicine",
+              "kind": "discipline",
+              "dp": 1,
+              "level": 1,
+              "requires": [],
+              "effect": "Recognize hurt, and work patiently to ease it."
+            },
+            {
+              "id": "life",
+              "name": "Life",
+              "kind": "discipline",
+              "dp": 1,
+              "level": 1,
+              "requires": [],
+              "effect": "Restore, transform, cultivate and unravel living things."
+            }
+          ],
+          "abilities": [
+            {
+              "id": "medicine:first-aid:1",
+              "name": "Field Dressing I",
+              "dp": 1,
+              "level": 1,
+              "effect": "Main Action, with a free hand and bandaging: reduce an adjacent patient’s Bleeding by 2, minimum 0, without HP restoration or a first-aid attempt. Alternatively spend 10 minutes and roll Knowledge to restore 3/5/7 HP to a patient within reach, consuming its first-aid attempt.",
+              "kind": "technique",
+              "disciplineId": "medicine",
+              "pathId": "medicine:first-aid",
+              "requires": [
+                "medicine"
+              ],
+              "shape": "circle"
+            },
+            {
+              "id": "medicine:nursing:1",
+              "name": "Patient Care I",
+              "dp": 1,
+              "level": 1,
+              "effect": "Maneuver. With suitable water, blankets or other supplies and a free hand, reduce temporary Burning or Freezing on one adjacent patient by 2, minimum 0. No roll, HP restoration or first-aid attempt.",
+              "kind": "technique",
+              "disciplineId": "medicine",
+              "pathId": "medicine:nursing",
+              "requires": [
+                "medicine"
+              ],
+              "shape": "circle"
+            },
+            {
+              "id": "medicine:diagnosis:1",
+              "name": "Read the Symptoms I",
+              "dp": 1,
+              "level": 1,
+              "effect": "Main Action · 10 minutes · Knowledge. Examine a patient with observable symptoms or a sample; add 1/2/3 progress toward identifying a nonmagical disease or toxin and a plausible remedy.",
+              "kind": "technique",
+              "disciplineId": "medicine",
+              "pathId": "medicine:diagnosis",
+              "requires": [
+                "medicine"
+              ],
+              "shape": "circle"
+            },
+            {
+              "id": "medicine:resuscitation:1",
+              "name": "Keep Them Breathing I",
+              "dp": 1,
+              "level": 1,
+              "effect": "Reaction. Before an adjacent living creature rolls a death roll, support its breathing with a free hand and grant that roll 1 Boon. Apply its result normally. No extra roll or healing.",
+              "kind": "technique",
+              "disciplineId": "medicine",
+              "pathId": "medicine:resuscitation",
+              "requires": [
+                "medicine"
+              ],
+              "shape": "circle"
+            },
+            {
+              "id": "medicine:first-aid:4",
+              "name": "Emergency Treatment I",
+              "dp": 3,
+              "level": 3,
+              "effect": "Main Action · Knowledge, with medical supplies. Apply Field Dressing’s current healing immediately to an adjacent patient and mark its first-aid attempt used.",
+              "kind": "technique",
+              "disciplineId": "medicine",
+              "pathId": "medicine:first-aid",
+              "requires": [
+                "medicine:first-aid:3"
+              ],
+              "shape": "triangle"
+            }
+          ],
+          "improvements": {},
+          "spells": [
+            {
+              "id": "spell:restoration:1",
+              "name": "Spare the Dying",
+              "bookId": "restoration",
+              "page": "1",
+              "section": "I",
+              "sp": 0,
+              "action": "Maneuver",
+              "actionText": "Maneuver",
+              "attribute": "None",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One adjacent Dying creature",
+              "duration": "Instant",
+              "effect": "Steady the creature's breathing. Stabilize it at 0 HP and clear both death roll tallies, following the normal stabilization procedure."
+            },
+            {
+              "id": "spell:restoration:2",
+              "name": "Cure Wounds",
+              "bookId": "restoration",
+              "page": "2",
+              "section": "I",
+              "sp": 1,
+              "action": "Main Action",
+              "actionText": "Main Action",
+              "attribute": "Class",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One adjacent living creature",
+              "duration": "Instant",
+              "effect": "Close fresh injuries with a warm touch. Restore 3/5/7 HP, applying the recipient's Life resistance and maximum HP."
+            },
+            {
+              "id": "spell:restoration:3",
+              "name": "Healing Word",
+              "bookId": "restoration",
+              "page": "3",
+              "section": "II",
+              "sp": 1,
+              "action": "Maneuver",
+              "actionText": "Maneuver",
+              "attribute": "Class",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One living creature within 6 squares that can hear you",
+              "duration": "Instant",
+              "effect": "Speak a brief word of renewal. Restore 1/2/3 HP, applying Life resistance and maximum HP."
+            },
+            {
+              "id": "spell:restoration:4",
+              "name": "Lesser Restoration",
+              "bookId": "restoration",
+              "page": "4",
+              "section": "II",
+              "sp": 2,
+              "action": "Main Action",
+              "actionText": "Main Action",
+              "attribute": "Class",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One adjacent living creature",
+              "duration": "Instant",
+              "effect": "Choose Poisoned, Blinded or Deafened. Reduce its temporary rating by 1/2/3. This also treats a lasting instance whose source specifically names Lesser Restoration as its remedy."
+            },
+            {
+              "id": "spell:flame:1",
+              "name": "Fire Bolt",
+              "bookId": "flame",
+              "page": "1",
+              "section": "I",
+              "sp": 0,
+              "action": "Main Action",
+              "actionText": "Main Action",
+              "attribute": "Class",
+              "defense": "Agility",
+              "defenseAttribute": "Agility",
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One creature within 12 squares",
+              "duration": "Instant",
+              "effect": "Hurl a bright ember. Deal 2/3/5 fire damage."
+            },
+            {
+              "id": "spell:flame:2",
+              "name": "Boil Liquid",
+              "bookId": "flame",
+              "page": "2",
+              "section": "I",
+              "sp": 1,
+              "action": "Ritual",
+              "actionText": "Ritual · 1 minute",
+              "ritualTime": "1 minute",
+              "attribute": "None",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "One unattended container within 1 square; up to 10 liters",
+              "duration": "Instant",
+              "effect": "Bring its liquid to a rolling boil. The liquid then cools naturally; handle it with suitable protection."
+            },
+            {
+              "id": "spell:restoration:5",
+              "name": "Prayer of Healing",
+              "bookId": "restoration",
+              "page": "5",
+              "section": "III",
+              "sp": 2,
+              "action": "Ritual",
+              "actionText": "Ritual · 10 minutes",
+              "ritualTime": "10 minutes",
+              "attribute": "Class",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "Up to six willing living creatures within 6 squares throughout the ritual",
+              "duration": "Instant",
+              "effect": "Guide a shared prayer of recovery. Roll once; each recipient restores 3/5/7 HP after Life resistance. Each creature can benefit from Prayer of Healing once between safe overnight rests."
+            },
+            {
+              "id": "spell:restoration:6",
+              "name": "Mass Healing Word",
+              "bookId": "restoration",
+              "page": "6",
+              "section": "III",
+              "sp": 3,
+              "action": "Main Action",
+              "actionText": "Main Action",
+              "attribute": "Class",
+              "defense": null,
+              "defenseAttribute": null,
+              "holdAttribute": null,
+              "escapeAttribute": null,
+              "target": "Up to three living creatures within 6 squares that can hear you",
+              "duration": "Instant",
+              "effect": "Send a restoring word through your companions. Roll once; each restores 2/3/5 HP after Life resistance."
+            }
+          ],
+          "capacitySp": 0,
+          "recoverySp": 0,
+          "recoveryMinutes": 60
+        },
+        "pendingSignatures": [],
+        "awards": [
+          {
+            "from": 1,
+            "to": 2,
+            "dp": 9,
+            "grit": 0
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "dp": 10,
+            "grit": 1
+          }
+        ],
+        "creation": {
+          "name": "Kaelen the Seventh",
+          "attributes": {
+            "brawn": -1,
+            "fortitude": 1,
+            "agility": 0,
+            "guile": 0,
+            "knowledge": 1,
+            "reason": 2
+          },
+          "traitIds": [
+            "trait-human-far-walker",
+            "trait-human-weathered"
+          ],
+          "classDisciplines": [
+            "life"
+          ],
+          "languages": {
+            "home": "dwarven",
+            "extraSpoken": []
+          },
+          "purchases": {
+            "0": [],
+            "1": [
+              {
+                "id": "restoration:0"
+              },
+              {
+                "id": "restoration:1"
+              },
+              {
+                "id": "flame:0"
+              },
+              {
+                "id": "medicine:first-aid:1"
+              },
+              {
+                "id": "medicine:first-aid:2"
+              },
+              {
+                "id": "medicine:nursing:1"
+              },
+              {
+                "id": "medicine:diagnosis:1"
+              }
+            ]
+          },
+          "acquisitions": {},
+          "shopping": [
+            {
+              "id": "item-travel-pack",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-travel-pack"
+            },
+            {
+              "id": "item-water-flask",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-water-flask"
+            },
+            {
+              "id": "item-food-bundle",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-food-bundle"
+            },
+            {
+              "id": "item-sleeping-roll",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-sleeping-roll"
+            },
+            {
+              "id": "item-lesser-healing-bottle",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-lesser-healing-bottle"
+            },
+            {
+              "id": "item-first-aid-supplies",
+              "quantity": 1,
+              "hands": 0,
+              "instanceId": "shop-svellheim-kaelen-first-aid-supplies"
+            }
+          ],
+          "ancestryId": "ancestry-human",
+          "classId": "class-shepherd",
+          "signatureId": "ability-signature-shepherd-ease-the-burden",
+          "culture": {
+            "id": "origin-culture-ember-cities",
+            "pair": 0
+          },
+          "background": {
+            "id": "origin-background-physician-s-student",
+            "pair": 1
+          },
+          "loadout": {
+            "shop-svellheim-kaelen-travel-pack": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            },
+            "shop-svellheim-kaelen-water-flask": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            },
+            "shop-svellheim-kaelen-food-bundle": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            },
+            "shop-svellheim-kaelen-sleeping-roll": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            },
+            "shop-svellheim-kaelen-lesser-healing-bottle": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            },
+            "shop-svellheim-kaelen-first-aid-supplies": {
+              "carried": true,
+              "worn": false,
+              "held": false
+            }
+          },
+          "progression": {
+            "level": 3,
+            "levels": {
+              "2": {
+                "purchases": [
+                  {
+                    "id": "medicine:diagnosis:2"
+                  },
+                  {
+                    "id": "medicine:nursing:2"
+                  },
+                  {
+                    "id": "medicine:resuscitation:1"
+                  }
+                ],
+                "acquisitions": {},
+                "signatures": {}
+              },
+              "3": {
+                "purchases": [
+                  {
+                    "id": "restoration:2"
+                  },
+                  {
+                    "id": "medicine:first-aid:3"
+                  },
+                  {
+                    "id": "medicine:first-aid:4"
+                  }
+                ],
+                "acquisitions": {},
+                "signatures": {
+                  "3": "ability-signature-shepherd-careful-transfer"
+                }
+              }
+            }
+          },
+          "profile": {
+            "story": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\nKeeper’s account: Kaelen can listen at a living spring with her hands in the water while a witness recalls its warmth. Her reading of the wounded root is a story scene, resolved by the DA. For ordinary treatment use her Medicine techniques and Restoration spells. Her sacred flame uses the printed Flame spells."
+          }
+        },
+        "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "coins": 20
+      },
+      "npc": {
+        "enabled": true
       }
     }
   },
   "system": {
-    "schemaVersion": 1,
+    "health": {
+      "baseMax": 24,
+      "value": 24
+    },
+    "recovery": {
+      "unavailableHp": 0,
+      "debtUsed": false
+    },
+    "sp": {
+      "max": 11,
+      "value": 11
+    },
+    "grit": {
+      "granted": 2,
+      "spent": 0
+    },
+    "biography": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\nKeeper’s account: Kaelen can listen at a living spring with her hands in the water while a witness recalls its warmth. Her reading of the wounded root is a story scene, resolved by the DA. For ordinary treatment use her Medicine techniques and Restoration spells. Her sacred flame uses the printed Flame spells.",
     "attributes": {
       "brawn": {
         "base": -1
@@ -42,233 +923,2032 @@
       "reason": {
         "base": 2
       }
-    },
-    "attributesSource": "Brawn -1; Fortitude +1; Agility +0; Guile +0; Knowledge +1; Reason +2",
-    "health": {
-      "value": 23,
-      "baseMax": 23,
-      "sourceText": "23"
-    },
-    "cv": 13,
-    "speed": 6,
-    "speedSource": "6",
-    "alternateSpeeds": [],
-    "size": 1,
-    "sizeLabel": "medium",
-    "sizeSource": "1 (medium)",
-    "footprint": {
-      "width": 1,
-      "height": 1
-    },
-    "armor": 0,
-    "armorMarker": "",
-    "armorSource": "0",
-    "stability": 0,
-    "threat": {
-      "boons": 0,
-      "banes": 0,
-      "sourceText": "None"
-    },
-    "evasion": {
-      "boons": 0,
-      "banes": 0,
-      "sourceText": "None"
-    },
-    "weaknesses": {
-      "numeric": [],
-      "special": [],
-      "sourceText": "None"
-    },
-    "resistances": {
-      "numeric": [],
-      "special": [],
-      "sourceText": "None"
-    },
-    "immunities": [],
-    "basicMelee": {
-      "weak": 3,
-      "standard": 2,
-      "strong": 1,
-      "defenseAttribute": "agility",
-      "orientation": "player-defense"
-    },
-    "actions": {
-      "orientation": "player-defense",
-      "entries": [
-        {
-          "id": "main-0",
-          "category": "main",
-          "name": "Basic Melee",
-          "abilityId": "",
-          "attributeKey": "agility",
-          "defenseSource": "Agility",
-          "harmfulOnly": false,
-          "hasOutcomes": true,
-          "outcomes": {
-            "weak": "3",
-            "standard": "2",
-            "strong": "1"
-          },
-          "effect": "3/2/1",
-          "referenceMarkdown": ""
-        },
-        {
-          "id": "main-special-0",
-          "category": "main",
-          "name": "Listen at the fissure",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.",
-          "referenceMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears."
-        },
-        {
-          "id": "main-special-1",
-          "category": "main",
-          "name": "Keeper’s warmth (Triage)",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "Spend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.",
-          "referenceMarkdown": "### Keeper’s warmth (Triage)\n\nSpend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.",
-          "spCost": 2
-        },
-        {
-          "id": "maneuver-1",
-          "category": "maneuver",
-          "name": "Defend",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "+1 Bane",
-          "referenceMarkdown": ""
-        },
-        {
-          "id": "reaction-0",
-          "category": "reaction",
-          "name": "Opportunity Attack",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "Basic Melee",
-          "referenceMarkdown": ""
-        },
-        {
-          "id": "reaction-special-2",
-          "category": "reaction",
-          "name": "Get behind me",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "effect": "When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.",
-          "referenceMarkdown": "### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once."
-        },
-        {
-          "id": "steady-voice",
-          "category": "maneuver",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "name": "Steady Voice",
-          "effect": "One ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition.",
-          "referenceMarkdown": "### Steady Voice\n\nOne ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition."
-        },
-        {
-          "id": "fever-watch",
-          "category": "main",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "name": "The fever watch",
-          "effect": "Outside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP.",
-          "referenceMarkdown": "### The fever watch\n\nOutside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP."
-        },
-        {
-          "id": "clear-the-litter",
-          "category": "maneuver",
-          "abilityId": "",
-          "attributeKey": "",
-          "defenseSource": "",
-          "harmfulOnly": false,
-          "hasOutcomes": false,
-          "outcomes": {
-            "weak": "",
-            "standard": "",
-            "strong": ""
-          },
-          "name": "Clear a place for the litter",
-          "effect": "Choose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally.",
-          "referenceMarkdown": "### Clear a place for the litter\n\nChoose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally."
-        }
-      ],
-      "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
-      "mainMarkdown": "| Main Actions | Defense | Damage or effect |\n|---|---|---|\n| Basic Melee | Agility | 3/2/1 |\n| Listen at the fissure |  | At a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears. |\n| Keeper’s warmth (Triage) |  | Spend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized. |\n| The fever watch |  | Outside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP. |",
-      "maneuverMarkdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |\n| Steady Voice | One ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition. |\n| Clear a place for the litter | Choose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally. |",
-      "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |\n| Get behind me | When someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once. |"
-    },
-    "details": {
-      "flavorMarkdown": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\n**Level 3 companion.** Ember Keeper and field healer.",
-      "specialtyMarkdown": "### Listen at the fissure\n\nAt a living spring, ask someone beside Kaelen to describe a memory of its warmth. With her hands in the water, she can trace a wound in the root and tell her companion what she hears.\n\n### Keeper’s warmth (Triage)\n\nSpend 2 SP and roll Reason with a free hand. Choose one or two living allies within 3 squares. On Weak / Standard / Strong, restore 6 / 11 / 16 HP to one ally, or 4 / 7 / 10 HP each to two. Apply Life resistance per patient, minimum 1 if HP is missing, up to maximum HP. Can heal the Dying or stabilized.\n\n**Spell:** Provokes when cast beside an enemy. **Cost:** 2 SP.\n\n### Get behind me\n\nWhen someone adjacent would take physical damage, Kaelen may take up to 3 of that damage in their place after resistance. Apply it once.\n\n### Steady Voice\n\nOne ally within 3 squares must hear and understand Kaelen. Roll Guile and choose Frightened or Dazed. On Weak reduce its rating by 1. On Standard reduce it by 1, on Strong by 2. On either higher result the ally also gains 1 Boon on their next roll against fear or Daze before Kaelen’s next turn, even if they had neither condition.\n\n### The fever watch\n\nOutside combat, spend a minute with a patient, clean linen and water. Roll Knowledge when the cause is uncertain. On Weak, identify the most urgent symptom. On Standard, also identify one immediate measure that will help. On Strong, the next caregiver who follows that advice this scene gains 1 Boon on the treatment roll. This examination restores no HP.\n\n### Clear a place for the litter\n\nChoose an adjacent willing bearer carrying a patient. Kaelen takes one handle. The bearer may immediately move 1 square with Kaelen and the patient if all three can finish in legal spaces. This movement can provoke normally.",
-      "generalMarkdown": "**Field skills.** Roll Knowledge to recognize fever, dress a wound or judge whether a spring is failing. Roll Reason to interpret a disturbance in a living root. A witness must still supply the memory for Listen at the fissure.\n\n**Basic Melee:** One adjacent creature defends with Agility against physical damage.\n\n**Defend:** Player attacks against this creature take 1 additional Bane until the start of its next turn. Repeated uses do not stack.\n\n**Opportunity Attack:** Spend the Reaction to make a Basic Melee attack against the provoking creature before its action resolves.\n\n**Spell reserve:** 11 SP. Track spending between encounters. A safe overnight rest refills the reserve.",
-      "designNotesMarkdown": "Level 3 companion. Shepherd benchmark, ancestry HP +2 and SP +1, Fortitude +1, Reason +2. Level 1 Steady Voice and level 3 Triage. Her other features come from her work as a Keeper. Reference action: Basic Melee.\n\n**Reference damage:** 1/2/3\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.75\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=1.162. Estimated CV 13."
-    },
-    "biography": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\n**Level 3 companion.** Ember Keeper and field healer.",
-    "sp": {
-      "value": 11,
-      "max": 11
     }
   },
+  "type": "character",
+  "prototypeToken": {
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp"
+    },
+    "name": "Kaelen the Seventh",
+    "actorLink": true,
+    "disposition": 1,
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "modules/svellheim-deeds-of-legend/assets/tokens/campaign/kaelen.webp",
+        "scale": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "_id": "e3c420374a02fa5a",
+      "name": "Field Dressing I",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action, with a free hand and bandaging: reduce an adjacent patient’s Bleeding by 2, minimum 0, without HP restoration or a first-aid attempt. Alternatively spend 10 minutes and roll Knowledge to restore 3/5/7 HP to a patient within reach, consuming its first-aid attempt.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "none",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "medicine:first-aid:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "technique",
+            "nodeId": "medicine:first-aid:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Main Action",
+            "sp": null,
+            "range": null,
+            "duration": null,
+            "attribute": null,
+            "defenseAttribute": null,
+            "effect": "Main Action, with a free hand and bandaging: reduce an adjacent patient’s Bleeding by 2, minimum 0, without HP restoration or a first-aid attempt. Alternatively spend 10 minutes and roll Knowledge to restore 3/5/7 HP to a patient within reach, consuming its first-aid attempt.",
+            "improves": null,
+            "requires": [
+              "medicine"
+            ],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.e3c420374a02fa5a"
+    },
+    {
+      "_id": "eb49629dab0866ad",
+      "name": "Patient Care I",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. With suitable water, blankets or other supplies and a free hand, reduce temporary Burning or Freezing on one adjacent patient by 2, minimum 0. No roll, HP restoration or first-aid attempt.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "none",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "medicine:nursing:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "technique",
+            "nodeId": "medicine:nursing:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Maneuver",
+            "sp": null,
+            "range": null,
+            "duration": null,
+            "attribute": null,
+            "defenseAttribute": null,
+            "effect": "Maneuver. With suitable water, blankets or other supplies and a free hand, reduce temporary Burning or Freezing on one adjacent patient by 2, minimum 0. No roll, HP restoration or first-aid attempt.",
+            "improves": null,
+            "requires": [
+              "medicine"
+            ],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.eb49629dab0866ad"
+    },
+    {
+      "_id": "e420a1920c36ed69",
+      "name": "Read the Symptoms I",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action · 10 minutes</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Main Action · 10 minutes · Knowledge. Examine a patient with observable symptoms or a sample; add 1/2/3 progress toward identifying a nonmagical disease or toxin and a plausible remedy.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "medicine:diagnosis:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "technique",
+            "nodeId": "medicine:diagnosis:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Main Action · 10 minutes",
+            "sp": null,
+            "range": null,
+            "duration": null,
+            "attribute": "Knowledge",
+            "defenseAttribute": null,
+            "effect": "Main Action · 10 minutes · Knowledge. Examine a patient with observable symptoms or a sample; add 1/2/3 progress toward identifying a nonmagical disease or toxin and a plausible remedy.",
+            "improves": null,
+            "requires": [
+              "medicine"
+            ],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.e420a1920c36ed69"
+    },
+    {
+      "_id": "a371283e3e706c1f",
+      "name": "Keep Them Breathing I",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Before an adjacent living creature rolls a death roll, support its breathing with a free hand and grant that roll 1 Boon. Apply its result normally. No extra roll or healing.</p>",
+        "activity": {
+          "action": "reaction",
+          "rollMode": "none",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "medicine:resuscitation:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "technique",
+            "nodeId": "medicine:resuscitation:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Reaction",
+            "sp": null,
+            "range": null,
+            "duration": null,
+            "attribute": null,
+            "defenseAttribute": null,
+            "effect": "Reaction. Before an adjacent living creature rolls a death roll, support its breathing with a free hand and grant that roll 1 Boon. Apply its result normally. No extra roll or healing.",
+            "improves": null,
+            "requires": [
+              "medicine"
+            ],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.a371283e3e706c1f"
+    },
+    {
+      "_id": "c98f1c9c7abbe904",
+      "name": "Emergency Treatment I",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Main Action · Knowledge, with medical supplies. Apply Field Dressing’s current healing immediately to an adjacent patient and mark its first-aid attempt used.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "medicine:first-aid:4",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "technique",
+            "nodeId": "medicine:first-aid:4",
+            "level": 3,
+            "cost": 3,
+            "action": "Main Action",
+            "sp": null,
+            "range": null,
+            "duration": null,
+            "attribute": "Knowledge",
+            "defenseAttribute": null,
+            "effect": "Main Action · Knowledge, with medical supplies. Apply Field Dressing’s current healing immediately to an adjacent patient and mark its first-aid attempt used.",
+            "improves": null,
+            "requires": [
+              "medicine:first-aid:3"
+            ],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.c98f1c9c7abbe904"
+    },
+    {
+      "_id": "c1db9c81d25711c2",
+      "name": "Steady Voice",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/marks/life.webp",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div><div><dt>Target / range / shape</dt><dd>One ally within 3 squares that can hear and understand you.</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div></dl><p>Make a Guile roll. Choose Frightened or Dazed on the target. Weak: reduce that condition by 1. Standard: reduce it by 1, and the target gains 1 Boon to its next roll to resist fear or Daze. Strong: reduce it by 2, and the target gains 1 Boon to its next roll to resist fear or Daze. If the target has neither condition, it gains the Boon on a Standard or Strong result.</p><p>An unused Boon expires at the start of your next turn. This reassuring voice is an ordinary ability, not a spell.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "guile",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-signature-shepherd-ease-the-burden",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-signature-shepherd-ease-the-burden",
+            "level": 1,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "One ally within 3 squares that can hear and understand you.",
+            "duration": "Immediate.",
+            "attribute": "Guile",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** Guile\n\n**Target / range / shape:** One ally within 3 squares that can hear and understand you.\n\nMake a Guile roll. Choose Frightened or Dazed on the target. Weak: reduce that condition by 1. Standard: reduce it by 1, and the target gains 1 Boon to its next roll to resist fear or Daze. Strong: reduce it by 2, and the target gains 1 Boon to its next roll to resist fear or Daze. If the target has neither condition, it gains the Boon on a Standard or Strong result.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** None.\n\nAn unused Boon expires at the start of your next turn. This reassuring voice is an ordinary ability, not a spell.",
+            "improves": null,
+            "requires": [],
+            "bookId": null,
+            "magic": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.c1db9c81d25711c2"
+    },
+    {
+      "_id": "dbd10900a3972632",
+      "name": "Triage",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-transfer.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Target / range / shape</dt><dd>One or two living allies within 3 squares.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand.</dd></div></dl><p>Pay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target&#39;s Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.</p><p>This is a spell.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-signature-shepherd-careful-transfer",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "ability-signature-shepherd-careful-transfer",
+            "level": 3,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": 2,
+            "range": "One or two living allies within 3 squares.",
+            "duration": "Immediate.",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell.",
+            "improves": null,
+            "requires": [],
+            "bookId": null,
+            "magic": "Spell"
+          },
+          "spell": {
+            "id": "ability-signature-shepherd-careful-transfer",
+            "name": "Triage",
+            "level": 3,
+            "dp": null,
+            "action": "Main Action",
+            "attribute": "Class",
+            "target": "One or two living allies within 3 squares.",
+            "duration": "Immediate.",
+            "equipment": "A free hand.",
+            "limits": "One signature choice at each of levels 1, 3 and 7.",
+            "effect": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell.",
+            "reference": {
+              "flavor": [
+                "You call living strength back into those who need it."
+              ],
+              "rules": {
+                "details": [
+                  {
+                    "label": "Action",
+                    "value": "Main Action"
+                  },
+                  {
+                    "label": "Attribute",
+                    "value": "Class"
+                  },
+                  {
+                    "label": "Target / range / shape",
+                    "value": "One or two living allies within 3 squares."
+                  },
+                  {
+                    "label": "Magic",
+                    "value": "Spell"
+                  },
+                  {
+                    "label": "SP",
+                    "value": "2"
+                  },
+                  {
+                    "label": "Duration",
+                    "value": "Immediate."
+                  },
+                  {
+                    "label": "Equipment / acquisition",
+                    "value": "A free hand."
+                  }
+                ],
+                "body": [
+                  {
+                    "text": "Pay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead."
+                  },
+                  {
+                    "text": "This is a spell."
+                  }
+                ],
+                "notes": []
+              }
+            },
+            "referenceMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell.",
+            "classId": "class-shepherd",
+            "lineId": "shepherd:mend",
+            "signatureComponent": true,
+            "kind": "ability",
+            "sp": 2,
+            "magic": "Spell",
+            "rulesMarkdown": "**Action:** Main Action · **Attribute:** Class\n\n**Target / range / shape:** One or two living allies within 3 squares.\n\nPay 2 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Choose one or two allies. One ally: restore 6 HP on Weak, 11 HP on Standard, 16 HP on Strong. Two allies: restore 4 HP each on Weak, 7 HP each on Standard, 10 HP each on Strong. Reduce the restored amount by each target's Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.\n\n**Duration:** Immediate.\n\n**Equipment / acquisition:** A free hand.\n\nThis is a spell."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.dbd10900a3972632"
+    },
+    {
+      "_id": "5b47bb93d922e736",
+      "name": "Disengage",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/step.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Remainder of this turn</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Your voluntary movement does not provoke opportunity attacks for the rest of this turn.</p><p><strong>Duration:</strong> Remainder of this turn</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-disengage",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-disengage",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "Self",
+            "duration": "Remainder of this turn",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** Self\n\nYour voluntary movement does not provoke opportunity attacks for the rest of this turn.\n\n**Duration:** Remainder of this turn\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.5b47bb93d922e736"
+    },
+    {
+      "_id": "dcd5f6287ceb8d63",
+      "name": "Stand",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/step.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Movement</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self, while prone</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Movement · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self, while prone</p><p>Spend 2 squares of movement to stand. This spends movement, not a Maneuver.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "movement",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-stand",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-stand",
+            "level": 0,
+            "cost": 0,
+            "action": "Movement",
+            "sp": null,
+            "range": "Self, while prone",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Movement · **Attribute:** None — no roll\n\n**Target / range / shape:** Self, while prone\n\nSpend 2 squares of movement to stand. This spends movement, not a Maneuver.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.dcd5f6287ceb8d63"
+    },
+    {
+      "_id": "fdd2df73961b6b08",
+      "name": "Basic Melee",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/sword.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One adjacent creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Brawn</p><p><strong>Target / range / shape:</strong> One adjacent creature</p><p>Choose your target and make the attack. Use the printed outcomes if you have learned a technique that uses melee weapons. Without that training, deal 1/1/2 physical damage.</p><ul><li><strong>Weak:</strong> 2 physical damage.</li><li><strong>Standard:</strong> 3 physical damage.</li><li><strong>Strong:</strong> 5 physical damage.</li></ul><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> Requires a melee weapon, Bulk 1; this reference grants none.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "brawn",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "1 physical damage",
+          "standard": "1 physical damage",
+          "strong": "2 physical damage"
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-basic-melee",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-basic-melee",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "One adjacent creature",
+            "duration": "Instant",
+            "attribute": "Brawn",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** One adjacent creature\n\nChoose your target and make the attack. Use the printed outcomes if you have learned a technique that uses melee weapons. Without that training, deal 1/1/2 physical damage.\n\n- **Weak:** 2 physical damage.\n- **Standard:** 3 physical damage.\n- **Strong:** 5 physical damage.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** Requires a melee weapon, Bulk 1; this reference grants none.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.fdd2df73961b6b08"
+    },
+    {
+      "_id": "98b732c489f5546c",
+      "name": "Use a Healing Potion",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/potion.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self or one adjacent willing living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self or one adjacent willing living creature</p><p>Use a free hand to drink or administer the potion. For this action, an unconscious or restrained recipient counts as willing. Another recipient spends a Reaction if conscious and above 0 HP. Apply Life resistance to the bottle&#39;s printed healing, with a minimum of 1 HP when HP is missing and a maximum of the HP missing. Check the bottle&#39;s inventory die after use.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> A healing potion and a free hand.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-use-a-healing-potion",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-use-a-healing-potion",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "Self or one adjacent willing living creature",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** Self or one adjacent willing living creature\n\nUse a free hand to drink or administer the potion. For this action, an unconscious or restrained recipient counts as willing. Another recipient spends a Reaction if conscious and above 0 HP. Apply Life resistance to the bottle's printed healing, with a minimum of 1 HP when HP is missing and a maximum of the HP missing. Check the bottle's inventory die after use.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** A healing potion and a free hand.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.98b732c489f5546c"
+    },
+    {
+      "_id": "bc7b281691991fe5",
+      "name": "Basic Unarmed",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/fist.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One adjacent creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Brawn</p><p><strong>Target / range / shape:</strong> One adjacent creature</p><p>Choose your target and make the attack. Use the printed outcomes if you have learned a technique that uses unarmed attacks. Without that training, deal 1/1/2 physical damage.</p><ul><li><strong>Weak:</strong> 1 physical damage.</li><li><strong>Standard:</strong> 2 physical damage.</li><li><strong>Strong:</strong> 4 physical damage.</li></ul><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> No equipment required or granted.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "brawn",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "1 physical damage",
+          "standard": "1 physical damage",
+          "strong": "2 physical damage"
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-basic-unarmed",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-basic-unarmed",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "One adjacent creature",
+            "duration": "Instant",
+            "attribute": "Brawn",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** One adjacent creature\n\nChoose your target and make the attack. Use the printed outcomes if you have learned a technique that uses unarmed attacks. Without that training, deal 1/1/2 physical damage.\n\n- **Weak:** 1 physical damage.\n- **Standard:** 2 physical damage.\n- **Strong:** 4 physical damage.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** No equipment required or granted.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.bc7b281691991fe5"
+    },
+    {
+      "_id": "076ebbf7b3e39c8d",
+      "name": "Reduce a Condition",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/bandage.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self or one adjacent creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self or one adjacent creature</p><p>With a plausible method, reduce Bleeding, Burning, or Freezing by 1. This is not a general cure for all conditions. A persistent source can require a specific remedy.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-reduce-a-condition",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-reduce-a-condition",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "Self or one adjacent creature",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** None — no roll\n\n**Target / range / shape:** Self or one adjacent creature\n\nWith a plausible method, reduce Bleeding, Burning, or Freezing by 1. This is not a general cure for all conditions. A persistent source can require a specific remedy.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.076ebbf7b3e39c8d"
+    },
+    {
+      "_id": "0218b2229fb44f02",
+      "name": "Aid",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/hands.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>One adjacent ally</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn, or until the aided roll is made.</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> One adjacent ally</p><p>Plausibly assist a declared task. The ally gains 1 Boon to that task’s next roll before the start of your next turn. Outside combat, contribute Aid or your own group roll, not both.</p><p><strong>Duration:</strong> Until the start of your next turn, or until the aided roll is made.</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-aid",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-aid",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "One adjacent ally",
+            "duration": "Until the start of your next turn, or until the aided roll is made.",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** One adjacent ally\n\nPlausibly assist a declared task. The ally gains 1 Boon to that task’s next roll before the start of your next turn. Outside combat, contribute Aid or your own group roll, not both.\n\n**Duration:** Until the start of your next turn, or until the aided roll is made.\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.0218b2229fb44f02"
+    },
+    {
+      "_id": "ecf0ebf9853f6579",
+      "name": "Shield Block",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/shield.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self, before the roll for an attack your shield can block</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn</dd></div></dl><p><strong>Action:</strong> Reaction · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self, before the roll for an attack your shield can block</p><p>When an attack targets you, the DA decides whether your held shield can block it. Spend your Reaction before the roll. Until the start of your next turn, while holding the shield, gain 1 Boon on defenses against attacks it can block. When the attacker rolls instead, apply 1 Bane to that roll. Combine this benefit with Defend and other modifiers normally.</p><p><strong>Duration:</strong> Until the start of your next turn</p><p><strong>Equipment / acquisition:</strong> A held shield.</p>",
+        "activity": {
+          "action": "reaction",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-shield-block",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-shield-block",
+            "level": 0,
+            "cost": 0,
+            "action": "Reaction",
+            "sp": null,
+            "range": "Self, before the roll for an attack your shield can block",
+            "duration": "Until the start of your next turn",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Reaction · **Attribute:** None — no roll\n\n**Target / range / shape:** Self, before the roll for an attack your shield can block\n\nWhen an attack targets you, the DA decides whether your held shield can block it. Spend your Reaction before the roll. Until the start of your next turn, while holding the shield, gain 1 Boon on defenses against attacks it can block. When the attacker rolls instead, apply 1 Bane to that roll. Combine this benefit with Defend and other modifiers normally.\n\n**Duration:** Until the start of your next turn\n\n**Equipment / acquisition:** A held shield.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.ecf0ebf9853f6579"
+    },
+    {
+      "_id": "9f15e9f5785fae1f",
+      "name": "Opportunity Attack",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/sword.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div><div><dt>Attribute</dt><dd>Brawn for the granted attack</dd></div><div><dt>Range</dt><dd>An adjacent creature triggering an opportunity</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Reaction · <strong>Attribute:</strong> Brawn for the granted attack</p><p><strong>Target / range / shape:</strong> An adjacent creature triggering an opportunity</p><p>Spend your Reaction when an adjacent creature starts a provoking action. Resolve one Basic Melee attack with a melee weapon you are holding, or one Basic Unarmed attack if you have a free hand. The Reaction pays for the attack. Use its normal roll and outcomes.</p><p>Leaving your reach voluntarily, casting, standing, stowing an item, or retrieving one can provoke. Resolve your attack before the triggering action takes effect. The creature continues its action if it remains capable. Forced movement does not provoke.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> A held melee weapon or a free hand.</p>",
+        "activity": {
+          "action": "reaction",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-opportunity-attack",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-opportunity-attack",
+            "level": 0,
+            "cost": 0,
+            "action": "Reaction",
+            "sp": null,
+            "range": "An adjacent creature triggering an opportunity",
+            "duration": "Instant",
+            "attribute": "Brawn for the granted attack",
+            "defenseAttribute": null,
+            "effect": "**Action:** Reaction · **Attribute:** Brawn for the granted attack\n\n**Target / range / shape:** An adjacent creature triggering an opportunity\n\nSpend your Reaction when an adjacent creature starts a provoking action. Resolve one [Basic Melee](basic-melee.md) attack with a melee weapon you are holding, or one [Basic Unarmed](basic-unarmed.md) attack if you have a free hand. The Reaction pays for the attack. Use its normal roll and outcomes.\n\nLeaving your reach voluntarily, casting, standing, stowing an item, or retrieving one can provoke. Resolve your attack before the triggering action takes effect. The creature continues its action if it remains capable. Forced movement does not provoke.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** A held melee weapon or a free hand.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.9f15e9f5785fae1f"
+    },
+    {
+      "_id": "d95c1e43c5b6f463",
+      "name": "Move",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/step.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Movement</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Movement · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Spend up to Speed in movement squares, split around your actions. Each normal square costs 1 movement and each difficult square costs 2. While Prone, crawl for 2 per normal square or 3 per difficult square. Straight and diagonal steps cost the same. You may cross an occupied square if its occupant is Prone. Pay the higher of 2 movement or your usual cost to enter it, and finish in a free square. Crawling out of melee reach can provoke an opportunity attack.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "movement",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-move",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-move",
+            "level": 0,
+            "cost": 0,
+            "action": "Movement",
+            "sp": null,
+            "range": "Self",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Movement · **Attribute:** None — no roll\n\n**Target / range / shape:** Self\n\nSpend up to Speed in movement squares, split around your actions. Each normal square costs 1 movement and each difficult square costs 2. While Prone, crawl for 2 per normal square or 3 per difficult square. Straight and diagonal steps cost the same. You may cross an occupied square if its occupant is Prone. Pay the higher of 2 movement or your usual cost to enter it, and finish in a free square. Crawling out of melee reach can provoke an opportunity attack.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.d95c1e43c5b6f463"
+    },
+    {
+      "_id": "2247db737a165c62",
+      "name": "Force",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/fist.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>An adjacent obstacle, grapple, or creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Brawn</p><p><strong>Target / range / shape:</strong> An adjacent obstacle, grapple, or creature</p><p>Before rolling, choose to reduce an obstacle’s remaining strength, reduce your own Grappled rating, or push a creature. The DA establishes any obstacle target. At Grappled 3 or higher, escape requires release by a grappler or an outside intervention that breaks the hold.</p><ul><li><strong>Weak:</strong> Add 1 progress, reduce Grappled by 1, or push 1 square.</li><li><strong>Standard:</strong> Add 2 progress, reduce Grappled by 2, or push 2 squares.</li><li><strong>Strong:</strong> Add 3 progress, reduce Grappled by 3, or push 3 squares.</li></ul><p><strong>Stability:</strong> apply it only to the push option, not obstacle progress or Grappled reduction.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "brawn",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-force",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-force",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "An adjacent obstacle, grapple, or creature",
+            "duration": "Instant",
+            "attribute": "Brawn",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** An adjacent obstacle, grapple, or creature\n\nBefore rolling, choose to reduce an obstacle’s remaining strength, reduce your own Grappled rating, or push a creature. The DA establishes any obstacle target. At Grappled 3 or higher, escape requires release by a grappler or an outside intervention that breaks the hold.\n\n- **Weak:** Add 1 progress, reduce Grappled by 1, or push 1 square.\n- **Standard:** Add 2 progress, reduce Grappled by 2, or push 2 squares.\n- **Strong:** Add 3 progress, reduce Grappled by 3, or push 3 squares.\n\n**Stability:** apply it only to the push option, not obstacle progress or Grappled reduction.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.2247db737a165c62"
+    },
+    {
+      "_id": "7b768f007ed3c4e4",
+      "name": "Convert an Action",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/exchange.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action / Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action / Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Spend Main Action to gain a Maneuver; spend a Maneuver to gain another movement allowance. One-way conversion only. Converting both gives a full sprint.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-convert-an-action",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-convert-an-action",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action / Maneuver",
+            "sp": null,
+            "range": "Self",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action / Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** Self\n\nSpend Main Action to gain a Maneuver; spend a Maneuver to gain another movement allowance. One-way conversion only. Converting both gives a full sprint.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.7b768f007ed3c4e4"
+    },
+    {
+      "_id": "f6bae080e0f3a4c6",
+      "name": "Basic Throw",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/arrow.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One visible creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Brawn</p><p><strong>Target / range / shape:</strong> One visible creature within 6 squares</p><p>Choose your target and make the attack. You can reach a target 7–12 squares away with 1 Bane on the attack, or 1 Boon to its defense if the target rolls. Use the printed outcomes if you have learned a technique that uses thrown weapons. Without that training, deal 1/1/2 physical damage.</p><ul><li><strong>Weak:</strong> 2 physical damage.</li><li><strong>Standard:</strong> 3 physical damage.</li><li><strong>Strong:</strong> 5 physical damage.</li></ul><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> Requires a suitable carried object; grants none. The thrown object lands in the target square.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "brawn",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "1 physical damage",
+          "standard": "1 physical damage",
+          "strong": "2 physical damage"
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-basic-throw",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-basic-throw",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "One visible creature within 6 squares",
+            "duration": "Instant",
+            "attribute": "Brawn",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Brawn\n\n**Target / range / shape:** One visible creature within 6 squares\n\nChoose your target and make the attack. You can reach a target 7–12 squares away with 1 Bane on the attack, or 1 Boon to its defense if the target rolls. Use the printed outcomes if you have learned a technique that uses thrown weapons. Without that training, deal 1/1/2 physical damage.\n\n- **Weak:** 2 physical damage.\n- **Standard:** 3 physical damage.\n- **Strong:** 5 physical damage.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** Requires a suitable carried object; grants none. The thrown object lands in the target square.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.f6bae080e0f3a4c6"
+    },
+    {
+      "_id": "c1bdda5d3ca6cb97",
+      "name": "Stabilize",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/bandage.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>One adjacent Dying player character</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> One adjacent Dying player character</p><p>Stabilize the adjacent Dying hero at 0 HP and clear both death roll tallies. The hero regains consciousness from HP loss and can speak and perceive their surroundings. They remain prone with three defense Banes and regain their actions and voluntary movement when they regain HP. If they take damage at 0 HP, they begin Dying again and make an immediate death roll.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-stabilize",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-stabilize",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "One adjacent Dying player character",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** One adjacent Dying player character\n\nStabilize the adjacent Dying hero at 0 HP and clear both death roll tallies. The hero regains consciousness from HP loss and can speak and perceive their surroundings. They remain prone with three defense Banes and regain their actions and voluntary movement when they regain HP. If they take damage at 0 HP, they begin Dying again and make an immediate death roll.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.c1bdda5d3ca6cb97"
+    },
+    {
+      "_id": "14bc0d5ab780eee3",
+      "name": "Sustain Spell",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spell.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>One spell you cast that names Sustain in its duration</dd></div><div><dt>Duration</dt><dd>Through the end of your following turn</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> One spell you cast that names Sustain in its duration</p><p>Starting on the turn after casting, continue that spell through the end of your following turn, up to its printed limit. Spend 0 SP. You can sustain one spell at a time; choosing another ends the earlier one. Follow the spell’s other ending conditions. Fixed-duration spells continue for their printed time and directed effects use the action printed to move them.</p><p><strong>Duration:</strong> Through the end of your following turn</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-sustain-spell",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-sustain-spell",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "One spell you cast that names Sustain in its duration",
+            "duration": "Through the end of your following turn",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** One spell you cast that names Sustain in its duration\n\nStarting on the turn after casting, continue that spell through the end of your following turn, up to its printed limit. Spend 0 SP. You can sustain one spell at a time; choosing another ends the earlier one. Follow the spell’s other ending conditions. Fixed-duration spells continue for their printed time and directed effects use the action printed to move them.\n\n**Duration:** Through the end of your following turn\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.14bc0d5ab780eee3"
+    },
+    {
+      "_id": "4f171d154f6690b7",
+      "name": "Handle an Item",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/hands.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>An accessible item</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> An accessible item</p><p>Drawing a weapon is included in its attack action. Dropping is free. Proper stowing or picking up costs a Maneuver. Ordinary item use follows its own card. No free two-handed grip exception is assumed.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-handle-an-item",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-handle-an-item",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "An accessible item",
+            "duration": "Instant",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** An accessible item\n\nDrawing a weapon is included in its attack action. Dropping is free. Proper stowing or picking up costs a Maneuver. Ordinary item use follows its own card. No free two-handed grip exception is assumed.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.4f171d154f6690b7"
+    },
+    {
+      "_id": "dc42728b3af78142",
+      "name": "Defend",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/shield.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Gain 1 Boon to defense rolls. Repeating this same benefit does not increase it. Shield Block is a separate source and stacks through Boon/Bane rules.</p><p><strong>Duration:</strong> Until the start of your next turn</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-defend",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-defend",
+            "level": 0,
+            "cost": 0,
+            "action": "Maneuver",
+            "sp": null,
+            "range": "Self",
+            "duration": "Until the start of your next turn",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** Self\n\nGain 1 Boon to defense rolls. Repeating this same benefit does not increase it. Shield Block is a separate source and stacks through Boon/Bane rules.\n\n**Duration:** Until the start of your next turn\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.dc42728b3af78142"
+    },
+    {
+      "_id": "125eebd292ca1c21",
+      "name": "Command a Summon",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/summon.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action or Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>One of your summons within 6 squares of you.</dd></div><div><dt>Duration</dt><dd>Granted actions are used immediately during your turn; none are saved for later turns.</dd></div></dl><p><strong>Action:</strong> Main Action or Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> One of your summons within 6 squares of you.</p><p>Spend Main Action to grant it Main Action plus Maneuver, or spend Maneuver to grant it Maneuver plus movement. Resolve its activity during your turn. Normal downward conversions apply; a Main command can convert the granted Maneuver to movement before an attack.</p><p>One command per summon on your turn. You may command two different summons using your Main Action and Maneuver. A new summon receives the summoning card’s immediate free Main command, which counts as its command that turn.</p><p>At the end of your turn, each of your summons that received no command that turn disappears. A command gives the summon activity for this turn. Existing conditions, durations and passive defenses continue to apply. See the summoning rules for the tether and command limits.</p><p>Name the desired task; the chosen bestiary summon profile determines whether it can perform it and the action/roll required. A command grants neither extra capabilities nor automatic success. See the command examples and bestiary requirements.</p><p><strong>Duration:</strong> Granted actions are used immediately during your turn; none are saved for later turns.</p><p><strong>Equipment / acquisition:</strong> None.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-command-a-summon",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-command-a-summon",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action or Maneuver",
+            "sp": null,
+            "range": "One of your summons within 6 squares of you.",
+            "duration": "Granted actions are used immediately during your turn; none are saved for later turns.",
+            "attribute": "None — no roll",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action or Maneuver · **Attribute:** None — no roll\n\n**Target / range / shape:** One of your summons within 6 squares of you.\n\nSpend Main Action to grant it Main Action plus Maneuver, or spend Maneuver to grant it Maneuver plus movement. Resolve its activity during your turn. Normal downward conversions apply; a Main command can convert the granted Maneuver to movement before an attack.\n\nOne command per summon on your turn. You may command two different summons using your Main Action and Maneuver. A new summon receives the summoning card’s immediate free Main command, which counts as its command that turn.\n\nAt the end of your turn, each of your summons that received no command that turn disappears. A command gives the summon activity for this turn. Existing conditions, durations and passive defenses continue to apply. See the [summoning rules](../rules/summoning.md) for the tether and command limits.\n\nName the desired task; the chosen bestiary summon profile determines whether it can perform it and the action/roll required. A command grants neither extra capabilities nor automatic success. See the [command examples and bestiary requirements](../rules/summoning.md).\n\n**Duration:** Granted actions are used immediately during your turn; none are saved for later turns.\n\n**Equipment / acquisition:** None.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.125eebd292ca1c21"
+    },
+    {
+      "_id": "feee15cad5d88390",
+      "name": "Basic Ranged",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/bow.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>One visible creature within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Agility</p><p><strong>Target / range / shape:</strong> One visible creature within 12 squares</p><p>Choose your target and make the attack. You can reach a target 13–18 squares away with 1 Bane on the attack, or 1 Boon to its defense if the target rolls. Use the printed outcomes if you have learned a technique that uses ranged weapons. Without that training, deal 1/1/2 physical damage.</p><ul><li><strong>Weak:</strong> 2 physical damage.</li><li><strong>Standard:</strong> 3 physical damage.</li><li><strong>Strong:</strong> 5 physical damage.</li></ul><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> Requires a ranged weapon, Bulk 1, and ammunition, Bulk 1; grants neither. Check ammunition after use.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "attribute",
+          "attribute": "agility",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "1 physical damage",
+          "standard": "1 physical damage",
+          "strong": "2 physical damage"
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "ability-basic-ranged",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "ability",
+            "nodeId": "ability-basic-ranged",
+            "level": 0,
+            "cost": 0,
+            "action": "Main Action",
+            "sp": null,
+            "range": "One visible creature within 12 squares",
+            "duration": "Instant",
+            "attribute": "Agility",
+            "defenseAttribute": null,
+            "effect": "**Action:** Main Action · **Attribute:** Agility\n\n**Target / range / shape:** One visible creature within 12 squares\n\nChoose your target and make the attack. You can reach a target 13–18 squares away with 1 Bane on the attack, or 1 Boon to its defense if the target rolls. Use the printed outcomes if you have learned a technique that uses ranged weapons. Without that training, deal 1/1/2 physical damage.\n\n- **Weak:** 2 physical damage.\n- **Standard:** 3 physical damage.\n- **Strong:** 5 physical damage.\n\n**Duration:** Instant\n\n**Equipment / acquisition:** Requires a ranged weapon, Bulk 1, and ammunition, Bulk 1; grants neither. Check ammunition after use.",
+            "improves": null,
+            "requires": [],
+            "bookId": null
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.feee15cad5d88390"
+    },
+    {
+      "_id": "b653d6f4a099dea6",
+      "name": "Spare the Dying",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-pulse.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent Dying creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Steady the creature&#39;s breathing. Stabilize it at 0 HP and clear both death roll tallies, following the normal stabilization procedure.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "none",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Maneuver",
+            "sp": 0,
+            "range": "One adjacent Dying creature",
+            "duration": "Instant",
+            "attribute": "None",
+            "defenseAttribute": null,
+            "effect": "Steady the creature's breathing. Stabilize it at 0 HP and clear both death roll tallies, following the normal stabilization procedure.",
+            "improves": null,
+            "requires": [
+              "life"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:1",
+            "name": "Spare the Dying",
+            "bookId": "restoration",
+            "page": "1",
+            "section": "I",
+            "sp": 0,
+            "action": "Maneuver",
+            "actionText": "Maneuver",
+            "attribute": "None",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One adjacent Dying creature",
+            "duration": "Instant",
+            "effect": "Steady the creature's breathing. Stabilize it at 0 HP and clear both death roll tallies, following the normal stabilization procedure."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.b653d6f4a099dea6"
+    },
+    {
+      "_id": "69b2c054a3fbe73d",
+      "name": "Cure Wounds",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-heal.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Close fresh injuries with a warm touch. Restore 3/5/7 HP, applying the recipient&#39;s Life resistance and maximum HP.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:2",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:2",
+            "level": 1,
+            "cost": 1,
+            "action": "Main Action",
+            "sp": 1,
+            "range": "One adjacent living creature",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "Close fresh injuries with a warm touch. Restore 3/5/7 HP, applying the recipient's Life resistance and maximum HP.",
+            "improves": null,
+            "requires": [
+              "life"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:2",
+            "name": "Cure Wounds",
+            "bookId": "restoration",
+            "page": "2",
+            "section": "I",
+            "sp": 1,
+            "action": "Main Action",
+            "actionText": "Main Action",
+            "attribute": "Class",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One adjacent living creature",
+            "duration": "Instant",
+            "effect": "Close fresh injuries with a warm touch. Restore 3/5/7 HP, applying the recipient's Life resistance and maximum HP."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.69b2c054a3fbe73d"
+    },
+    {
+      "_id": "689849d9607bc324",
+      "name": "Healing Word",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-voice.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One living creature within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Speak a brief word of renewal. Restore 1/2/3 HP, applying Life resistance and maximum HP.</p>",
+        "activity": {
+          "action": "maneuver",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:3",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:3",
+            "level": 1,
+            "cost": 2,
+            "action": "Maneuver",
+            "sp": 1,
+            "range": "One living creature within 6 squares that can hear you",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "Speak a brief word of renewal. Restore 1/2/3 HP, applying Life resistance and maximum HP.",
+            "improves": null,
+            "requires": [
+              "restoration:0"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:3",
+            "name": "Healing Word",
+            "bookId": "restoration",
+            "page": "3",
+            "section": "II",
+            "sp": 1,
+            "action": "Maneuver",
+            "actionText": "Maneuver",
+            "attribute": "Class",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One living creature within 6 squares that can hear you",
+            "duration": "Instant",
+            "effect": "Speak a brief word of renewal. Restore 1/2/3 HP, applying Life resistance and maximum HP."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.689849d9607bc324"
+    },
+    {
+      "_id": "f114b7214db177d0",
+      "name": "Lesser Restoration",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-cleanse.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Choose Poisoned, Blinded or Deafened. Reduce its temporary rating by 1/2/3. This also treats a lasting instance whose source specifically names Lesser Restoration as its remedy.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:4",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:4",
+            "level": 1,
+            "cost": 2,
+            "action": "Main Action",
+            "sp": 2,
+            "range": "One adjacent living creature",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "Choose Poisoned, Blinded or Deafened. Reduce its temporary rating by 1/2/3. This also treats a lasting instance whose source specifically names Lesser Restoration as its remedy.",
+            "improves": null,
+            "requires": [
+              "restoration:0"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:4",
+            "name": "Lesser Restoration",
+            "bookId": "restoration",
+            "page": "4",
+            "section": "II",
+            "sp": 2,
+            "action": "Main Action",
+            "actionText": "Main Action",
+            "attribute": "Class",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One adjacent living creature",
+            "duration": "Instant",
+            "effect": "Choose Poisoned, Blinded or Deafened. Reduce its temporary rating by 1/2/3. This also treats a lasting instance whose source specifically names Lesser Restoration as its remedy."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.f114b7214db177d0"
+    },
+    {
+      "_id": "3f57a9c20a149d4a",
+      "name": "Fire Bolt",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/flame-bolt.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>One creature within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Hurl a bright ember. Deal 2/3/5 fire damage.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "2 fire damage",
+          "standard": "3 fire damage",
+          "strong": "5 fire damage"
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:flame:1",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:flame:1",
+            "level": 1,
+            "cost": 1,
+            "action": "Main Action",
+            "sp": 0,
+            "range": "One creature within 12 squares",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": "Agility",
+            "effect": "Hurl a bright ember. Deal 2/3/5 fire damage.",
+            "improves": null,
+            "requires": [
+              "elements"
+            ],
+            "bookId": "flame"
+          },
+          "spell": {
+            "id": "spell:flame:1",
+            "name": "Fire Bolt",
+            "bookId": "flame",
+            "page": "1",
+            "section": "I",
+            "sp": 0,
+            "action": "Main Action",
+            "actionText": "Main Action",
+            "attribute": "Class",
+            "defense": "Agility",
+            "defenseAttribute": "Agility",
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One creature within 12 squares",
+            "duration": "Instant",
+            "effect": "Hurl a bright ember. Deal 2/3/5 fire damage."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.3f57a9c20a149d4a"
+    },
+    {
+      "_id": "54a400ad7c25f158",
+      "name": "Boil Liquid",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/flame-vessel.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended container within 1 square; up to 10 liters</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Bring its liquid to a rolling boil. The liquid then cools naturally; handle it with suitable protection.</p>",
+        "activity": {
+          "action": "ritual",
+          "rollMode": "none",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:flame:2",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:flame:2",
+            "level": 1,
+            "cost": 1,
+            "action": "Ritual · 1 minute",
+            "sp": 1,
+            "range": "One unattended container within 1 square; up to 10 liters",
+            "duration": "Instant",
+            "attribute": "None",
+            "defenseAttribute": null,
+            "effect": "Bring its liquid to a rolling boil. The liquid then cools naturally; handle it with suitable protection.",
+            "improves": null,
+            "requires": [
+              "elements"
+            ],
+            "bookId": "flame"
+          },
+          "spell": {
+            "id": "spell:flame:2",
+            "name": "Boil Liquid",
+            "bookId": "flame",
+            "page": "2",
+            "section": "I",
+            "sp": 1,
+            "action": "Ritual",
+            "actionText": "Ritual · 1 minute",
+            "ritualTime": "1 minute",
+            "attribute": "None",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "One unattended container within 1 square; up to 10 liters",
+            "duration": "Instant",
+            "effect": "Bring its liquid to a rolling boil. The liquid then cools naturally; handle it with suitable protection."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.54a400ad7c25f158"
+    },
+    {
+      "_id": "b11481e03e9a5e62",
+      "name": "Prayer of Healing",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-heal.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to six willing living creatures within 6 squares throughout the ritual</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Guide a shared prayer of recovery. Roll once; each recipient restores 3/5/7 HP after Life resistance. Each creature can benefit from Prayer of Healing once between safe overnight rests.</p>",
+        "activity": {
+          "action": "ritual",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:5",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:5",
+            "level": 1,
+            "cost": 2,
+            "action": "Ritual · 10 minutes",
+            "sp": 2,
+            "range": "Up to six willing living creatures within 6 squares throughout the ritual",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "Guide a shared prayer of recovery. Roll once; each recipient restores 3/5/7 HP after Life resistance. Each creature can benefit from Prayer of Healing once between safe overnight rests.",
+            "improves": null,
+            "requires": [
+              "restoration:1"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:5",
+            "name": "Prayer of Healing",
+            "bookId": "restoration",
+            "page": "5",
+            "section": "III",
+            "sp": 2,
+            "action": "Ritual",
+            "actionText": "Ritual · 10 minutes",
+            "ritualTime": "10 minutes",
+            "attribute": "Class",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "Up to six willing living creatures within 6 squares throughout the ritual",
+            "duration": "Instant",
+            "effect": "Guide a shared prayer of recovery. Roll once; each recipient restores 3/5/7 HP after Life resistance. Each creature can benefit from Prayer of Healing once between safe overnight rests."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.b11481e03e9a5e62"
+    },
+    {
+      "_id": "a8e8f1e293149eb2",
+      "name": "Mass Healing Word",
+      "type": "ability",
+      "img": "systems/heroes-of-legend/assets/icons/spells/restoration-voice.svg",
+      "system": {
+        "schemaVersion": 1,
+        "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to three living creatures within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send a restoring word through your companions. Roll once; each restores 2/3/5 HP after Life resistance.</p>",
+        "activity": {
+          "action": "main",
+          "rollMode": "delegated",
+          "attribute": "knowledge",
+          "defenseAttribute": "agility"
+        },
+        "outcomes": {
+          "weak": "",
+          "standard": "",
+          "strong": ""
+        }
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "catalogId": "spell:restoration:6",
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "grantKind": "nativeWorkshop",
+          "workshopRecord": {
+            "kind": "spell",
+            "nodeId": "spell:restoration:6",
+            "level": 1,
+            "cost": 2,
+            "action": "Main Action",
+            "sp": 3,
+            "range": "Up to three living creatures within 6 squares that can hear you",
+            "duration": "Instant",
+            "attribute": "Class",
+            "defenseAttribute": null,
+            "effect": "Send a restoring word through your companions. Roll once; each restores 2/3/5 HP after Life resistance.",
+            "improves": null,
+            "requires": [
+              "restoration:1"
+            ],
+            "bookId": "restoration"
+          },
+          "spell": {
+            "id": "spell:restoration:6",
+            "name": "Mass Healing Word",
+            "bookId": "restoration",
+            "page": "6",
+            "section": "III",
+            "sp": 3,
+            "action": "Main Action",
+            "actionText": "Main Action",
+            "attribute": "Class",
+            "defense": null,
+            "defenseAttribute": null,
+            "holdAttribute": null,
+            "escapeAttribute": null,
+            "target": "Up to three living creatures within 6 squares that can hear you",
+            "duration": "Instant",
+            "effect": "Send a restoring word through your companions. Roll once; each restores 2/3/5 HP after Life resistance."
+          }
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.a8e8f1e293149eb2"
+    },
+    {
+      "_id": "06f928e452bac17c",
+      "name": "Travel Clothes",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/clothes.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-travel-clothes",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 0,
+        "carried": true,
+        "held": false,
+        "worn": true,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 4 coins.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/travel-clothes.md\" target=\"_blank\" rel=\"noopener\">design/equipment/travel-clothes.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "creation-outfit",
+          "source": {
+            "path": "design/equipment/travel-clothes.md",
+            "sha256": "08719e82259f870ccac4e5295f139d4694449c0233acf20478ecc00f596dd3ba"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.06f928e452bac17c"
+    },
+    {
+      "_id": "5c3379c6536b0b8e",
+      "name": "Travel Pack",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/pack.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-travel-pack",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 0,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 3 coins.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/travel-pack.md\" target=\"_blank\" rel=\"noopener\">design/equipment/travel-pack.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-travel-pack",
+          "source": {
+            "path": "design/equipment/travel-pack.md",
+            "sha256": "7ba4d0fa1492af9f7ae6b20fea45323de34e592e04ddda2d9b8fdf74f3a3c918"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.5c3379c6536b0b8e"
+    },
+    {
+      "_id": "c6ed65e2ee3fcd15",
+      "name": "Water Flask",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/flask.svg",
+      "system": {
+        "schemaVersion": 2,
+        "catalogId": "item-water-flask",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 8,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 3 coins.</p><p><strong>Normal supply die:</strong> d8.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/water-flask.md\" target=\"_blank\" rel=\"noopener\">design/equipment/water-flask.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-water-flask",
+          "source": {
+            "path": "design/equipment/water-flask.md",
+            "sha256": "c665db0f0ff6b67c74bbe78a6c4b6574b12047339dd3c593dfb46ad049c92988"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.c6ed65e2ee3fcd15"
+    },
+    {
+      "_id": "f1f032d4b48d4315",
+      "name": "Food Bundle",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/food.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-food-bundle",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 8,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 9 coins.</p><p><strong>Normal supply die:</strong> d8.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/food-bundle.md\" target=\"_blank\" rel=\"noopener\">design/equipment/food-bundle.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-food-bundle",
+          "source": {
+            "path": "design/equipment/food-bundle.md",
+            "sha256": "2a4f33076941ca8131977c9631bf35d206e0729f86191d91532a3d710a23eb4d"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.f1f032d4b48d4315"
+    },
+    {
+      "_id": "30d36e6e84f238e9",
+      "name": "Sleeping Roll",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/bedroll.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-sleeping-roll",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 0,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 4 coins.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/sleeping-roll.md\" target=\"_blank\" rel=\"noopener\">design/equipment/sleeping-roll.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-sleeping-roll",
+          "source": {
+            "path": "design/equipment/sleeping-roll.md",
+            "sha256": "3e89c7c5aa5c2f64d28108e47c10b3544d00fa2e4dcfdc4406279b2af65e44ce"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.30d36e6e84f238e9"
+    },
+    {
+      "_id": "e4c50bc570ea75b7",
+      "name": "Lesser Healing Bottle",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/potion.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-lesser-healing-bottle",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 4,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 20 coins.</p><p><strong>Normal supply die:</strong> d4.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/lesser-healing-bottle.md\" target=\"_blank\" rel=\"noopener\">design/equipment/lesser-healing-bottle.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-lesser-healing-bottle",
+          "source": {
+            "path": "design/equipment/lesser-healing-bottle.md",
+            "sha256": "353fbba306dbd03dd560d1b66d18278cfc9f72e68ae662d15f537dcd19d8c178"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "catalogAutomation": "pending",
+          "automation": "pending",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.e4c50bc570ea75b7"
+    },
+    {
+      "_id": "3a415737758ab740",
+      "name": "First-Aid Supplies",
+      "type": "equipment",
+      "img": "systems/heroes-of-legend/assets/icons/materials.svg",
+      "system": {
+        "schemaVersion": 1,
+        "catalogId": "item-first-aid-supplies",
+        "quantity": 1,
+        "bulk": 1,
+        "hands": 0,
+        "inventoryDie": 6,
+        "carried": true,
+        "held": false,
+        "worn": false,
+        "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 5 coins.</p><p><strong>Normal supply die:</strong> d6.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/equipment/first-aid-supplies.md\" target=\"_blank\" rel=\"noopener\">design/equipment/first-aid-supplies.md</a> at <code>fae1743ed32535ebeaac6d4bac7e110bad21067d</code>.</p></section>"
+      },
+      "flags": {
+        "heroes-of-legend": {
+          "grantKind": "nativeWorkshop",
+          "acquisitionInstance": "shop-svellheim-kaelen-first-aid-supplies",
+          "source": {
+            "path": "design/equipment/first-aid-supplies.md",
+            "sha256": "ba8f81a44116b6fe207fbd52bdad5181bf13be99512725ddd69b90c601878c4a"
+          },
+          "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+          "automationLabel": "Market reference · acquisition and use automation in progress"
+        }
+      },
+      "_key": "!actors.items!5cd5d729b85dd018.3a415737758ab740"
+    }
+  ],
+  "effects": [],
+  "img": "modules/svellheim-deeds-of-legend/assets/campaign/kaelen.webp",
+  "folder": "ed69e43128aae6fb",
   "ownership": {
     "default": 0
-  },
-  "folder": "ed69e43128aae6fb"
+  }
 }
