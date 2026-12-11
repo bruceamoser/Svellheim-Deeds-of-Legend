@@ -1,0 +1,170 @@
+{
+  "name": "Kaelen the Seventh",
+  "ancestryId": "ancestry-human",
+  "classId": "class-shepherd",
+  "traitIds": [
+    "trait-human-far-walker",
+    "trait-human-weathered"
+  ],
+  "culture": {
+    "id": "origin-culture-ember-cities",
+    "pair": 0
+  },
+  "background": {
+    "id": "origin-background-physician-s-student",
+    "pair": 1
+  },
+  "classDisciplines": [
+    "life"
+  ],
+  "signatureId": "ability-signature-shepherd-ease-the-burden",
+  "attributes": {
+    "brawn": -1,
+    "fortitude": 1,
+    "agility": 0,
+    "guile": 0,
+    "knowledge": 1,
+    "reason": 2
+  },
+  "languages": {
+    "home": "dwarven",
+    "extraSpoken": []
+  },
+  "purchases": {
+    "0": [],
+    "1": [
+      {
+        "id": "restoration:0"
+      },
+      {
+        "id": "restoration:1"
+      },
+      {
+        "id": "flame:0"
+      },
+      {
+        "id": "medicine:first-aid:1"
+      },
+      {
+        "id": "medicine:first-aid:2"
+      },
+      {
+        "id": "medicine:nursing:1"
+      },
+      {
+        "id": "medicine:diagnosis:1"
+      }
+    ]
+  },
+  "acquisitions": {},
+  "shopping": [
+    {
+      "id": "item-travel-pack",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-travel-pack"
+    },
+    {
+      "id": "item-water-flask",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-water-flask"
+    },
+    {
+      "id": "item-food-bundle",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-food-bundle"
+    },
+    {
+      "id": "item-sleeping-roll",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-sleeping-roll"
+    },
+    {
+      "id": "item-lesser-healing-bottle",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-lesser-healing-bottle"
+    },
+    {
+      "id": "item-first-aid-supplies",
+      "quantity": 1,
+      "hands": 0,
+      "instanceId": "shop-svellheim-kaelen-first-aid-supplies"
+    }
+  ],
+  "loadout": {
+    "shop-svellheim-kaelen-travel-pack": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-kaelen-water-flask": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-kaelen-food-bundle": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-kaelen-sleeping-roll": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-kaelen-lesser-healing-bottle": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    },
+    "shop-svellheim-kaelen-first-aid-supplies": {
+      "carried": true,
+      "worn": false,
+      "held": false
+    }
+  },
+  "progression": {
+    "level": 3,
+    "levels": {
+      "2": {
+        "purchases": [
+          {
+            "id": "medicine:diagnosis:2"
+          },
+          {
+            "id": "medicine:nursing:2"
+          },
+          {
+            "id": "medicine:resuscitation:1"
+          }
+        ],
+        "acquisitions": {},
+        "signatures": {}
+      },
+      "3": {
+        "purchases": [
+          {
+            "id": "restoration:2"
+          },
+          {
+            "id": "medicine:first-aid:3"
+          },
+          {
+            "id": "medicine:first-aid:4"
+          }
+        ],
+        "acquisitions": {},
+        "signatures": {
+          "3": "ability-signature-shepherd-careful-transfer"
+        }
+      }
+    }
+  },
+  "profile": {
+    "story": "Kaelen has agreed to go back to Hrafnborg. She packs Harald’s letter, dry linen and the beans she had set aside for supper. She once carried a sacred brand away from its spring to nurse seventeen fever patients. She wants families to keep their place on the warming shelf and reserves the right to answer for herself if the fire asks a price.\n\nKeeper’s account: Kaelen can listen at a living spring with her hands in the water while a witness recalls its warmth. Her reading of the wounded root is a story scene, resolved by the DA. For ordinary treatment use her Medicine techniques and Restoration spells. Her sacred flame uses the printed Flame spells."
+  }
+}

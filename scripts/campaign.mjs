@@ -7,6 +7,7 @@ import { checkTokenArt } from "./check-token-art.mjs";
 
 export async function buildCampaign({ manifest, id, temp, output }) {
   const actors = new Map();
+  const companions = new Map([["kaelen", "5cd5d729b85dd018"], ["lew", "a92aa1898016be9b"]]);
   const folders = new Set();
   const names = new Set();
   const modulePrefix = `modules/${manifest.id}/`;
@@ -20,13 +21,22 @@ export async function buildCampaign({ manifest, id, temp, output }) {
       continue;
     }
     assert.equal(doc._key, `!actors!${doc._id}`);
-    assert.equal(doc.type, "creature", doc.name);
+    const slug = path.basename(file, ".json");
+    assert.equal(doc.type, companions.has(slug) ? "character" : "creature", doc.name);
+    if (companions.has(slug)) {
+      const flags = doc.flags["heroes-of-legend"];
+      assert.equal(doc._id, companions.get(slug), doc.name);
+      assert.equal(flags.development.level, 3, doc.name);
+      assert.equal(flags.creationReceipt.status, "complete", doc.name);
+      assert.equal(flags.npc.enabled, true, doc.name);
+      assert.equal(doc.prototypeToken.actorLink, true, doc.name);
+    }
     assert.equal(doc.ownership.default, 0, doc.name);
-    await checkTokenArt(doc, "campaign", path.basename(file, ".json"), modulePrefix);
+    await checkTokenArt(doc, "campaign", slug, modulePrefix);
     await access(doc.img.slice(modulePrefix.length));
     assert(!names.has(doc.name), doc.name);
     names.add(doc.name);
-    actors.set(path.basename(file, ".json"), doc);
+    actors.set(slug, doc);
   }
   assert.equal(new Set([...actors.values()].map(a => a._id)).size, actors.size);
   for (const doc of actors.values()) assert(folders.has(doc.folder), doc.name);

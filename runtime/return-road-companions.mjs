@@ -1,36 +1,57 @@
-const pack = "Compendium.svellheim-deeds-of-legend.campaign-actors.Actor.";
-const companions = new Set([pack + "5cd5d729b85dd018", pack + "a92aa1898016be9b"]);
+const packId = "svellheim-deeds-of-legend.campaign-actors";
+const companionSources = new Map(["5cd5d729b85dd018", "a92aa1898016be9b"]
+  .map(id => [`Compendium.${packId}.Actor.${id}`, id]));
+const importing = new Set();
 
 Hooks.on("getActorContextOptions", (directory, options) => {
   if (!game.user.isGM || directory.collection !== game.actors) return;
-  const actorFor = entry => game.actors.get(entry.dataset.entryId);
+  const oldActor = entry => game.actors.get(entry.dataset.entryId);
+  const sourceFor = actor => actor?.type === "creature" && companionSources.get(actor._stats?.compendiumSource);
+
   options.push({
-    name: "Apply level 3 companion profile",
+    name: "Import level 3 character companion",
     icon: '<i class="fa-solid fa-book-open"></i>',
-    condition: entry => companions.has(actorFor(entry)?._stats.compendiumSource),
+    condition: entry => Boolean(sourceFor(oldActor(entry))),
     callback: async entry => {
-      const actor = actorFor(entry);
-      const uuid = actor?._stats.compendiumSource;
-      if (!companions.has(uuid)) return;
-      const confirmed = await foundry.applications.api.DialogV2.confirm({
-        window: { title: "Apply level 3 companion profile" },
-        content: "<p>Replace this companion’s actions, attributes, speed, CV, resource maxima and rules notes with the compendium profile? Your biography, artwork and linked tokens are kept. Current SP stays at its present value. A companion above 0 HP gains any increase in maximum HP.</p>"
-      });
-      if (!confirmed) return;
-      const source = (await fromUuid(uuid)).toObject().system;
-      const current = actor.toObject().system;
-      const changes = {};
-      for (const key of ["attributes", "attributesSource", "speed", "speedSource", "cv", "actions"]) {
-        changes["system." + key] = source[key];
+      const actor = oldActor(entry);
+      const id = sourceFor(actor);
+      if (!game.user.isGM || !id || importing.has(id)) return;
+
+      importing.add(id);
+      try {
+        const uuid = actor._stats.compendiumSource;
+        const existing = game.actors.find(candidate =>
+          candidate.type === "character" && candidate._stats?.compendiumSource === uuid);
+        if (existing) {
+          ui.notifications.info("A level 3 character companion is already in the Actors directory.");
+          return;
+        }
+        const pack = game.packs.get(packId);
+        const source = await pack?.getDocument(id);
+        if (source?.type !== "character") {
+          ui.notifications.error("The character companion is unavailable in the Svellheim campaign pack.");
+          return;
+        }
+        const confirmed = await foundry.applications.api.DialogV2.confirm({
+          window: { title: "Import level 3 character companion" },
+          content: "<p>Import a separate character with the compendium build and full starting resources?</p><p>The old Actor, your edits, existing tokens and combatants stay as they are. Move any notes or campaign state you want, then place the new character on scenes between encounters.</p>"
+        });
+        if (!confirmed || !game.user.isGM) return;
+        const replacement = await game.actors.importFromCompendium(pack, id, {}, {
+          keepId: false, renderSheet: false
+        });
+        if (replacement?.type !== "character" || replacement.id === actor.id) {
+          ui.notifications.error("The new companion could not be imported. Check the Actors directory.");
+          return;
+        }
+        ui.notifications.info("The level 3 character companion is ready in the Actors directory.");
+        replacement.sheet?.render({ force: true });
+      } catch (error) {
+        console.error("Svellheim companion import failed", error);
+        ui.notifications.error("The companion import did not finish. Check the Actors directory before retrying.");
+      } finally {
+        importing.delete(id);
       }
-      for (const key of ["generalMarkdown", "specialtyMarkdown", "designNotesMarkdown"]) {
-        changes["system.details." + key] = source.details[key];
-      }
-      const gain = Math.max(0, source.health.baseMax - current.health.baseMax);
-      changes["system.health"] = { ...source.health,
-        value: current.health.value > 0 ? Math.min(source.health.baseMax, current.health.value + gain) : 0 };
-      changes["system.sp"] = { max: source.sp.max, value: Math.min(source.sp.max, current.sp.value) };
-      await actor.update(changes);
     }
   });
 });
